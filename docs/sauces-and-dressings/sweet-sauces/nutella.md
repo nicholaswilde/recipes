@@ -1,7 +1,7 @@
 ---
 comments: true
 cook time: 8 minutes
-hero: assets/images/homemade-nutella.webp
+hero: assets/images/nutella.webp
 prep time: 7 minutes
 servings: 2 cups
 source: https://chocolatecoveredkatie.com/better-than-nutella/
@@ -14,9 +14,9 @@ tags:
 total time: 15 minutes
 ---
 
-# :chocolate_bar: Homemade Nutella
+# :chocolate_bar: Nutella
 
-![Homemade Nutella][1]{ loading=lazy }
+![Nutella][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
@@ -74,4 +74,4 @@ spreadable.
 
 - <https://chocolatecoveredkatie.com/better-than-nutella/>
 
-[1]: <../../assets/images/homemade-nutella.webp>
+[1]: <../../assets/images/nutella.webp>
