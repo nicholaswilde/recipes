@@ -18,7 +18,7 @@ hero: assets/images/spaghetti-alla-puttanesca.webp
 ## :salt: Ingredients
 
 - :bread: 1 16-oz pkg whole wheat spaghetti
-- :beans: 2 oz (44 g) sliced black olives
+- :beans: 2 oz (57 g) sliced black olives
 - :leafy_green: 1 14-oz can artichoke hearts
 - :beans: 0.75 cup (161 g) cooked chickpeas
 - :olive: 2 Tbsp capers

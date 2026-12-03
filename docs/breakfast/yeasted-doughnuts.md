@@ -38,7 +38,7 @@ hero: assets/images/yeasted-doughnuts.webp
 
 === "Raspberry Frosting"
 
-    - :carrot: 8 oz (113 g) frozen raspberries
+    - :carrot: 8 oz (227 g) frozen raspberries
     - :candy: 2 cups (226 g) confectioners' sugar
     - :salt: 1 pinch salt
     - :art: some rainbow sprinkles (optional)

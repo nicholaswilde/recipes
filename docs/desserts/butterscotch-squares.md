@@ -22,7 +22,7 @@ hero: assets/images/butterscotch-squares.webp
 - :flower_playing_cards: 0.5 tsp vanilla
 - :salt: 0.25 tsp salt
 - :candy: 1 cup (200 g) powdered sugar
-- :chocolate_bar: 16 oz (340 g) chocolate melts
+- :chocolate_bar: 16 oz (454 g) chocolate melts
 
 ## :cooking: Cookware
 

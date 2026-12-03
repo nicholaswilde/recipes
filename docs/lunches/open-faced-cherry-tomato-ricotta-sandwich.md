@@ -22,8 +22,8 @@ hero: assets/images/open-faced-cherry-tomato-ricotta-sandwich.webp
 - :herb: 2 tsp marjoram
 - :beans: 1 tsp (4 g) white or red miso
 - :salt: 0.25 tsp pepper
-- :apple: 10 oz (420 g) cherry tomatoes
-- :glass_of_milk: 8 oz (100 g) whole-milk [ricotta](../ingredients/ricotta.md)
+- :apple: 10 oz (283 g) cherry tomatoes
+- :glass_of_milk: 8 oz (227 g) whole-milk [ricotta](../ingredients/ricotta.md)
 - :apple: 4 slices rustic 1/2-inch-thick bread
 
 ## :cooking: Cookware

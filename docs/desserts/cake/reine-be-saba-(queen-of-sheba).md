@@ -19,7 +19,7 @@ hero: assets/images/reine-be-saba-(queen-of-sheba).webp
 
 === "Cake"
 
-    - :chestnut: 4 oz (85 g) bittersweet chocolate
+    - :chestnut: 4 oz (113 g) bittersweet chocolate
     - :jack_o_lantern: 2 Tbsp (11 g) strong, hot coffee
     - :beans: 3 egg whites
     - :salt: 1 pinch salt
@@ -34,7 +34,7 @@ hero: assets/images/reine-be-saba-(queen-of-sheba).webp
 
 === "Frosting"
 
-    - :apple: 3 oz (64 g) bittersweet chocolate, chopped fine
+    - :apple: 3 oz (85 g) bittersweet chocolate, chopped fine
     - :jack_o_lantern: 2 Tbsp (11 g) strong, hot coffee
     - :baby_bottle: 6 Tbsp (85 g) unsalted butter, softened and cut into cubes
     - :salt: 1 pinch salt

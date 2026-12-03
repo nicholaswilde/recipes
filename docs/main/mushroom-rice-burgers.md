@@ -17,7 +17,7 @@ hero: assets/images/mushroom-rice-burgers.webp
 
 - :tea: 1 medium onion
 - :garlic: 2 cloves garlic
-- :mushroom: 8 oz (106 g) white mushrooms
+- :mushroom: 8 oz (227 g) white mushrooms
 - :apple: 1 cup (255 g) cooked [brown rice][2]
 - :ear_of_rice: 0.5 cup (44 g) quick oats
 - :cheese_wedge: 0.75 cup (86 g) cheddar cheese

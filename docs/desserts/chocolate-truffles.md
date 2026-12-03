@@ -15,7 +15,7 @@ hero: assets/images/chocolate-truffles.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 18 oz (382 g) semi-sweet chocolate chips
+- :chestnut: 18 oz (510 g) semi-sweet chocolate chips
 - :glass_of_milk: 1 14-oz can [sweetened condensed milk][1]
 - :flower_playing_cards: 1 Tbsp vanilla
 

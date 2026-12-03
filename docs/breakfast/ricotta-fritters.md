@@ -22,7 +22,7 @@ hero: assets/images/ricotta-fritters.webp
 - :blue_circle: 14 oz [ricotta](../ingredients/ricotta.md)
 - :apple: 0.25 tsp nutmeg
 - :tangerine: 1 lemon zest
-- :cheese_wedge: 1.5 oz (19 g) Parmesan
+- :cheese_wedge: 1.5 oz (43 g) Parmesan
 - :bread: 1 heaped Tbsp flour
 - :olive: 1 Tbsp (12 g) olive oil
 - some [marinara][1]

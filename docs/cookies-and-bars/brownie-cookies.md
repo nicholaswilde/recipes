@@ -17,7 +17,7 @@ hero: assets/images/brownie-cookies.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 4 ounces (85 g) bittersweet chocolate (chopped)
+- :chestnut: 4 ounces (113 g) bittersweet chocolate (chopped)
 - :butter: 0.25 cup (56 g) unsalted butter ()
 - :candy: 0.5 cup (99 g) granulated sugar ()
 - :candy: 0.5 cup (106 g) packed light brown sugar ()

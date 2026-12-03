@@ -16,10 +16,10 @@ hero: assets/images/triple-layer-chocolate-mints.webp
 
 ## :salt: Ingredients
 
-- :bread: 6 oz (128 g) semisweet chocolate
-- :chocolate_bar: 6 oz (128 g) white chocolate
+- :bread: 6 oz (170 g) semisweet chocolate
+- :chocolate_bar: 6 oz (170 g) white chocolate
 - :flower_playing_cards: 1 tsp peppermint extract
-- :chocolate_bar: 6 oz (128 g) milk chocolate
+- :chocolate_bar: 6 oz (170 g) milk chocolate
 
 ## :cooking: Cookware
 

@@ -26,9 +26,9 @@ hero: assets/images/fireside-special.webp
 
 ## :salt: Ingredients
 
-- :tumbler_glass: 0.75 oz (10 g) Irish cream liqueur
+- :tumbler_glass: 0.75 oz (22 ml) Irish cream liqueur
 - :tumbler_glass: 0.25 oz Amaretto
-- :coffee: 5 oz (53 g) hot strong coffee
+- :coffee: 5 oz (148 ml) hot strong coffee
 - :glass_of_milk: 1 whipped cream
 - :tumbler_glass: 1 tsp Amaretto
 

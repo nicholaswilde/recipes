@@ -19,7 +19,7 @@ hero: assets/images/grandma-kleins-chocolate-caramels.webp
 - :candy: 1.5 cups (468 g) corn syrup
 - :glass_of_milk: 1.5 cups (340 g) heavy cream
 - :butter: 1 cup (226 g) unsalted butter
-- :chocolate_bar: 4 oz (85 g) unsweetened chocolate
+- :chocolate_bar: 4 oz (113 g) unsweetened chocolate
 - :flower_playing_cards: 2 tsp vanilla
 - :leafy_green: 1.5 cups (171 g) nuts (optional)
 

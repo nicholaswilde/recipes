@@ -21,7 +21,7 @@ tags:
 - :olive: 3 cups (255 g) toasted oat cereal
 - :pretzel: 2 cups miniature pretzels
 - :chestnut: 2 cups (452 g) salted peanuts
-- :chocolate_bar: 20 oz (425 g) white chocolate chips
+- :chocolate_bar: 20 oz (567 g) white chocolate chips
 
 ## :cooking: Cookware
 

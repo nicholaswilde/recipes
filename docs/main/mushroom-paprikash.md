@@ -19,7 +19,7 @@ hero: assets/images/mushroom-paprikash.webp
 - :seedling: 1 medium yellow onion
 - :hot_pepper: 2 Tbsp (18 g) sweet paprika
 - :droplet: some water
-- :mushroom: 16 oz (156 g) mushrooms
+- :mushroom: 16 oz (454 g) mushrooms
 - :salt: some salt
 - :glass_of_milk: 1 cup (227 g) sour cream
 - :baby_bottle: some egg noodles or spaetzle

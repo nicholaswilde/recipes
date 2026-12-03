@@ -20,7 +20,7 @@ hero: assets/images/chewy-brownies.webp
 - :chocolate_bar: 0.33 cup (28 g) Dutch-processed cocoa
 - :coffee: 1.5 tsp espresso powder
 - :droplet: 10 Tbsp (142 g) water
-- :chocolate_bar: 2 oz (42 g) unsweetened chocolate
+- :chocolate_bar: 2 oz (57 g) unsweetened chocolate
 - :egg: 2 eggs
 - :baby_bottle: 2 egg yolks
 - :butter: 4 Tbsp (56 g) unsalted butter
@@ -28,7 +28,7 @@ hero: assets/images/chewy-brownies.webp
 - :candy: 2.5 cup (390 g) sugar
 - :bread: 1.75 cup (161 g) flour
 - :salt: 0.75 tsp salt
-- :chestnut: 6 oz (128 g) bittersweet chocolate
+- :chestnut: 6 oz (170 g) bittersweet chocolate
 
 ## :cooking: Cookware
 

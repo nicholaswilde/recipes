@@ -18,7 +18,7 @@ hero: assets/images/gumbo.webp
 - :butter: 0.5 oz (14 g) unsalted butter
 - :tea: 0.25 cup (36 g) diced onion
 - :tea: 0.25 cup (36 g) diced celery
-- :bread: 0.5 oz (6 g) flour
+- :bread: 0.5 oz (14 g) flour
 - :tangerine: 0.5 cup okra
 - :stew: 8 cups (1584 g) vegetable stock
 - 0.5 Tbsp gumbo filé

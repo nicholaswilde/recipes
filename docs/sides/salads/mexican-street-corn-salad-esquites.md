@@ -22,7 +22,7 @@ hero: assets/images/mexican-street-corn-salad-esquites.webp
     - :corn: 4 ears fresh corn
     - :corn: 1 16-oz bag frozen corn (alternative)
     - :salt: some Kosher salt
-    - :cheese_wedge: 2 ounces (28 g) feta or Cotija cheese
+    - :cheese_wedge: 2 ounces (57 g) feta or Cotija cheese
     - :tea: 0.5 cup (32 g) scallions
     - :herb: 0.5 cup (21 g) fresh cilantro leaves
     - :hot_pepper: 1 jalapeño pepper
@@ -37,7 +37,7 @@ hero: assets/images/mexican-street-corn-salad-esquites.webp
     - :corn: 8 ears fresh corn
     - :corn: 2 16-oz bags frozen corn (alternative)
     - :salt: some Kosher salt
-    - :cheese_wedge: 4 ounces (56 g) feta or Cotija cheese
+    - :cheese_wedge: 4 ounces (113 g) feta or Cotija cheese
     - :tea: 1 cup (64 g) scallions
     - :herb: 1 cup (42 g) fresh cilantro leaves
     - :hot_pepper: 2 jalapeño peppers
@@ -52,7 +52,7 @@ hero: assets/images/mexican-street-corn-salad-esquites.webp
     - :corn: 12 ears fresh corn
     - :corn: 3 16-oz bags frozen corn (alternative)
     - :salt: some Kosher salt
-    - :cheese_wedge: 6 ounces (84 g) feta or Cotija cheese
+    - :cheese_wedge: 6 ounces (170 g) feta or Cotija cheese
     - :tea: 1 1/2 cups (96 g) scallions
     - :herb: 1 1/2 cups (63 g) fresh cilantro leaves
     - :hot_pepper: 3 jalapeño peppers

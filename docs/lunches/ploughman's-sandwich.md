@@ -18,7 +18,7 @@ hero: assets/images/ploughman's-sandwich.webp
 - :butter: 1 Tbsp butter
 - :potato: 2 slices crusty bread
 - :tangerine: 2 Tbsp [Branston Pickle Copycat](../sauces-and-dressings/gravy-and-savory-sauces/branston-pickle-copycat.md)
-- :cheese_wedge: 2 ounces (28 g) aged cheddar cheese
+- :cheese_wedge: 2 ounces (57 g) aged cheddar cheese
 - :tomato: 1 small tomato
 - :cheese_wedge: 2 leaves lettuce
 

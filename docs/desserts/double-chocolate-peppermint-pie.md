@@ -15,7 +15,7 @@ hero: assets/images/double-chocolate-peppermint-pie.webp
 
 ## :salt: Ingredients
 
-- :chocolate_bar: 5 oz (106 g) chocolate wafer cookies
+- :chocolate_bar: 5 oz (142 g) chocolate wafer cookies
 - :butter: 6 Tbsp (85 g) unsalted butter
 - :candy: 0.75 cup (148 g) granulated sugar
 - :cheese_wedge: 2 8-oz pkgs cream cheese

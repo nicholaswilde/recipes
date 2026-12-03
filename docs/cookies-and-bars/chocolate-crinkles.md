@@ -18,7 +18,7 @@ hero: assets/images/chocolate-crinkles.webp
 ## :salt: Ingredients
 
 - :olive: 0.5 cup (99 g) vegetable oil
-- :baby_bottle: 4 oz (142 g) melted unsweetened chocolate
+- :baby_bottle: 4 oz (113 g) melted unsweetened chocolate
 - :candy: 2 cups (396 g) granulated sugar
 - :egg: 4 eggs
 - :flower_playing_cards: 2 tsp vanilla

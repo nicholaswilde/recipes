@@ -25,7 +25,7 @@ hero: assets/images/pea-pesto-pasta-with-sun-dried-tomatoes-&-arugula.webp
 - :cheese_wedge: 0.25 cup (25 g) vegan Parmesan cheese
 - :salt: 1 pinch salt
 - :olive: 0.25 cup (50 g) olive oil
-- :spaghetti: 10 oz (181 g) pasta
+- :spaghetti: 10 oz (283 g) pasta
 - :olive: 1 Tbsp (12 g) olive oil
 - :garlic: 2 cloves garlic
 - :tea: 0.25 cup (42 g) sun-dried tomatoes

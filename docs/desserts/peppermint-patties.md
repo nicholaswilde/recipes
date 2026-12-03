@@ -20,7 +20,7 @@ hero: assets/images/peppermint-patties.webp
 - :candy: 2 Tbsp (39 g) corn syrup
 - :flower_playing_cards: 2 tsp peppermint extract
 - :droplet: 2 tsp (9 g) water
-- :chestnut: 12 oz (255 g) bittersweet chocolate chips
+- :chestnut: 12 oz (340 g) bittersweet chocolate chips
 - :butter: 1 tsp (4 g) vegetable shortening
 
 ## :cooking: Cookware

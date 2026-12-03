@@ -37,7 +37,7 @@ hero: assets/images/pasta-with-burst-cherry-tomato-sauce.webp
     - :salt: 1.5 tsp salt
     - :candy: 0.25 tsp (1 g) sugar
     - :hot_pepper: 0.13 tsp (1 g) red pepper flakes
-    - :bread: 12 oz (218 g) penne rigate, orecchiette, campanelle, or other short pasta
+    - :bread: 12 oz (340 g) penne rigate, orecchiette, campanelle, or other short pasta
     - :salt: 1 Tbsp salt
     - :butter: 2 Tbsp butter
     - :herb: 1 cup basil

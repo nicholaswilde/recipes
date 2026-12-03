@@ -17,7 +17,7 @@ hero: assets/images/peanut-butter-cups.webp
 
 ## :salt: Ingredients
 
-- :chocolate_bar: 12 oz (255 g) milk chocolate
+- :chocolate_bar: 12 oz (340 g) milk chocolate
 - :peanuts: 0.5 cup (135 g) [creamy peanut butter][1]
 - :candy: 3 Tbsp (34 g) confectioners’ sugar
 - :butter: 1 Tbsp butter

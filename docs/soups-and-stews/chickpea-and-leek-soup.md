@@ -18,7 +18,7 @@ hero: assets/images/chickpea-and-leek-soup.webp
 
 ## :salt: Ingredients
 
-- :baby_bottle: 12 oz (168 g) chickpeas, dried (or 2 cans 14 oz)
+- :baby_bottle: 12 oz (340 g) chickpeas, dried (or 2 cans 14 oz)
 - :droplet: water
 - :sweet_potato: 1 medium potato
 - :stew: stock

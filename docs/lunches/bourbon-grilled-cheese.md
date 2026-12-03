@@ -24,7 +24,7 @@ hero: assets/images/bourbon-grilled-cheese.webp
 - 1 Tbsp Bourbon
 - :butter: 1.5 tsp butter
 - :four_leaf_clover: 8 slices sourdough bread
-- :cheese_wedge: 6 oz (86 g) cheddar cheese
+- :cheese_wedge: 6 oz (170 g) cheddar cheese
 - :cheese_wedge: 6 oz (170 g) Gruyère cheese
 
 ## :cooking: Cookware

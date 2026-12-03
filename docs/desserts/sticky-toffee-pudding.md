@@ -17,7 +17,7 @@ hero: assets/images/sticky-toffee-pudding.webp
 
 === "Pudding"
 
-    - :grapes: 5 oz (93 g) dates
+    - :grapes: 5 oz (142 g) dates
     - :chestnut: 0.5 tsp baking soda
     - :droplet: 0.25 cup (57 g) boiling water
     - :butter: 42 g unsalted butter

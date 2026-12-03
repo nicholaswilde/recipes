@@ -33,7 +33,7 @@ hero: assets/images/boston-cream-pie.webp
 - :candy: 1 and 1/2 cups granulated sugar
 - :glass_of_milk: 1 /2 cup (120ml) heavy cream
 - :candy: 2 tablespoons (39 g) light corn syrup
-- :apple: 4 ounces (85 g) bittersweet chocolate, finely chopped
+- :apple: 4 ounces (113 g) bittersweet chocolate, finely chopped
 
 ## :cooking: Cookware
 

@@ -29,7 +29,7 @@ hero: assets/images/yeasted-doughnuts-with-chocolate-frosting.webp
 
 === "Frosting"
 
-    - :chestnut: 4 oz (85 g) bittersweet chocolate
+    - :chestnut: 4 oz (113 g) bittersweet chocolate
     - :droplet: 0.5 cup (114 g) water
     - :candy: 2 cups (226 g) confectioners' sugar
     - :chocolate_bar: 2 Tbsp (10 g) unsweetened cocoa powder

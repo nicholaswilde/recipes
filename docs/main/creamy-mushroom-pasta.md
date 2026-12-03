@@ -19,13 +19,13 @@ hero: assets/images/creamy-mushroom-pasta.webp
 
 - :butter: 2 oz (56 g) unsalted butter
 - :tea: 0.5 cup (105 g) red onion
-- :mushroom: 6 oz (58 g) mushrooms
+- :mushroom: 6 oz (170 g) mushrooms
 - :salt: some salt
 - :salt: some pepper
 - :garlic: 1 Tbsp garlic
 - :apple: 1 Tbsp (11 g) fresh tarragon or sage or thyme or rosemary
 - :leafy_green: 2 cups spinach
-- :stew: 3 oz (74 g) vegetable stock
+- :stew: 3 oz (89 ml) vegetable stock
 - :glass_of_milk: 8 oz (227 g) heavy cream
 - :cheese_wedge: 1 cup (100 g) Parmesan
 

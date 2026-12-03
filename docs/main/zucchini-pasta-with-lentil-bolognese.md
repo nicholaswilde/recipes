@@ -20,7 +20,7 @@ hero: assets/images/zucchini-pasta-with-lentil-bolognese.webp
 - :garlic: 4 cloves garlic
 - :carrot: 3 medium carrots
 - :salt: 1 pinch salt
-- :tomato: 26 oz (741 g) marinara sauce
+- :tomato: 26 oz (737 g) marinara sauce
 - :hot_pepper: 1 pinch red pepper flake
 - :herb: 1 tsp basil
 - :herb: 1 tsp oregano

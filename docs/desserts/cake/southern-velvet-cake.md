@@ -26,7 +26,7 @@ hero: assets/images/southern-velvet-cake.png
 - :egg: 2 eggs
 - :icecream: 1 cup [buttermilk](../../ingredients/buttermilk.md)
 - :flower_playing_cards: 2 tsp vanilla
-- :art: 2 oz (52 g) red food coloring
+- :art: 2 oz (59 ml) red food coloring
 - :coffee: 0.5 cup (42 g) plain hot coffee
 - :takeout_box: 1 tsp (2 g) white vinegar
 - :cheese_wedge: 1 [cream cheese frosting][1]

@@ -23,7 +23,7 @@ hero: assets/images/english-toffee.webp
 - :glass_of_milk: 0.13 tsp (1 g) cream of tartar
 - :flower_playing_cards: 2 tsp vanilla
 - :chocolate_bar: 1 Tbsp (11 g) dark rum (alternative)
-- :chestnut: 4 oz (70 g) bittersweet, semi-sweet, or milk chocolate
+- :chestnut: 4 oz (113 g) bittersweet, semi-sweet, or milk chocolate
 - :chestnut: 0.5 cup (43 g) almonds
 
 ## :cooking: Cookware

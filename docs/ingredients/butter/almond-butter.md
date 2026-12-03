@@ -16,7 +16,7 @@ hero: assets/images/almond-butter.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 16 oz (172 g) almonds
+- :chestnut: 16 oz (454 g) almonds
 - :salt: 0.25 tsp salt
 - :chestnut: 0.25 tsp (1 g) cinnamon (optional)
 - :baby_bottle: 0.5 tsp vanilla (optional)

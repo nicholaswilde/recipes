@@ -19,9 +19,9 @@ hero: assets/images/the-original-boston-cream-pie.webp
 === "Cake"
 
     - :egg: 7 egg
-    - :candy: 8 oz (198 g) granulated sugar
+    - :candy: 8 oz (227 g) granulated sugar
     - :bread: 1 cup (120 g) all-purpose flour
-    - :glass_of_milk: 1 oz (34 g) melted butter
+    - :glass_of_milk: 1 oz (28 g) melted butter
 
 === "Pastry Cream"
 
@@ -35,13 +35,13 @@ hero: assets/images/the-original-boston-cream-pie.webp
 
 === "Icing"
 
-    - :takeout_box: 6 oz (80 g) white fondant
-    - :bread: 3 oz (64 g) semisweet chocolate
-    - :takeout_box: 5 oz (66 g) white fondant
+    - :takeout_box: 6 oz (170 g) white fondant
+    - :bread: 3 oz (85 g) semisweet chocolate
+    - :takeout_box: 5 oz (142 g) white fondant
 
 === "Chocolate Icing"
 
-    - :bread: 6 oz (128 g) semisweet chocolate
+    - :bread: 6 oz (170 g) semisweet chocolate
     - :droplet: 2 oz (57 g) warm water
 
 === "White Icing"

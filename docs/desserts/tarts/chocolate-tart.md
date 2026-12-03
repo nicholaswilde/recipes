@@ -16,7 +16,7 @@ hero: assets/images/chocolate-tart.webp
 
 ## :salt: Ingredients - Filling
 
-- :chestnut: 8 oz (170 g) bittersweet chocolate, chopped
+- :chestnut: 8 oz (227 g) bittersweet chocolate, chopped
 - :glass_of_milk: 1 cup (227 g) heavy cream
 - :candy: 3 Tbsp (37 g) granulated sugar
 - :butter: 3 Tbsp (42 g) unsalted butter

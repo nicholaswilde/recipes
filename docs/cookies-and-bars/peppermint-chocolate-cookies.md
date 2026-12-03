@@ -28,7 +28,7 @@ hero: assets/images/peppermint-chocolate-cookies.webp
 - :chestnut: 1 tsp baking soda
 - :salt: 0.25 tsp salt
 - :bread: 1.66 cups (199 g) all-purpose flour
-- :chestnut: 4 oz (85 g) bittersweet chocolate
+- :chestnut: 4 oz (113 g) bittersweet chocolate
 - 1 Peppermint Buttercream
 - :hot_pepper: some peppermint candies (optional)
 

@@ -18,8 +18,8 @@ hero: assets/images/peppermint-fudge.webp
 - :candy: 4 cups (792 g) granulated sugar
 - :glass_of_milk: 1 12-oz can [evaporated milk][2]
 - :butter: 0.75 cup (170 g) unsalted butter
-- :bread: 12 oz (255 g) semisweet chocolate chips
-- :chestnut: 12 oz (255 g) bittersweet chocolate chips
+- :bread: 12 oz (340 g) semisweet chocolate chips
+- :chestnut: 12 oz (340 g) bittersweet chocolate chips
 - :glass_of_milk: 1 7-oz jar marshmallow creme
 - :flower_playing_cards: 0.5 tsp peppermint extract
 - :hot_pepper: 1 cup (142 g) crushed peppermint candies

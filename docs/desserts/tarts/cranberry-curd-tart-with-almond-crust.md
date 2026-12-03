@@ -29,8 +29,8 @@ hero: assets/images/cranberry-curd-tart-with-almond-crust.webp
 === "Crust"
 
     - 4 oz [almond flour][2]
-    - :chestnut: 2 oz (28 g) cornstarch
-    - :candy: 2.33 oz (58 g) granulated sugar
+    - :chestnut: 2 oz (57 g) cornstarch
+    - :candy: 2.33 oz (66 g) granulated sugar
     - :salt: 0.5 tsp salt
     - :glass_of_milk: 6 Tbsp (102 g) melted butter
     - :flower_playing_cards: 0.75 tsp (4 g) almond extract

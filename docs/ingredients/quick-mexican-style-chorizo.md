@@ -30,7 +30,7 @@ hero: assets/images/quick-mexican-style-chorizo.webp
 - :apple: 3 Tbsp (64 g) cider vinegar
 - :candy: 1.5 tsp (5 g) sugar
 - :garlic: 1 clove garlic
-- :takeout_box: 8 oz (140 g) soy meat
+- :takeout_box: 8 oz (227 g) soy meat
 
 ## :cooking: Cookware
 

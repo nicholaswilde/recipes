@@ -30,7 +30,7 @@ By weight:
 - :flower_playing_cards: 1 tsp vanilla
 - :bread: 3.5 cup (420 g) all-purpose flour
 - :salt: 0.25 tsp salt
-- :chestnut: 7 oz (98 g) semi-sweet chocolate
+- :chestnut: 7 oz (198 g) semi-sweet chocolate
 
 ## :cooking: Cookware
 

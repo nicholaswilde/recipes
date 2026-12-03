@@ -22,7 +22,7 @@ hero: assets/images/vegan-tourtiere.webp
 - :butter: 1 Tbsp (17 g) vegan butter
 - :seedling: 1 small yellow onion
 - :garlic: 3 cloves garlic
-- :mushroom: 16 oz (156 g) button mushrooms
+- :mushroom: 16 oz (454 g) button mushrooms
 - :stew: 0.75 cup [vegetable broth][3]
 - :chestnut: 3 Tbsp (21 g) cornstarch
 - :bread: 0.5 cup [Breadcrumbs](../ingredients/breadcrumbs.md)

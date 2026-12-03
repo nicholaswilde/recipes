@@ -17,7 +17,7 @@ hero: assets/images/rice-krispies.webp
 
 - :bread: 7 cups (196 g) Rice Krispies Cereal
 - :butter: 6 Tbsp (85 g) unsalted butter
-- 16 oz (86 g) marshmallows
+- 16 oz (454 g) marshmallows
 
 ## :cooking: Cookware
 

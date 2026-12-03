@@ -29,7 +29,7 @@ hero: assets/images/chocolate-cherry-cupcake-bites.webp
 - 0.33 cup + 2%Tbsp [apple butter](../../ingredients/apple-butter.md)
 - :droplet: 2 Tbsp (28 g) water
 - 1 Tbsp [almond extract](../../ingredients/extracts/almond-extract.md)
-- :cherries: 16 oz (426 g) canned dark sweet cherries in light syrup
+- :cherries: 16 oz (454 g) canned dark sweet cherries in light syrup
 - :egg: 0.5 cup (60 g) fat-free egg substitute
 
 ## :cooking: Cookware

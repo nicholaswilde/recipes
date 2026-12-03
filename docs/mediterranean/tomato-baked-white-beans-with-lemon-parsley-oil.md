@@ -26,7 +26,7 @@ hero: assets/images/tomato-baked-white-beans-with-lemon-parsley-oil.webp
 - :herb: 1 Tbsp chopped oregano
 - :salt: 0.25 tsp salt
 - :salt: 0.25 tsp pepper
-- :cheese_wedge: 6 oz (86 g) feta
+- :cheese_wedge: 6 oz (170 g) feta
 - :herb: 0.5 bunch parsley
 - :tangerine: 0.5 lemon zest
 - :tangerine: 0.5 lemon juice

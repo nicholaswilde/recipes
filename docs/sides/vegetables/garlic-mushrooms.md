@@ -25,7 +25,7 @@ hero: assets/images/garlic-mushrooms.webp
 - :herb: 1 Tbsp rosemary
 - :garlic: 1 Tbsp garlic
 - :tangerine: 1 Tbsp (14 g) lemon juice
-- :stew: 2 oz (28 g) white wine or white vermouth or vegetable stock
+- :stew: 2 oz (59 ml) white wine or white vermouth or vegetable stock
 - :herb: 2 Tbsp parsley
 - :tangerine: 1 lemon zest
 - :butter: 2 Tbsp butter

@@ -27,7 +27,7 @@ hero: assets/images/classic-margherita-pizza.webp
 - 1 lb [pizza dough][1]
 - :bread: some all-purpose flour
 - :ear_of_rice: some cornmeal
-- :cheese_wedge: 8 oz (113 g) mozzarella
+- :cheese_wedge: 8 oz (227 g) mozzarella
 - :herb: 0.25 cup basil
 - :cheese_wedge: 0.25 cup (25 g) Parmesan
 

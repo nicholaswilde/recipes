@@ -16,7 +16,7 @@ hero: assets/images/mediterranean-inspired-orzo-pasta-salad.webp
 
 ## :salt: Ingredients
 
-- :ear_of_rice: 8 oz (200 g) orzo
+- :ear_of_rice: 8 oz (227 g) orzo
 - :droplet: 0.25 cup (36 g) pasta water
 - :olive: 2 Tbsp (25 g) olive oil
 - :tangerine: 2 Tbsp (28 g) lemon juice

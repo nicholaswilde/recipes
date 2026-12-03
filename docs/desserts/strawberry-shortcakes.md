@@ -29,7 +29,7 @@ hero: assets/images/strawberry-shortcakes.webp
 
 === "Strawberries & Cream"
 
-    - :strawberry: 8 oz (167 g) strawberries
+    - :strawberry: 8 oz (227 g) strawberries
     - :candy: 1 Tbsp (12 g) granulated sugar
     - :tangerine: 0.5 tsp (2 g) lemon juice
     - :glass_of_milk: 0.5 cup (114 g) heavy cream

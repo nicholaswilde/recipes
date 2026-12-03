@@ -17,9 +17,9 @@ hero: assets/images/white-pizza.webp
 ## :salt: Ingredients
 
 - 1 [pizza dough][1]
-- :cheese_wedge: 8 oz (113 g) mozzarella cheese
+- :cheese_wedge: 8 oz (227 g) mozzarella cheese
 - :glass_of_milk: 1 cup (100 g) whole-milk [ricotta cheese](../ingredients/ricotta.md)
-- :cheese_wedge: 1 oz (14 g) Pecorino Romano cheese
+- :cheese_wedge: 1 oz (28 g) Pecorino Romano cheese
 - :garlic: 1 clove garlic
 - :olive: 2 Tbsp (25 g) olive oil
 - :salt: 0.25 tsp kosher salt

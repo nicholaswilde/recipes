@@ -22,10 +22,10 @@ hero: assets/images/graham-crackers.webp
 - :salt: 0.5 tsp salt
 - :chestnut: 0.75 tsp baking powder
 - :bread: 0.5 cup (60 g) all-purpose flour
-- :candy: 3 oz (64 g) [dark brown sugar][1]
+- :candy: 3 oz (85 g) [dark brown sugar][1]
 - :chestnut: 1 cup (96 g) graham flour
 - :butter: 6 Tbsp (85 g) unsalted butter
-- :candy: 2.25 oz (96 g) molasses
+- :candy: 2.25 oz (64 g) molasses
 - :glass_of_milk: 3 Tbsp (43 g) milk
 - :flower_playing_cards: 0.5 tsp vanilla
 

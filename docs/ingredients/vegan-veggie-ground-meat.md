@@ -17,7 +17,7 @@ hero: assets/images/vegan-veggie-ground-meat.webp
 ## :salt: Ingredients
 
 - :broccoli: 1 head cauliflower
-- :mushroom: 16 oz (156 g) Portobello mushrooms or jackfruit
+- :mushroom: 16 oz (454 g) Portobello mushrooms or jackfruit
 - :carrot: 2 medium carrots
 - :tea: 1 red onion
 - :garlic: 3 cloves garlic

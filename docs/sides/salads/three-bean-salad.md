@@ -22,8 +22,8 @@ hero: assets/images/three-bean-salad.webp
 - :salt: 0.5 tsp salt
 - :salt: 0.13 tsp pepper
 - :tea: 0.5 small red onion
-- :beans: 8 oz (85 g) yellow wax beans
-- :apple: 8 oz (85 g) Romano beans
+- :beans: 8 oz (227 g) yellow wax beans
+- :apple: 8 oz (227 g) Romano beans
 - :glass_of_milk: 1 15-oz can kidney beans
 - :herb: 0.25 cup parsley
 

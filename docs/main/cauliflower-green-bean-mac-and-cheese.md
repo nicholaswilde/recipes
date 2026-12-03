@@ -21,7 +21,7 @@ hero: assets/images/cauliflower-green-bean-mac-and-cheese.webp
 - :curry: 0.5 tsp (2 g) turmeric
 - :sweet_potato: 0.25 tsp (1 g) ground ginger
 - :salt: 0.5 tsp salt
-- :beans: 8 oz (85 g) green beans
+- :beans: 8 oz (227 g) green beans
 - :broccoli: 1 pkg cauliflower florets
 - :hot_pepper: 1 12-oz pkg red lentil pasta
 - :chestnut: 3 Tbsp (27 g) toasted crushed almonds

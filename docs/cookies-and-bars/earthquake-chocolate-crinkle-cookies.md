@@ -28,7 +28,7 @@ hero: assets/images/earthquake-chocolate-crinkle-cookies.webp
 - :glass_of_milk: 0.5 cup (113 g) unsalted butter, chilled and cubed
 - :candy: 1.5 cups (320 g) light brown sugar
 - :egg: 2 large eggs
-- :apple: 8 ounces (170 g) extra-bittersweet chocolate (70% cacao, melted and cooled)
+- :apple: 8 ounces (227 g) extra-bittersweet chocolate (70% cacao, melted and cooled)
 - :flower_playing_cards: 1 tsp vanilla extract
 - :glass_of_milk: 0.33 cup (75 g) whole milk
 - :bread: some parchment paper

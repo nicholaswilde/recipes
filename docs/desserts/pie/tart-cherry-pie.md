@@ -19,7 +19,7 @@ hero: assets/images/tart-cherry-pie.webp
 === "Filling"
 
     - :glass_of_milk: 1 [deluxe butter pastry][1]
-    - :carrot: 24 oz (339 g) frozen tart cherries
+    - :carrot: 24 oz (680 g) frozen tart cherries
     - :candy: 1 cup (198 g) granulated sugar
     - :chestnut: 2 Tbsp (14 g) cornstarch
     - :bread: 2 Tbsp (15 g) all-purpose flour

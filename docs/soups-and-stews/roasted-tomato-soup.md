@@ -33,9 +33,9 @@ hero: assets/images/roasted-tomato-soup.png
 === "Pesto"
 
     - :chestnut: 3 Tbsp (27 g) pine nuts
-    - :tea: 3 oz (64 g) sun-dried tomatoes
+    - :tea: 3 oz (85 g) sun-dried tomatoes
     - :salt: 1 pinch pepper
-    - :cheese_wedge: 2 oz (25 g) Parmesan
+    - :cheese_wedge: 2 oz (57 g) Parmesan
     - :olive: 1 dash olive oil
     - :droplet: 1 dash tomato oil
 

@@ -21,7 +21,7 @@ hero: assets/images/peanut-butter-bars-with-salted-chocolate-ganache.webp
 - :chestnut: 1 cup (270 g) creamy peanut butter
 - :salt: 0.13 tsp salt
 - :glass_of_milk: 8 Tbsp (136 g) melted butter
-- :bread: 8 oz (170 g) semisweet baking chocolate
+- :bread: 8 oz (227 g) semisweet baking chocolate
 - :salt: 0.13 tsp salt
 - :glass_of_milk: 1 cup (227 g) heavy cream
 - :salt: 1 tsp flaky sea salt

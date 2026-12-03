@@ -22,7 +22,7 @@ hero: assets/images/chocolate-cupcakes.webp
 - :chocolate_bar: 0.5 cup (54 g) cocoa powder
 - :butter: 0.25 cup (56 g) unsalted butter
 - :candy: 1 cup (198 g) granulated sugar
-- :bread: 2 oz (42 g) semisweet chocolate
+- :bread: 2 oz (57 g) semisweet chocolate
 - :egg: 2 large eggs
 - :egg: 2 large egg yolks
 - :olive: 9 Tbsp (111 g) vegetable oil

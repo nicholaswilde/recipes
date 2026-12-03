@@ -21,7 +21,7 @@ hero: assets/images/hawaiian-toffee.webp
 - :droplet: 2 Tbsp (28 g) water
 - :salt: 0.25 tsp salt
 - :flower_playing_cards: 1 tsp vanilla
-- :chocolate_bar: 4 oz (88 g) milk chocolate chips
+- :chocolate_bar: 4 oz (113 g) milk chocolate chips
 - :coconut: 1 cup (85 g) toasted coconut
 
 ## :cooking: Cookware

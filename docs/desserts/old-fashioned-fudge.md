@@ -27,7 +27,7 @@ hero: assets/images/old-fashioned-fudge.webp
 
 - :candy: 2 cups (312 g) sugar
 - :glass_of_milk: 0.67 cup (152 g) milk
-- :chocolate_bar: 2 oz (42 g) unsweetened chocolate
+- :chocolate_bar: 2 oz (57 g) unsweetened chocolate
 - :candy: 2 Tbsp (39 g) corn syrup
 - :salt: 0.25 tsp salt
 - 2 Tbsp [butter](../ingredients/butter/butter.md)

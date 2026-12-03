@@ -19,7 +19,7 @@ hero: assets/images/peach-bbq-sauce.webp
 ## :salt: Ingredients
 
 - :peach: 1.25 cups (425 g) peach preserves
-- :peach: 15 oz (319 g) sliced peaches (drained)
+- :peach: 15 oz (425 g) sliced peaches (drained)
 - :butter: 4 Tbsp (56 g) unsalted [butter](../../ingredients/butter/butter.md)
 - :onion: 0.5 small onion diced
 - :tomato: 1.5 cups ketchup

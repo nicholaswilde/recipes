@@ -29,7 +29,7 @@ hero: assets/images/ina-garten's-coconut-cake.webp
     - :chestnut: 1 tsp baking soda
     - :salt: 0.5 tsp salt
     - :glass_of_milk: 1 cup (227 g) milk
-    - :coconut: 4 oz (42 g) sweetened shredded coconut
+    - :coconut: 4 oz (113 g) sweetened shredded coconut
 
 === "Frosting"
 
@@ -38,7 +38,7 @@ hero: assets/images/ina-garten's-coconut-cake.webp
     - :flower_playing_cards: 0.75 tsp vanilla
     - :flower_playing_cards: 0.25 tsp (1 g) almond extract
     - :candy: 1 lb confectioners’ sugar
-    - :coconut: 6 oz (64 g) sweetened shredded coconut
+    - :coconut: 6 oz (170 g) sweetened shredded coconut
 
 ## :cooking: Cookware
 

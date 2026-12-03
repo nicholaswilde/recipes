@@ -25,7 +25,7 @@ hero: assets/images/vegetarian-tacos.png
     - :chestnut: 1 tsp (3 g) cumin
     - :salt: some salt
     - :salt: some pepper
-    - :mushroom: 8 oz (78 g) mushrooms, thinly sliced
+    - :mushroom: 8 oz (227 g) mushrooms, thinly sliced
     - :beans: 0.5 red onions, sliced
     - :candy: 2 ears sweet corn
     - :garlic: 1 Tbsp garlic

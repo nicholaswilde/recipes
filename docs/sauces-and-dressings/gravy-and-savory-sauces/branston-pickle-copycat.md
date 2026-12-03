@@ -20,7 +20,7 @@ hero: assets/images/branston-pickle-copycat.webp
 - :broccoli: 1 cup (100 g) cauliflower
 - :seedling: 1 cup (96 g) yellow onion
 - :green_apple: 1 Granny Smith or other tart apple
-- :grapes: 3 ounces (56 g) pitted Medjool dates
+- :grapes: 3 ounces (85 g) pitted Medjool dates
 - :tangerine: 2 Tbsp (28 g) lemon juice
 - :candy: 1 cup (213 g) dark brown sugar
 - :wine_glass: 1 cup malt vinegar

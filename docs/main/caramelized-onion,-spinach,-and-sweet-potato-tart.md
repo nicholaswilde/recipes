@@ -22,13 +22,13 @@ hero: assets/images/caramelized-onion,-spinach,-and-sweet-potato-tart.webp
 - :olive: 4 Tbsp (50 g) olive oil
 - :seedling: 1 large yellow onion
 - :salt: 0.5 tsp salt
-- :mushroom: 8 oz (78 g) button mushrooms
+- :mushroom: 8 oz (227 g) button mushrooms
 - :wine_glass: 0.5 cup (53 g) dry white wine
 - :salt: 0.25 tsp pepper
 - :leafy_green: 12 cups spinach
 - :hot_pepper: 0.25 tsp (1 g) red pepper flakes
 - :cheese_wedge: 0.2 cup (23 g) feta cheese
-- :corn: 10 oz (300 g) sweet potatoes
+- :corn: 10 oz (283 g) sweet potatoes
 - :apple: some dill
 
 ## :cooking: Cookware

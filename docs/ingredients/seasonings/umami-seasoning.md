@@ -16,7 +16,7 @@ hero: assets/images/umami-seasoning.webp
 
 ## :salt: Ingredients
 
-- :mushroom: 1 oz (18 g) dried mushrooms
+- :mushroom: 1 oz (28 g) dried mushrooms
 - :candy: 0.25 cup (24 g) granulated onion
 - :chestnut: 2 Tbsp mustard powder
 - :salt: 1 Tbsp salt

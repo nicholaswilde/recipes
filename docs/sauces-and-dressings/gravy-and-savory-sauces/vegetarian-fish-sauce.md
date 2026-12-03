@@ -18,7 +18,7 @@ hero: assets/images/vegetarian-fish-sauce.webp
 === "Simmered Shiitake Version"
 
     - :droplet: 3 cups (681 g) water
-    - :mushroom: 0.25 oz (5 g) dried sliced shiitake mushrooms
+    - :mushroom: 0.25 oz (7 g) dried sliced shiitake mushrooms
     - :salt: 3 Tbsp salt
     - :takeout_box: 2 Tbsp (18 g) soy sauce
 

@@ -18,7 +18,7 @@ hero: assets/images/lemon-bread.png
 === "Bread"
 
     - :bread: 1.5 cups (180 g) all-purpose flour
-    - :candy: 3.4 oz (47 g) instant lemon pudding mix
+    - :candy: 3.4 oz (96 g) instant lemon pudding mix
     - :chestnut: 1.2 tsp baking powder
     - :chestnut: 0.5 tsp baking soda
     - :salt: 0.5 tsp salt

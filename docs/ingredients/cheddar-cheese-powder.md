@@ -15,7 +15,7 @@ hero: assets/images/cheddar-cheese-powder.webp
 
 ## :salt: Ingredients
 
-- :cheese_wedge: 8 oz (114 g) cheddar cheese
+- :cheese_wedge: 8 oz (227 g) cheddar cheese
 
 ## :cooking: Cookware
 

@@ -62,7 +62,7 @@ hero: assets/images/basic-sweet-babka.webp
         - :butter: 0.75 cup (170 g) unsalted butter
         - :candy: 0.5 cup (99 g) granulated sugar
         - :chocolate_bar: 0.33 cup (28 g) unsweetened cocoa powder
-        - :chestnut: 6 oz (128 g) dark chocolate
+        - :chestnut: 6 oz (170 g) dark chocolate
         - :chestnut: 0.25 tsp (1 g) cinnamon
         - :salt: 1 pinch salt
 
@@ -71,7 +71,7 @@ hero: assets/images/basic-sweet-babka.webp
         - :butter: 85 g unsalted butter
         - :candy: 0.25 cup (50 g) granulated sugar
         - :chocolate_bar: 0.16 cup (13 g) unsweetened cocoa powder
-        - :chestnut: 3 oz (64 g) dark chocolate
+        - :chestnut: 3 oz (85 g) dark chocolate
         - :chestnut: 0.125 tsp (1 g) cinnamon
         - :salt: 1 pinch salt
 

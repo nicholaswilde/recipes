@@ -33,7 +33,7 @@ hero: assets/images/eggplant-parmigiana.webp
     - :salt: 0.5 tsp salt
     - :olive: 0.5 cup (99 g) vegetable oil
     - :eggplant: 3 medium eggplant
-    - :cheese_wedge: 10.5 oz (148 g) mozzarella
+    - :cheese_wedge: 10.5 oz (298 g) mozzarella
     - :cheese_wedge: 3 Tbsp Pecorino
 
 ## :cooking: Cookware

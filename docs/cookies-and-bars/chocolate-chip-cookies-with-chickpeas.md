@@ -23,7 +23,7 @@ hero: assets/images/chocolate-chip-cookies-with-chickpeas.webp
 - :egg: 2 large egg whites
 - :flower_playing_cards: 2 tsp vanilla
 - :baby_bottle: 1 15-oz can chickpeas
-- :bread: 12 oz (255 g) semisweet chocolate chips
+- :bread: 12 oz (340 g) semisweet chocolate chips
 - :leafy_green: 0.75 cup (85 g) walnuts (optional)
 - :leafy_green: 0.75 cup (128 g) raisins (optional)
 - :bread: 2 cups (240 g) all-purpose flour

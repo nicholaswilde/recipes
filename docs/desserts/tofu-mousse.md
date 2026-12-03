@@ -20,7 +20,7 @@ hero: assets/images/tofu-mousse.webp
 - :custard: 1 10-oz block silken tofu
 - :chocolate_bar: 2 tsp (4 g) unsweetened cocoa powder
 - :honey_pot: 4 Tbsp (78 g) maple syrup
-- :chocolate_bar: 3.5 oz (74 g) 70% dark chocolate
+- :chocolate_bar: 3.5 oz (99 g) 70% dark chocolate
 - :apple: some coconut yogurt (optional)
 - :apple: some fresh raspberries (optional)
 - :hot_pepper: some chocolate flakes (optional)

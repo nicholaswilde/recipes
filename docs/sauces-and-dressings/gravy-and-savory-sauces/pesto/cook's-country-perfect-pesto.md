@@ -22,7 +22,7 @@ hero: assets/images/cook's-country-perfect-pesto.webp
 - :olive: 0.75 cup (150 g) olive oil, divided
 - :herb: 4 oz basil stems
 - :salt: 2.25 tsp salt, divided
-- :cheese_wedge: 1.25 oz (16 g) Parmesan
+- :cheese_wedge: 1.25 oz (35 g) Parmesan
 - :garlic: 2 cloves garlic
 
 ## :cooking: Cookware

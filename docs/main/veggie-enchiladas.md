@@ -25,7 +25,7 @@ hero: assets/images/veggie-enchiladas.webp
 ## :salt: Ingredients
 
 - :droplet: 2 tsp (9 g) canola oil
-- :mushroom: 8 oz (78 g) portobello mushrooms
+- :mushroom: 8 oz (227 g) portobello mushrooms
 - :mushroom: 1 cup (106 g) white mushrooms
 - :cucumber: 1 zucchini
 - :tea: 4 scallions

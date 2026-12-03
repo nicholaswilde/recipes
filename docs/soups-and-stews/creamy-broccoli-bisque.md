@@ -29,7 +29,7 @@ hero: assets/images/creamy-broccoli-bisque.webp
     - :sweet_potato: 1 cup (184 g) potato
     - :stew: 4 cups (792 g) vegetable stock
     - :glass_of_milk: 0.66 cups (150 g) heavy cream
-    - :cheese_wedge: 2.66 oz (38 g) English cheddar cheese
+    - :cheese_wedge: 2.66 oz (75 g) English cheddar cheese
     - :salt: some salt
     - :salt: some pepper
     - :carrot: 0.33 carrot
@@ -48,7 +48,7 @@ hero: assets/images/creamy-broccoli-bisque.webp
     - :sweet_potato: 3 cups (639 g) potatoes
     - :stew: 10 cups (1980 g) vegetable stock
     - :glass_of_milk: 2 cups (454 g) heavy cream
-    - :cheese_wedge: 8 oz (114 g) English cheddar cheese
+    - :cheese_wedge: 8 oz (227 g) English cheddar cheese
     - :salt: some salt
     - :salt: some pepper
     - :carrot: 1 carrot

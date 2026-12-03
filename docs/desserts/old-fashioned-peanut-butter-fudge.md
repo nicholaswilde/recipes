@@ -18,7 +18,7 @@ hero: assets/images/old-fashioned-peanut-butter-fudge.webp
 
 ## :salt: Ingredients
 
-- :chocolate_bar: 14 oz (298 g) white chocolate chips
+- :chocolate_bar: 14 oz (397 g) white chocolate chips
 - :peanuts: 2 cups (540 g) [creamy peanut butter][2]
 - :glass_of_milk: 1 14-oz can [sweetened condensed milk][1]
 - :flower_playing_cards: 0.5 tsp vanilla

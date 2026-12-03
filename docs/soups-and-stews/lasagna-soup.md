@@ -17,14 +17,14 @@ hero: assets/images/lasagna-soup.webp
 ## :salt: Ingredients
 
 - :stew: 6 cups reduced-sodium chicken broth
-- :tomato: 15 oz (435 g) [tomato sauce](../sauces-and-dressings/gravy-and-savory-sauces/tomato-sauce.md)
-- :tomato: 14.5 oz (308 g) diced tomatoes (undrained)
+- :tomato: 15 oz (425 g) [tomato sauce](../sauces-and-dressings/gravy-and-savory-sauces/tomato-sauce.md)
+- :tomato: 14.5 oz (411 g) diced tomatoes (undrained)
 - :onion: 1 cup (96 g) onion (chopped)
 - :hot_pepper: 1 cup (156 g) red, yellow, or orange bell pepper (chopped)
 - :herb: 2 tsp (5 g) dried [Italian seasoning](../ingredients/seasonings/italian-seasoning.md) (crushed)
 - :garlic: 3 cloves garlic (minced)
 - :cut_of_meat: 1 lb uncooked bulk Italian sausage
-- :spaghetti: 10 oz (355 g) dried lasagna noodles (broken into bite-size pieces)
+- :spaghetti: 10 oz (283 g) dried lasagna noodles (broken into bite-size pieces)
 - :leafy_green: 4 cups (568 g) fresh spinach (torn)
 - :glass_of_milk: 15 oz (426 g) whole-milk [ricotta](../ingredients/ricotta.md)
 - :cheese_wedge: 1 Shredded Parmesan cheese

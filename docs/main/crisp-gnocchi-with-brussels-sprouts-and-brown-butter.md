@@ -22,7 +22,7 @@ hero: assets/images/crisp-gnocchi-with-brussels-sprouts-and-brown-butter.webp
 - :salt: some black pepper
 - :hot_pepper: 0.5 tsp (2 g) red-pepper flakes
 - :olive: 1 Tbsp (12 g) extra-virgin olive oil
-- :sweet_potato: 18 ounces (342 g) potato gnocchi
+- :sweet_potato: 18 ounces (510 g) potato gnocchi
 - :butter: 6 Tbsp (85 g) unsalted butter
 - :honey_pot: 0.5 tsp honey
 - :cheese_wedge: some Parmesan

@@ -15,7 +15,7 @@ hero: assets/images/lemon-tart.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 10 oz (178 g) pine nuts
+- :chestnut: 10 oz (283 g) pine nuts
 - :candy: 1/3 cup (52 g) sugar
 - :bread: 1 lb all-purpose flour
 - :butter: 8 oz (226 g) unsalted butter

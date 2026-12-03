@@ -17,7 +17,7 @@ hero: assets/images/chocolate-mousse-pie-with-joe-joe's-crust.webp
 
 - :bread: 25 Joe-Joe's cookies
 - :glass_of_milk: 4 Tbsp (68 g) melted butter
-- :chestnut: 8 oz (170 g) dark chocolate
+- :chestnut: 8 oz (227 g) dark chocolate
 - :butter: 4 Tbsp butter
 - :baby_bottle: 4 egg yolks
 - :beans: 4 egg whites

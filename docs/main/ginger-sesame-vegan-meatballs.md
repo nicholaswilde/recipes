@@ -18,7 +18,7 @@ hero: assets/images/ginger-sesame-vegan-meatballs.webp
 
 === "Meatballs"
 
-    - :mushroom: 8 oz (78 g) mushrooms
+    - :mushroom: 8 oz (227 g) mushrooms
     - :seedling: 0.5 cup (48 g) chopped onion
     - :beans: 1 can [black beans][1]
     - :garlic: 4 cloves garlic

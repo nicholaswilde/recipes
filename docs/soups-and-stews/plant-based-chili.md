@@ -25,7 +25,7 @@ hero: assets/images/plant-based-chili.webp
 - :herb: 0.5 tsp oregano
 - :salt: 0.5 tsp salt
 - :salt: 0.25 tsp pepper
-- :glass_of_milk: 12 oz (144 g) plant-based ground meat
+- :glass_of_milk: 12 oz (340 g) plant-based ground meat
 - :glass_of_milk: 1 15-oz can kidney beans
 - :glass_of_milk: 1 28-oz can tomatoes
 - :apple: 1 15-oz can tomato sauce

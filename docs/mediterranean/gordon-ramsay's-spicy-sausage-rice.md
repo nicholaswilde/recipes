@@ -25,7 +25,7 @@ hero: assets/images/gordon-ramsay's-spicy-sausage-rice.webp
 - :herb: 5 veggie Italian sausage
 - :hot_pepper: 1 tsp smoked paprika
 - :wine_glass: 200 g uncooked rice
-- :wine_glass: 3 oz (40 g) white wine
+- :wine_glass: 3 oz (89 ml) white wine
 - :stew: 2 cups (396 g) vegetable stock
 - :tea: 4 scallions
 - :tomato: 1 tomato

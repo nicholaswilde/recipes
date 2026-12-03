@@ -20,7 +20,7 @@ hero: assets/images/mexican-rice.webp
 - :beans: 1 cup (198 g) finely chopped white onion
 - :garlic: 2 cloves garlic
 - :stew: 2 cups low sodium chicken broth
-- :apple: 8 ounces (232 g) tomato sauce
+- :apple: 8 ounces (227 g) tomato sauce
 - :hot_pepper: 1 teaspoon (2 g) chili powder
 - :chestnut: 0.5 teaspoon (2 g) ground cumin
 - :herb: 0.5 teaspoon (1 g) dried oregano

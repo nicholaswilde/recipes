@@ -28,7 +28,7 @@ hero: assets/images/vegan-jambalaya.webp
 - :salt: 1 tsp salt
 - :hot_pepper: 0.25 tsp cayenne pepper
 - :herb: 1 tsp (3 g) dried thyme
-- :hot_pepper: 14 oz (248 g) crushed tomatoes
+- :hot_pepper: 14 oz (397 g) crushed tomatoes
 - :apple: 2 tsp (9 g) [Vegetarian Worcestershire Sauce][2]
 - :bread: 1.5 cups (297 g) long grain white rice
 - :droplet: 2.75 cups (624 g) water

@@ -15,7 +15,7 @@ hero: assets/images/best-ever-succotash.webp
 
 ## :salt: Ingredients
 
-- :beans: 10 ounces (175 g) fresh or frozen baby lima beans
+- :beans: 10 ounces (283 g) fresh or frozen baby lima beans
 - :bacon: 4 center-cut bacon slices
 - :tea: 1 cup (140 g) chopped sweet onion
 - :apple: 4 ounces fresh okra
@@ -24,7 +24,7 @@ hero: assets/images/best-ever-succotash.webp
 - :salt: 0.25 tsp kosher salt
 - :salt: 0.25 tsp (1 g) black pepper
 - :butter: 3 tbsp butter
-- :tomato: 5 ounces (210 g) cherry tomatoes
+- :tomato: 5 ounces (142 g) cherry tomatoes
 - :herb: 0.25 cup (10 g) fresh basil
 
 ## :cooking: Cookware

@@ -20,7 +20,7 @@ hero: assets/images/pumpkin-cream-cheese-muffins.webp
 - :egg: 1 egg yolk
 - :flower_playing_cards: 0.5 tsp vanilla extract
 - :bread: 3 cups (360 g) all-purpose flour
-- :candy: 3.4 oz (47 g) instant vanilla pudding mix
+- :candy: 3.4 oz (96 g) instant vanilla pudding mix
 - :chestnut: 2 tsp baking soda
 - :salt: 1 tsp salt
 - :chestnut: 1.5 tsp (4 g) ground cinnamon

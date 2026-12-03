@@ -15,7 +15,7 @@ hero: assets/images/vegan-baked-beans.webp
 
 ## :salt: Ingredients
 
-- :glass_of_milk: 16 oz (200 g) dried great northern beans
+- :glass_of_milk: 16 oz (454 g) dried great northern beans
 - :tangerine: 2 cups (448 g) bean juice
 - 2 cups [vegetable broth][2]
 - :tea: 1 onion

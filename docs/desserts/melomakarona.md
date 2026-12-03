@@ -42,7 +42,7 @@ hero: assets/images/melomakarona.webp
 
 === "Walnut Topping"
 
-    - :beans: 8 oz (113 g) finely chopped walnuts
+    - :beans: 8 oz (227 g) finely chopped walnuts
     - :chestnut: 1 tsp (4 g) cinnamon
     - :chestnut: 0.13 tsp cloves
 

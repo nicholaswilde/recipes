@@ -34,7 +34,7 @@ hero: assets/images/cheesy-classic-lasagna.webp
 - :herb: 1 tsp (2 g) dried basil leaves
 - :herb: 1 tsp (2 g) dried oregano leaves
 - :herb: 0.5 tsp (1 g) dried marjoram leaves
-- :blue_circle: 15 oz (225 g) [ricotta](../ingredients/ricotta.md) cheese
+- :blue_circle: 15 oz (425 g) [ricotta](../ingredients/ricotta.md) cheese
 - :cheese: 0.5 cup (50 g) Parmesan cheese
 - :egg: 3 [eggs](../ingredients/eggs.md)
 - :salt: 0.5 tsp salt

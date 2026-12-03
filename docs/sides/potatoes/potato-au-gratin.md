@@ -22,9 +22,9 @@ hero: assets/images/potato-au-gratin.webp
 - :garlic: 8 cloves garlic
 - :salt: some salt
 - :salt: some pepper
-- :cheese_wedge: 4 oz (57 g) cheddar
+- :cheese_wedge: 4 oz (113 g) cheddar
 - 4 oz Gruyere
-- :cheese_wedge: 2 oz (28 g) Mozzarella
+- :cheese_wedge: 2 oz (57 g) Mozzarella
 - :butter: some butter
 
 ## :cooking: Cookware

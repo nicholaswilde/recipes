@@ -18,7 +18,7 @@ hero: assets/images/cilantro-dressing.webp
 - :wine_glass: 0.33 cup (9 g) rice vinegar
 - :olive: 4 Tbsp (50 g) olive oil
 - 0.25 cup [mayonnaise][2]
-- :cheese_wedge: 3 oz (43 g) cotija cheese or [queso fresco][3]
+- :cheese_wedge: 3 oz (85 g) cotija cheese or [queso fresco][3]
 - :tangerine: 1 lime juice
 - :garlic: 1 clove garlic
 - :hot_pepper: 1 jalapeño

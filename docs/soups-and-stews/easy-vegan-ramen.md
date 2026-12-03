@@ -25,7 +25,7 @@ hero: assets/images/easy-vegan-ramen.webp
     - :seedling: 1 medium yellow onion
     - 6 cups [Vegetable Broth](../ingredients/vegetable-broth.md)
     - :apple: 2 Tbsp (28 g) tamari or soy sauce
-    - :mushroom: 0.5 oz (5 g) dehydrated shiitake mushrooms
+    - :mushroom: 0.5 oz (14 g) dehydrated shiitake mushrooms
     - :olive: 1 tsp (5 g) sesame oil
     - :takeout_box: 1 Tbsp (18 g) white or yellow miso paste
     - 8 oz ramen noodles

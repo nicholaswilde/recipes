@@ -21,7 +21,7 @@ hero: assets/images/bordeaux.webp
 - :coffee: 1 tsp (3 g) instant coffee
 - :salt: 0.13 tsp salt
 - :candy: 2 cups (400 g) powdered sugar
-- :chestnut: 12 oz (255 g) dark chocolate
+- :chestnut: 12 oz (340 g) dark chocolate
 - :butter: 1 tbsp butter
 
 ## :cooking: Cookware

@@ -15,7 +15,7 @@ hero: assets/images/ikarian-longevity-stew.webp
 === "serves 4"
 
     - :herb: 2 bay leaves
-    - :beans: 8 oz (175 g) black-eyed peas
+    - :beans: 8 oz (227 g) black-eyed peas
     - :cucumber: 1 bunch chopped dill
     - :seedling: 1 fennel bulb
     - :garlic: 4 garlic
@@ -29,7 +29,7 @@ hero: assets/images/ikarian-longevity-stew.webp
 === "serves 8"
 
     - :herb: 4 bay leaves
-    - :beans: 16 oz (350 g) black-eyed peas
+    - :beans: 16 oz (454 g) black-eyed peas
     - :cucumber: 2 bunches chopped dill
     - :seedling: 2 fennel bulbs
     - :chestnut: 8 garlic cloves

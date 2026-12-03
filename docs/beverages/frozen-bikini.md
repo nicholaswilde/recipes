@@ -30,7 +30,7 @@ hero: assets/images/frozen-bikini.webp
 - :tangerine: 2 oz (56 g) orange juice
 - :peach: 3 oz peach nectar
 - :tangerine: 1 splash lemon juice
-- :ice_cube: 4 oz (71 g) crushed ice
+- :ice_cube: 4 oz (113 g) crushed ice
 - :champagne: 1 oz champagne
 
 ## :cooking: Cookware

@@ -19,7 +19,7 @@ hero: assets/images/lemon-garlic-orzo-with-roasted-veggies.webp
 - :mushroom: 1.5 cups (117 g) cremini mushrooms
 - :hot_pepper: 1 cup (142 g) bell peppers
 - 1 lb asparagus
-- :apple: 12 oz (504 g) cherry tomatoes
+- :apple: 12 oz (340 g) cherry tomatoes
 - :garlic: 2 tsp garlic
 - :garlic: 0.5 cup shallot
 - :olive: 2 Tbsp (25 g) olive oil

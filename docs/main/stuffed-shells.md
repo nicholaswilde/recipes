@@ -19,7 +19,7 @@ hero: assets/images/stuffed-shells.webp
 
 ## :salt: Ingredients
 
-- :ribbon: 12 oz (218 g) jumbo pasta shells
+- :ribbon: 12 oz (340 g) jumbo pasta shells
 - :blue_circle: 15 oz package [ricotta cheese](../ingredients/ricotta.md)
 - :baby_bottle: 2 large eggs (lightly beaten)
 - :cheese_wedge: 1 cup (113 g) jack cheese (shredded)
@@ -28,7 +28,7 @@ hero: assets/images/stuffed-shells.webp
 - :apple: 1 box frozen chopped spinach (thawed and drained)
 - :salt: 0.5 tsp salt
 - :salt: 0.25 tsp (1 g) black pepper
-- :tomato: 24 oz (684 g) marinara sauce
+- :tomato: 24 oz (680 g) marinara sauce
 - :cheese_wedge: some extra mozzarella cheese (optional)
 
 ## :cooking: Cookware

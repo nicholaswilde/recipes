@@ -18,7 +18,7 @@ hero: assets/images/bride's-cake-with-raspberry-filling-and-white-chocolate-fros
 ## :salt: Ingredients
 
 - :stew: some solid vegetable shortening
-- :bread: 18.25 oz (256 g) plain white cake mix
+- :bread: 18.25 oz (517 g) plain white cake mix
 - :glass_of_milk: 1 cup (227 g) whole milk
 - :butter: 8 Tbsp (113 g) unsalted butter
 - :egg: 3 eggs

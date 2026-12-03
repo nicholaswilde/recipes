@@ -19,7 +19,7 @@ hero: assets/images/butternut-squash-pasta-with-walnuts-and-sage.webp
 - :olive: 1 Tbsp (12 g) olive oil
 - :salt: some salt
 - :salt: some pepper
-- :bread: 6 oz (109 g) spaghetti or linguine pasta
+- :bread: 6 oz (170 g) spaghetti or linguine pasta
 - :butter: 1 Tbsp butter
 - :garlic: 1 small shallot
 - :herb: 0.25 cup sage

@@ -31,7 +31,7 @@ hero: assets/images/spinach-cheese-squares.webp
 - :salt: 1 tsp salt
 - 1 tsp [baking powder](../ingredients/baking-powder.md)
 - :cheese: 1 lb sharp cheddar cheese
-- :leafy_green: 20 oz (380 g) frozen chopped spinach
+- :leafy_green: 20 oz (567 g) frozen chopped spinach
 
 ## :cooking: Cookware
 

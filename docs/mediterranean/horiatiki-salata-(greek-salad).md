@@ -32,7 +32,7 @@ hero: assets/images/horiatiki-salata-(greek-salad).webp
 - :olive: 2 Tbsp capers
 - :salt: some salt
 - :salt: some pepper
-- :cheese_wedge: 8 oz (114 g) feta
+- :cheese_wedge: 8 oz (227 g) feta
 - :herb: some oregano
 - :olive: 1 Tbsp (12 g) olive oil
 

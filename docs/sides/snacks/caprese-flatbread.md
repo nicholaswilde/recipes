@@ -18,7 +18,7 @@ hero: assets/images/caprese-flatbread.webp
 
 - 2 large flatbread or [naan][2]
 - 0.5 cup [Balsamic Pesto][1]
-- :cheese_wedge: 8 oz (113 g) mozzarella
+- :cheese_wedge: 8 oz (227 g) mozzarella
 - :tea: 1 cup (170 g) red and/or yellow cherry or grape tomatoes
 - :herb: some basil
 - :apple: some balsamic glaze (optional)
