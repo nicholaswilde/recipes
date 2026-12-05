@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "recipes",
+  "description": "Add your description here",
+  "folders": [
+    "docs"
+  ],
+  "excludeFolders": [
+    "scratch",
+    "scripts"
+  ]
+}
