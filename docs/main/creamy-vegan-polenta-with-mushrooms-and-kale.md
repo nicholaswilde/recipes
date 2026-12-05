@@ -23,7 +23,7 @@ hero: assets/images/creamy-vegan-polenta-with-mushrooms-and-kale.webp
 - :salt: some black pepper
 - :olive: 3 Tbsp (38 g) olive oil
 - :seedling: 1 small yellow onion
-- :mushroom: 1 lb cremini mushrooms
+- :mushroom: 1 lb (454 g) cremini mushrooms
 - :herb: 2 tsp rosemary
 - :garlic: 4 cloves garlic
 - :hot_pepper: 1 pinch red-pepper flakes

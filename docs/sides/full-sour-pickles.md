@@ -15,7 +15,7 @@ hero: assets/images/full-sour-pickles.png
 
 ## :salt: Ingredients
 
-- :cucumber: 1 pound cucumbers
+- :cucumber: 1 pound (454 g) cucumbers
 - :droplet: water (to fill)
 - :salt: sea salt (5% of water weight in grams)
 

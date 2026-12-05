@@ -36,7 +36,7 @@ hero: assets/images/guinness-chocolate-cake.webp
 
 ### Frosting
 
-- :cheese_wedge: 8 oz (224 g) Full-fat brick cream cheese, softened
+- :cheese_wedge: 8 oz (227 g) Full-fat brick cream cheese, softened
 - :butter: 1/2 cup (115 g) Unsalted butter, softened
 - :candy: 3 1/2 cups (420 g) Confectioners’ sugar
 - :chestnut: 1/2 cup (41 g) Unsweetened cocoa powder

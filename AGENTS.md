@@ -190,7 +190,7 @@ This project is a personal recipe collection managed as a documentation site usi
 - **Ingredients:** Prefix each ingredient with its corresponding emoji shortcode from `includes/emoji.yaml`. The emoji must precede the measurement (e.g., `:bread: 1/2 cup (60 g) all-purpose flour`).
 - **Cookware:** Prefix each cookware item with its corresponding emoji shortcode from `includes/emoji.yaml`.
 - **Measurements & Gram Conversions:**
-    - Standard unit abbreviations: `Tbsp`, `tsp`, `cup`, `lbs`.
+    - Standard unit abbreviations: `Tbsp`, `tsp`, `cup`, `fl oz`, `oz`, `lbs`.
     - Volumetric to weight conversions: Provide gram conversions in parentheses for major ingredients (e.g., `2 cups (240 g) all-purpose flour`). Reference [docs/reference/measuring.md](file:///home/nicholas/git/nicholaswilde/recipes/docs/reference/measuring.md) or the King Arthur Baking Ingredient Weight Chart.
     - Exceptions: Omit gram conversions for small amounts (teaspoons/tablespoons) of spices, herbs, and seasonings.
 - **Instructions:** Numbered steps focusing on concise, actionable tasks.
@@ -211,6 +211,7 @@ Recipes are authored in `.cook` files following the Cooklang specification and p
 - **Cookware:** Use `#cookware{}` syntax (e.g., `#frying pan{}`).
 - **Timers & Time Ranges:** Use `~{duration%unit}`. For time ranges, place the longest duration inside the timer block and the shortest outside using `to` (e.g., `7 to ~{8%minutes}`, never `~{7-8%minutes}`).
 - **Clean Formatting:** Use standard decimals or fractions (`1.5`, `1/8`); avoid HTML entities like `&amp; 1/2`.
+- **Ounces vs. Fluid Ounces (`%oz` vs. `%fl oz`):** `cook-docs` v0.9.8+ treats `%oz` as avoirdupois weight (converting directly to grams) and `%fl oz` as volume (looking up density in `includes/weights.yaml`). Use `%fl oz` for volume-measured liquids (oils, syrups, vinegars, wine, stock, juices, spirits, coffee, extracts); reserve `%oz` for solids and weight-measured baking liquids.
 - **Validation:** Always validate `.cook` files with `task validate-cook FILE="path/to/recipe.cook"`.
 
 ## Markdown & Content Tabs Style Guide

@@ -15,13 +15,13 @@ hero: assets/images/kroket.webp
 
 ## :salt: Ingredients
 
-- :apple: 1 lb ground beef
+- :apple: 1 lb (454 g) ground beef
 - :droplet: 5 cups (1135 g) water
 - :apple: 1 Tbsp (14 g) [Vegetarian Worcestershire Sauce][1]
 - :salt: 1.5 tsp salt
 - :salt: 1 tsp pepper
 - 0.5 tsp chives
-- :butter: 4 oz butter
+- :butter: 4 oz (113 g) butter
 - :bread: 1 cup (120 g) all-purpose flour
 - :beans: 1 cup (112 g) Italian seasoned [Breadcrumbs](../../ingredients/breadcrumbs.md)
 - :beans: 1 egg white

@@ -15,8 +15,8 @@ hero: assets/images/jean-pierre's-vegetable-stock.webp
 
 ## :salt: Ingredients
 
-- :carrot: 2 lbs carrots
-- :tea: 2 lbs onion
+- :carrot: 2 lbs (907 g) carrots
+- :tea: 2 lbs (907 g) onion
 - :leafy_green: 1 stock celery
 - :tea: 2 leeks
 - :glass_of_milk: 1 28-oz can tomatoes

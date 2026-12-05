@@ -26,7 +26,7 @@ hero: assets/images/penne-alla-vodka.webp
 - :salt: 2 tsp salt
 - :salt: some pepper
 - :salt: 2 Tbsp salt
-- :spaghetti: 0.75 lb penne pasta
+- :spaghetti: 0.75 lb (340 g) penne pasta
 - :herb: 2 Tbsp (5 g) fresh oregano
 - :glass_of_milk: 1 cup (227 g) heavy cream
 - :salt: 1 tsp salt

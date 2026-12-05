@@ -16,7 +16,7 @@ hero: assets/images/mashed-sweet-potatoes-with-caramelized-shallots.webp
 
 ## :salt: Ingredients
 
-- :corn: 2.5 lbs sweet potatoes
+- :corn: 2.5 lbs (1134 g) sweet potatoes
 - :garlic: 4 shallots
 - :olive: 3 Tbsp (38 g) olive oil
 - :salt: 0.75 tsp salt

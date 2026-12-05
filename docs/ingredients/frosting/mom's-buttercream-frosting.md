@@ -16,7 +16,7 @@ hero: assets/images/mom's-buttercream-frosting.webp
 
 ## :salt: Ingredients
 
-- :candy: 1 lb confectioner's sugar
+- :candy: 1 lb (454 g) confectioner's sugar
 - :butter: 0.33 cup (90 g) soft butter
 - :glass_of_milk: 0.25 cup (57 g) milk
 - :salt: 0.25 tsp salt

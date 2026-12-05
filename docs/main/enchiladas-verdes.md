@@ -16,7 +16,7 @@ hero: assets/images/enchiladas-verdes.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 1 lb Russet potatoes
+- :sweet_potato: 1 lb (454 g) Russet potatoes
 - :olive: 1 Tbsp (12 g) olive oil
 - :tea: 1 onion
 - :garlic: 2 cloves garlic

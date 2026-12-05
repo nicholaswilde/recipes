@@ -16,7 +16,7 @@ hero: assets/images/vegan-bacon.webp
 
 ## :salt: Ingredients
 
-- :cheese_wedge: 4 oz extra-firm tofu
+- :cheese_wedge: 4 oz (113 g) extra-firm tofu
 - :olive: 2 tsp (8 g) olive oil
 - :olive: 2 Tbsp (25 g) olive oil
 - :apple: 2 Tbsp (28 g) low-sodium soy sauce or tamari

@@ -21,7 +21,7 @@ tags:
 - :onion: 1/2 small white onion
 - :salt: 1.5 tsp salt
 - 1/2 tsp white pepper
-- :cheese: 24 oz [cream cheese](../../ingredients/cream-cheese.md)
+- :cheese: 24 oz (680 g) [cream cheese](../../ingredients/cream-cheese.md)
 
 ## :cooking: Cookware
 

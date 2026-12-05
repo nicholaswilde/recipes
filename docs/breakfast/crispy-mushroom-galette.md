@@ -23,7 +23,7 @@ hero: assets/images/crispy-mushroom-galette.webp
 - :salt: some salt
 - :salt: some pepper
 - :olive: 2 Tbsp (25 g) olive oil
-- :mushroom: 1 lb shiitake, cremini, oyster, and/or maitake mushrooms
+- :mushroom: 1 lb (454 g) shiitake, cremini, oyster, and/or maitake mushrooms
 - :garlic: 5 cloves garlic
 - :herb: 2 sprigs rosemary
 - :olive: 1 [flaky olive oil dough][2]

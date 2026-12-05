@@ -18,7 +18,7 @@ hero: assets/images/easiest-ever-macaroni-&-cheese.webp
 
 - :droplet: 1.5 cups (340 g) water
 - :glass_of_milk: 1 cup (227 g) milk
-- 8 oz elbow macaroni
+- 8 oz (227 g) elbow macaroni
 - :cheese_wedge: 4 oz (113 g) American cheese (shredded, from deli)
 - :cheese_wedge: 4 oz (113 g) extra-sharp cheddar
 - 0.5 tsp [Dijon mustard][1]

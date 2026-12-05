@@ -20,7 +20,7 @@ hero: assets/images/strawberry-tart.webp
 - :cheese_wedge: 1 8-inch [vanilla sable shell][4]
 - :strawberry: 150 g [quick strawberry jam][3]
 - 300 g [pastry cream][1]
-- :strawberry: 2 lbs fresh strawberries
+- :strawberry: 2 lbs (907 g) fresh strawberries
 - 50 g [clear glaze][2]
 
 ## :cooking: Cookware

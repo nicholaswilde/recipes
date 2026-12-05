@@ -17,7 +17,7 @@ hero: assets/images/mint-extract.webp
 ## :salt: Ingredients
 
 - :herb: 0.5 cup mint leaves
-- :tangerine: 2 oz vodka
+- :tangerine: 2 fl oz vodka
 
 ## :cooking: Cookware
 

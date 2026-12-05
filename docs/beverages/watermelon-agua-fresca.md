@@ -17,7 +17,7 @@ hero: assets/images/watermelon-agua-fresca.webp
 ## :salt: Ingredients
 
 - :baby_bottle: 1 each mini watermelon
-- :baby_bottle: 2.5 lbs diced watermelon
+- :baby_bottle: 2.5 lbs (1134 g) diced watermelon
 - :baby_bottle: 0.5 cup (168 g) sugar or agave syrup
 - :droplet: 1 quart water
 

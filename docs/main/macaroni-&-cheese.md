@@ -26,8 +26,8 @@ hero: assets/images/macaroni-&-cheese.webp
 - :cheese_wedge: 113 g Gruyere
 - :salt: 2 tsp salt
 - :salt: 0.5 tsp pepper
-- :apple: 2 oz (50 g) truffle oil (optional)
-- :spaghetti: 1.5 lb elbow macaroni
+- :apple: 2 fl oz (59 ml) truffle oil (optional)
+- :spaghetti: 1.5 lb (680 g) elbow macaroni
 - :bread: 0.5 cup [breadcrumbs][2]
 
 ## :cooking: Cookware

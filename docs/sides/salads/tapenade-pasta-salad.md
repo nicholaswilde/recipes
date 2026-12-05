@@ -24,8 +24,8 @@ hero: assets/images/tapenade-pasta-salad.webp
 - :lemon: 1 finely grated zest of lemon
 - :wine_glass: 1 tsp red wine vinegar
 - :olive: 0.33 cup extra-virgin olive oil
-- :spaghetti: 1 lbs short pasta such as farfalle
-- :beans: 0.5 lbs halved crosswise green beans
+- :spaghetti: 1 lbs (454 g) short pasta such as farfalle
+- :beans: 0.5 lbs (227 g) halved crosswise green beans
 - :droplet: 3 cups pasta cooking water
 - :herb: 0.5 cup fresh basil leaves
 - :cheese_wedge: 0.33 cup shaved ricotta salata (optional)

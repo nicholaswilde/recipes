@@ -17,7 +17,7 @@ hero: assets/images/ghee.png
 
 ## :salt: Ingredients
 
-- :butter: 2 lb unsalted butter
+- :butter: 2 lb (907 g) unsalted butter
 
 ## :cooking: Cookware
 

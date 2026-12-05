@@ -19,7 +19,7 @@ hero: assets/images/julia-child's-garlic-mashed-potatoes.webp
 - :garlic: 30 cloves garlic
 - :bread: 2 Tbsp (12 g) flour
 - :glass_of_milk: 1 cup (227 g) whole milk
-- :sweet_potato: 2.5 lbs russet potatoes
+- :sweet_potato: 2.5 lbs (1134 g) russet potatoes
 - :glass_of_milk: 0.25 cup (57 g) heavy cream
 - :herb: 0.25 cup parsley
 - :salt: some salt

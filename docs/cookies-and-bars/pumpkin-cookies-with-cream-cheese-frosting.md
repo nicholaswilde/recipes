@@ -35,7 +35,7 @@ hero: assets/images/pumpkin-cookies-with-cream-cheese-frosting.png
 
     - :baby_bottle: 0.25 cup (56 g) unsalted butter, softened
     - :flower_playing_cards: 1.5 tsp vanilla
-    - :birthday: 4 oz (114 g) cream cheese, softened
+    - :birthday: 4 oz (113 g) cream cheese, softened
     - :candy: 2 cups (226 g) confectioners' sugar
 
 ## :cooking: Cookware

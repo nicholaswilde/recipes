@@ -18,7 +18,7 @@ hero: assets/images/empanada-pastry.webp
 
 - :bread: 3 cups (360 g) all-purpose flour
 - :baby_bottle: 0.25-0.5 tsp salt
-- :butter: 6 oz butter
+- :butter: 6 oz (170 g) butter
 - :egg: 1 egg
 - :glass_of_milk: 0.25-0.5 cup water or milk
 

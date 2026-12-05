@@ -24,7 +24,7 @@ hero: assets/images/chile-relleno-casserole.webp
     - :bread: 0.67 cups (80 g) all-purpose flour
     - :beans: 6 whole green chiles
     - :hot_pepper: 6 4-oz cans diced green chiles (alternative)
-    - :orange_circle: 1 lb grated cheddar or jack cheese
+    - :orange_circle: 1 lb (454 g) grated cheddar or jack cheese
     - :glass_of_milk: 1 8-oz can tomato sauce
 
 === "Modified (Highly Recommended!)"
@@ -34,7 +34,7 @@ hero: assets/images/chile-relleno-casserole.webp
     - :bread: 0.67 cups (80 g) all-purpose flour
     - :baby_bottle: 0.38 tsp kosher salt (for salting eggs in advance)
     - :glass_of_milk: 6 whole green chiles (split and seeded) or 6 4-oz cans diced green chiles
-    - :orange_circle: 1 lb grated cheddar or jack cheese (divided)
+    - :orange_circle: 1 lb (454 g) grated cheddar or jack cheese (divided)
     - :apple: Chunky salsa (for serving/garnish)
 
 ## :cooking: Cookware

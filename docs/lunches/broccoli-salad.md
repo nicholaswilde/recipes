@@ -15,7 +15,7 @@ hero: assets/images/broccoli-salad.webp
 
 ## :salt: Ingredients
 
-- :broccoli: 1 lb broccoli
+- :broccoli: 1 lb (454 g) broccoli
 - :tea: 1 medium red onion
 - :cheese_wedge: 1 cup (114 g) cheddar cheese
 - :bacon: 6 strips bacon

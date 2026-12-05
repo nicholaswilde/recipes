@@ -24,7 +24,7 @@ hero: assets/images/classic-margherita-pizza.webp
 - :salt: 0.75 tsp salt
 - :salt: 0.13 tsp pepper
 - :apple: [New York-style pizza sauce][2] (alternative)
-- 1 lb [pizza dough][1]
+- 1 lb (454 g) [pizza dough][1]
 - :bread: some all-purpose flour
 - :ear_of_rice: some cornmeal
 - :cheese_wedge: 8 oz (227 g) mozzarella

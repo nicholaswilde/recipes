@@ -16,7 +16,7 @@ hero: assets/images/light-and-tender-potato-gnocchi-with-sage-butter-sauce.png
 
 ## :salt: Ingredients
 
-- :potato: 3 lb russet potatoes
+- :potato: 3 lb (1361 g) russet potatoes
 - :salt: some kosher salt
 - :egg: 3 egg yolks
 - :ear_of_rice: 0.75 cup flour

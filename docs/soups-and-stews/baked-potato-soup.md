@@ -15,7 +15,7 @@ hero: assets/images/baked-potato-soup.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 5 lbs Russet potatoes
+- :sweet_potato: 5 lbs (2268 g) Russet potatoes
 - :seedling: 1 large yellow onion
 - :bread: 10 cloves garlic (whole, crushed, or minced)
 - :baby_bottle: 1 Tbsp (8 g) seasoned salt or all-purpose seasoning

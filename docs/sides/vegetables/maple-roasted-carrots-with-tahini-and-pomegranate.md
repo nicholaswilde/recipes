@@ -17,7 +17,7 @@ hero: assets/images/maple-roasted-carrots-with-tahini-and-pomegranate.webp
 
 ## :salt: Ingredients
 
-- :carrot: 2 lbs carrots
+- :carrot: 2 lbs (907 g) carrots
 - :olive: 1 Tbsp (12 g) olive oil
 - :honey_pot: 1 Tbsp (20 g) maple syrup
 - :seedling: 2 Tbsp (32 g) tahini

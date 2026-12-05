@@ -22,7 +22,7 @@ hero: assets/images/garlic-dill-pickles.webp
     - :hot_pepper: 4 tsp (9 g) whole black peppercorns
     - :seedling: 4 tsp mustard seeds
     - :hot_pepper: 2 tsp (9 g) red pepper flakes
-    - :cucumber: 64 oz Kirby or Persian cucumbers
+    - :cucumber: 64 oz (1814 g) Kirby or Persian cucumbers
     - :droplet: 4 cups (908 g) water
     - :takeout_box: 4 cups (424 g) white vinegar
     - :salt: 0.25 cup (approx. 36 g Diamond Crystal or 72 g Morton) Kosher salt
@@ -35,7 +35,7 @@ hero: assets/images/garlic-dill-pickles.webp
     - :hot_pepper: 2 tsp (4.5 g) whole black peppercorns
     - :seedling: 2 tsp mustard seeds
     - :hot_pepper: 1 tsp (4.5 g) red pepper flakes
-    - :cucumber: 32 oz Kirby or Persian cucumbers
+    - :cucumber: 32 oz (907 g) Kirby or Persian cucumbers
     - :droplet: 2 cups (454 g) water
     - :takeout_box: 2 cups (212 g) white vinegar
     - :salt: 2 Tbsp (approx. 18 g Diamond Crystal or 36 g Morton) Kosher salt
@@ -48,7 +48,7 @@ hero: assets/images/garlic-dill-pickles.webp
     - :hot_pepper: 1 tsp (2.25 g) whole black peppercorns
     - :seedling: 1 tsp mustard seeds
     - :hot_pepper: 0.5 tsp (2.25 g) red pepper flakes
-    - :cucumber: 16 oz Kirby or Persian cucumbers
+    - :cucumber: 16 oz (454 g) Kirby or Persian cucumbers
     - :droplet: 1 cup (227 g) water
     - :takeout_box: 1 cup (106 g) white vinegar
     - :salt: 1 Tbsp (approx. 9 g Diamond Crystal or 18 g Morton) Kosher salt

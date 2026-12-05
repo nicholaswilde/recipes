@@ -17,7 +17,7 @@ hero: assets/images/spaghetti-aglio-e-olio.webp
 
 ## :salt: Ingredients
 
-- 0.5 lb spaghettoni
+- 0.5 lb (227 g) spaghettoni
 - :olive: 5 Tbsp (62 g) olive oil
 - :herb: 2 Tbsp parsley
 - :hot_pepper: 1 small chili pepper

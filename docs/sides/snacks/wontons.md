@@ -16,7 +16,7 @@ hero: assets/images/wontons.webp
 
 ## :salt: Ingredients
 
-- :apple: 0.5 lb lean ground beef
+- :apple: 0.5 lb (227 g) lean ground beef
 - :salt: 0.25 tsp garlic salt
 - :salt: 0.25 tsp salt
 - :chestnut: 0.25 tsp (1 g) onion powder

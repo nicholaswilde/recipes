@@ -11,8 +11,8 @@ hero: assets/images/old-irish-coffee.webp
 
 ## :salt: Ingredients
 
-- :tumbler_glass: 2 oz Irish Whiskey
-- :coffee: 5 oz strong hot coffee
+- :tumbler_glass: 2 fl oz Irish Whiskey
+- :coffee: 5 fl oz strong hot coffee
 - :maple_leaf: 2 tsp [brown sugar][1]
 - :icecream: some whipped cream
 

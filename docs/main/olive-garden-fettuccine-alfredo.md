@@ -16,7 +16,7 @@ hero: assets/images/olive-garden-fettuccine-alfredo.webp
 
 ## :salt: Ingredients
 
-- :bread: 4 oz fettuccine
+- :bread: 4 oz (113 g) fettuccine
 - :butter: 3 Tbsp butter
 - :glass_of_milk: 1 cup (227 g) heavy whipping cream
 - :cheese_wedge: 0.25 cup (25 g) Parmesan

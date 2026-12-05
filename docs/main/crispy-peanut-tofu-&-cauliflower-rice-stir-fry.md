@@ -19,7 +19,7 @@ hero: assets/images/crispy-peanut-tofu-&-cauliflower-rice-stir-fry.webp
 
 ## :salt: Ingredients
 
-- :cheese_wedge: 12 oz extra firm tofu
+- :cheese_wedge: 12 oz (340 g) extra firm tofu
 - 2.5 Tbsp [peanut butter][1]
 - :olive: 1 Tbsp (14 g) sesame oil
 - :takeout_box: 2 Tbsp tamari

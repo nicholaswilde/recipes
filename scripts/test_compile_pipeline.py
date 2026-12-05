@@ -81,6 +81,11 @@ class TestCookDocsCompilePipeline(unittest.TestCase):
         self.assertIn("pesto", data["exclude_small_units_except"])
         self.assertIn("sugar", data["exclude_small_units_except"])
         self.assertIn("crystallized", data["exclude_small_units_except"])
+        self.assertIn("evaporated milk", weights["milk (evaporated)"]["aliases"])
+        cream_aliases = weights["cream (heavy cream, light cream, or half-and-half)"]["aliases"]
+        self.assertIn("heavy cream", cream_aliases)
+        self.assertIn("whipping cream", cream_aliases)
+        self.assertIn("half-and-half", cream_aliases)
 
     def test_enrichment_weights_emojis_step_links_and_title_emoji(self):
         ing_dir = self.cook_root / "ingredients"
@@ -99,7 +104,7 @@ serves: 4
 source: https://example.com
 ---
 
-Mix @baking powder{1%tsp}, @basil pesto{2%Tbsp}, @fresh basil{2%Tbsp}, @cinnamon sugar{1%tsp}, @ground cinnamon{1%tsp}, @crystallized ginger{1%Tbsp}, @butter{1/2%cup}, @all-purpose flour{1 1/2%cups}, @honey{1%Tbsp}, @kosher salt{1%tsp}, @ground cumin{1%tsp}, @cream cheese{8%oz}, @low-sodium chicken or vegetable stock{6%cups}, @whole black peppercorns{1%tsp}, @fennel seeds{1%tsp}, @whole milk{1%cup}, @rice flour{1/4%cup}, @agave{0.25 to 0.5%cup}, @salt{pinch}, and @neutral oil{} in a #saucepan{} and #large bowl{}.
+Mix @baking powder{1%tsp}, @basil pesto{2%Tbsp}, @fresh basil{2%Tbsp}, @cinnamon sugar{1%tsp}, @ground cinnamon{1%tsp}, @crystallized ginger{1%Tbsp}, @butter{1/2%cup}, @all-purpose flour{1 1/2%cups}, @honey{1%Tbsp}, @kosher salt{1%tsp}, @ground cumin{1%tsp}, @cream cheese{8%oz}, @low-sodium chicken or vegetable stock{6%cups}, @whole black peppercorns{1%tsp}, @fennel seeds{1%tsp}, @whole milk{1%cup}, @rice flour{1/4%cup}, @agave{0.25 to 0.5%cup}, @salt{pinch}, @neutral oil{}, @instant lemon pudding mix{3.4%oz}, @russet potatoes{1.5%lbs}, @agave syrup{4%fl oz}, @vodka{2%fl oz}, @evaporated milk{12%fl oz}, @heavy cream{4%fl oz}, and @dark chocolate{100%g} in a #saucepan{} and #large bowl{}.
 """,
             encoding="utf-8",
         )
@@ -121,7 +126,17 @@ Mix @baking powder{1%tsp}, @basil pesto{2%Tbsp}, @fresh basil{2%Tbsp}, @cinnamon
         self.assertIn("- :honey_pot: 1 tbsp (21 g) honey", out)
         self.assertIn("- :salt: 1 tsp kosher salt", out)
         self.assertIn("- :chestnut: 1 tsp ground cumin", out)
-        self.assertIn("- :cheese: 8 oz cream cheese", out)
+        self.assertIn("- :cheese: 8 oz (227 g) cream cheese", out)
+        # Imperial mass conversion (cook-docs#89): unmapped oz/lbs -> g; fl oz stays volumetric; g/kg unchanged
+        self.assertIn("3.4 oz (96 g) instant lemon pudding mix", out)
+        self.assertIn("1.5 lbs (680 g) russet potatoes", out)
+        self.assertIn("4 fl oz (168 g) agave syrup", out)
+        self.assertIn("- :tangerine: 2 fl oz vodka", out)
+        self.assertNotIn(":tangerine: 2 fl oz (", out)
+        self.assertIn("12 fl oz (339 g) evaporated milk", out)
+        self.assertIn("4 fl oz (114 g) heavy cream", out)
+        self.assertIn("100 g dark chocolate", out)
+        self.assertNotIn("100 g (", out)
         self.assertIn("- :stew: 6 cups low-sodium chicken or vegetable stock", out)
         self.assertIn("- :hot_pepper: 1 tsp whole black peppercorns", out)
         self.assertIn("- :herb: 1 tsp fennel seeds", out)

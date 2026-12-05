@@ -23,7 +23,7 @@ hero: assets/images/vegan-baked-beans.webp
 - :salt: 0.5 jalapeno pepper
 - :hot_pepper: 1 green bell pepper
 - :salt: 1 tsp salt
-- 6 oz [Tomato Paste](../../ingredients/tomato-paste.md)
+- 6 oz (170 g) [Tomato Paste](../../ingredients/tomato-paste.md)
 - :candy: 0.25 cup (85 g) molasses
 - :maple_leaf: 0.25 cup (53 g) brown sugar
 - :seedling: 1 Tbsp (10 g) yellow mustard

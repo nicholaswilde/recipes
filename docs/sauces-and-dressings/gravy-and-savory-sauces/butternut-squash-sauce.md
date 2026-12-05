@@ -17,7 +17,7 @@ hero: assets/images/butternut-squash-sauce.webp
 
 - 2 cups [vegetable broth][2]
 - :garlic: 2 small shallots
-- 2 lbs butternut squash
+- 2 lbs (907 g) butternut squash
 - :hot_pepper: 0.13 tsp (1 g) red pepper flakes
 - :sweet_potato: some ginger
 - :salt: some salt

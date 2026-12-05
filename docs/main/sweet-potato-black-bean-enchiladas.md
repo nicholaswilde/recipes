@@ -16,7 +16,7 @@ hero: assets/images/sweet-potato-black-bean-enchiladas.webp
 
 ## :salt: Ingredients
 
-- :corn: 2 lb sweet potatoes
+- :corn: 2 lb (907 g) sweet potatoes
 - :olive: 2 Tbsp (25 g) extra virgin olive oil
 - :chestnut: 1 tsp (3 g) cumin
 - :hot_pepper: 0.5 tsp (1 g) chili powder

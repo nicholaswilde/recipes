@@ -16,7 +16,7 @@ hero: assets/images/ina-garten's-parmesan-roasted-broccoli.webp
 
 ## :salt: Ingredients
 
-- :broccoli: 4 lb broccoli
+- :broccoli: 4 lb (1814 g) broccoli
 - :garlic: 4 cloves garlic
 - :olive: 6.5 Tbsp (81 g) olive oil
 - :salt: 1.5 tsp salt

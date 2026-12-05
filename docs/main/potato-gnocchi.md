@@ -16,7 +16,7 @@ hero: assets/images/potato-gnocchi.webp
 
 ## :salt: Ingredients
 
-- :baby_bottle: 2 lbs all-purpose or boiling potatoes
+- :baby_bottle: 2 lbs (907 g) all-purpose or boiling potatoes
 - :bread: 1.33 cup (160 g) all-purpose flour
 - :salt: 1 tsp salt
 - :apple: 0.25 tsp nutmeg

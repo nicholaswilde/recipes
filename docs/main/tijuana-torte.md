@@ -24,7 +24,7 @@ hero: assets/images/tijuana-torte.webp
 - 1 pkg [taco seasoning][2]
 - :burrito: 1 small can sliced black olives
 - :bread: 1 pkg corn tortillas
-- :cheese_wedge: 1 lb Cheddar cheese
+- :cheese_wedge: 1 lb (454 g) Cheddar cheese
 
 ## :cooking: Cookware
 

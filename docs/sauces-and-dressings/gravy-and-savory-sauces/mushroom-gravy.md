@@ -17,7 +17,7 @@ hero: assets/images/mushroom-gravy.webp
 ## :salt: Ingredients
 
 - :garlic: 2 large shallots
-- :mushroom: 1 lb cremini mushroom
+- :mushroom: 1 lb (454 g) cremini mushroom
 - :droplet: some water
 - :garlic: 3 cloves garlic
 - :herb: 1 tsp thyme

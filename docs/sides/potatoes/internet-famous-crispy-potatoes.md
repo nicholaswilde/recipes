@@ -16,7 +16,7 @@ hero: assets/images/internet-famous-crispy-potatoes.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 3 lbs Yukon gold potatoes
+- :sweet_potato: 3 lbs (1361 g) Yukon gold potatoes
 - :olive: some olive oil
 - :tomato: some dill or parsley (optional)
 

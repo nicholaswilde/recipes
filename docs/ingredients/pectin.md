@@ -15,7 +15,7 @@ hero: assets/images/pectin.webp
 
 ## :salt: Ingredients
 
-- :hot_pepper: 2 lbs tart green apples
+- :hot_pepper: 2 lbs (907 g) tart green apples
 - :droplet: 4 cups (908 g) water
 - :tangerine: 1 Tbsp (14 g) lemon juice
 

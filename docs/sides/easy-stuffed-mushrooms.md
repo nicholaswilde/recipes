@@ -18,7 +18,7 @@ hero: assets/images/easy-stuffed-mushrooms.webp
 
 ## :salt: Ingredients
 
-- :mushroom: 1 pound medium cremini or white button mushrooms
+- :mushroom: 1 pound (454 g) medium cremini or white button mushrooms
 - :olive: 1 Tbsp (12 g) extra-virgin olive oil
 - :garlic: 1 small shallot
 - :chestnut: 2 garlic cloves, minced

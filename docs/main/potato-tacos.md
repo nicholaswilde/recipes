@@ -17,7 +17,7 @@ hero: assets/images/potato-tacos.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 1 lb potatoes
+- :sweet_potato: 1 lb (454 g) potatoes
 - :olive: 1 Tbsp (12 g) olive oil
 - :salt: 1 bell pepper
 - 2 Tbsp [taco seasoning][3]

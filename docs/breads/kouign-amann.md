@@ -23,7 +23,7 @@ hero: assets/images/kouign-amann.webp
 - :bread: 3 cups (360 g) all-purpose flour
 - :hot_pepper: 2 Tbsp (13 g) European-style butter
 - :baby_bottle: 0.75 cup (170 g) cold water
-- :hot_pepper: 12 oz (339 g) chilled unsalted European-style butter (at least 82% fat, cut into pieces)
+- :hot_pepper: 12 oz (340 g) chilled unsalted European-style butter (at least 82% fat, cut into pieces)
 - :candy: 0.5 cup (78 g) sugar
 - :salt: 1 tsp kosher salt
 - :candy: 2 Tbsp (20 g) sugar

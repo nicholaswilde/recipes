@@ -29,7 +29,7 @@ hero: assets/images/chocolate-cream-pie.webp
 - :egg: 6 large egg yolks
 - :chestnut: 2 Tbsp cornstarch
 - :butter: 6 Tbsp (85 g) salted butter, chopped
-- :chocolate_bar: 8 oz semi-sweet chocolate, chopped
+- :chocolate_bar: 8 oz (227 g) semi-sweet chocolate, chopped
 - :flower_playing_cards: 1.5 tsp vanilla extract
 
 ### Whipped Topping

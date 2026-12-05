@@ -19,7 +19,7 @@ hero: assets/images/huevos-in-a-crockpot.webp
 - :flatbread: 1 dozen flour tortilla
 - :salt: 1 dozen eggs, cracked and lightly scrambled
 - :tomato: 1 large bottle salsa
-- :cheese_wedge: 1 lb shredded cheddar cheese
+- :cheese_wedge: 1 lb (454 g) shredded cheddar cheese
 
 ## :cooking: Cookware
 

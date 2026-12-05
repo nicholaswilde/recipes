@@ -18,7 +18,7 @@ hero: assets/images/horiatiki-salata-(greek-salad).webp
 
 ## :salt: Ingredients
 
-- :tomato: 1.75 lbs tomatoes
+- :tomato: 1.75 lbs (794 g) tomatoes
 - :salt: 0.5 tsp salt
 - :tea: 0.5 red onion
 - :baby_bottle: some ice water

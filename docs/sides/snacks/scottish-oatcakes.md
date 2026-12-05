@@ -17,7 +17,7 @@ hero: assets/images/scottish-oatcakes.webp
 
 ## :salt: Ingredients
 
-- 5 oz [Scottish oatmeal][2]
+- 5 oz (142 g) [Scottish oatmeal][2]
 - :bread: 2.5 oz (71 g) all-purpose flour
 - :candy: 1 tsp (4 g) granulated sugar
 - :salt: 0.25 tsp salt

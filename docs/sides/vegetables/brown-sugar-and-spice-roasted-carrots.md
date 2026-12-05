@@ -16,7 +16,7 @@ hero: assets/images/brown-sugar-and-spice-roasted-carrots.webp
 
 ## :salt: Ingredients
 
-- :carrot: 1.5 lbs thin carrots
+- :carrot: 1.5 lbs (680 g) thin carrots
 - :olive: 2 Tbsp (25 g) olive oil
 - :candy: 2 Tbsp (27 g) dark brown sugar
 - :candy: 0.5 tsp paprika

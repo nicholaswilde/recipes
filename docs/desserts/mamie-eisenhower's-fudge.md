@@ -17,12 +17,12 @@ hero: assets/images/mamie-eisenhower's-fudge.png
 
 ## :salt: Ingredients
 
-- :dango: 13 oz marshmallow creme
-- :chocolate_bar: 12 oz German sweet chocolate
-- :chocolate_bar: 12 oz semisweet chocolate chips
+- :dango: 13 oz (369 g) marshmallow creme
+- :chocolate_bar: 12 oz (340 g) German sweet chocolate
+- :chocolate_bar: 12 oz (340 g) semisweet chocolate chips
 - :chestnut: 2 cups walnuts
 - :butter: 2 Tbsp butter
-- :glass_of_milk: 12 oz [evaporated milk][1]
+- :glass_of_milk: 12 fl oz (339 g) [evaporated milk][1]
 - :candy: 4.5 cups (891 g) sugar
 
 ## :cooking: Cookware

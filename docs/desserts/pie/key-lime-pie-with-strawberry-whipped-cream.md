@@ -18,7 +18,7 @@ hero: assets/images/key-lime-pie-with-strawberry-whipped-cream.png
 ## :salt: Ingredients
 
 - :strawberry: 1 bag TJ's freeze dried strawberries
-- :glass_of_milk: 16 oz whipping cream
+- :glass_of_milk: 16 fl oz (454 g) whipping cream
 - :candy: 2 Tbsp powdered sugar
 - :pie: 1 TJ's Key Lime Pie
 

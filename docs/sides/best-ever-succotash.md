@@ -18,7 +18,7 @@ hero: assets/images/best-ever-succotash.webp
 - :beans: 10 ounces (283 g) fresh or frozen baby lima beans
 - :bacon: 4 center-cut bacon slices
 - :tea: 1 cup (140 g) chopped sweet onion
-- :apple: 4 ounces fresh okra
+- :apple: 4 ounces (113 g) fresh okra
 - :garlic: 1 garlic clove
 - :corn: 3 cups (456 g) fresh corn kernels
 - :salt: 0.25 tsp kosher salt

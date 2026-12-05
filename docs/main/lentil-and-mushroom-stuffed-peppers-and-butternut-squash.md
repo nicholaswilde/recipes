@@ -38,7 +38,7 @@ hero: assets/images/lentil-and-mushroom-stuffed-peppers-and-butternut-squash.web
 - :salt: 0.5 tsp salt
 - :olive: 1 Tbsp (12 g) olive oil
 - :tea: 0.5 yellow onion
-- :mushroom: 1 lb cremini mushrooms
+- :mushroom: 1 lb (454 g) cremini mushrooms
 - :garlic: 3 cloves garlic
 - :ear_of_rice: 1.5 cups (255 g) cooked [lentils][3]
 - 0.5 cup [vegetable broth][2]

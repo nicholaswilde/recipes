@@ -16,7 +16,7 @@ hero: assets/images/potato-soup.webp
 ## :salt: Ingredients
 
 - :sweet_potato: 6 large Russet potatoes
-- :bacon: 0.5 lb sliced bacon
+- :bacon: 0.5 lb (227 g) sliced bacon
 - :tea: 1 large brown onion
 - :garlic: 3 cloves garlic
 - :takeout_box: 2 cups (454 g) half-and-half

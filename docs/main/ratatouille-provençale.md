@@ -17,7 +17,7 @@ hero: assets/images/ratatouille-provençale.webp
 
 - :olive: 0.25 cup (50 g) olive oil
 - :eggplant: 1 medium eggplant
-- :cucumber: 1 lb zucchini
+- :cucumber: 1 lb (454 g) zucchini
 - :olive: 2 Tbsp olive oil
 - :onion: 1.5 cups (215 g) sliced onions
 - :hot_pepper: 2 large red bell peppers

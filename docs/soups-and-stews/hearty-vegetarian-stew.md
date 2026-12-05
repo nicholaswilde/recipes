@@ -17,7 +17,7 @@ hero: assets/images/hearty-vegetarian-stew.webp
 ## :salt: Ingredients
 
 - :olive: some vegetable oil
-- :jack_o_lantern: 2 lbs butternut squash
+- :jack_o_lantern: 2 lbs (907 g) butternut squash
 - :salt: some salt
 - :salt: some pepper
 - :bread: 2 Tbsp (12 g) flour
@@ -25,7 +25,7 @@ hero: assets/images/hearty-vegetarian-stew.webp
 - :apple: 1 Tbsp fresh thyme
 - :garlic: 4 cloves garlic
 - :wine_glass: 1 cup Marsala wine
-- :mushroom: 0.5 lb mushrooms
+- :mushroom: 0.5 lb (227 g) mushrooms
 - :wine_glass: 1 cup (210 g) red kidney beans
 - :tomato: 2 Tbsp [Tomato Paste](../ingredients/tomato-paste.md)
 - :stew: 4 cups [Vegetable Broth](../ingredients/vegetable-broth.md)

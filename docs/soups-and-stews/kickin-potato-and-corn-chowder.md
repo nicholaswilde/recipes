@@ -29,7 +29,7 @@ hero: assets/images/kickin-potato-and-corn-chowder.webp
 - :apple: 0.5 tsp (1 g) coriander
 - :herb: 0.5 tsp oregano
 - :salt: 1 tsp salt
-- :beans: 1 lb Yukon gold potatoes
+- :beans: 1 lb (454 g) Yukon gold potatoes
 - :tangerine: 1 lime juice
 - :herb: 0.25 cup (10 g) cilantro
 

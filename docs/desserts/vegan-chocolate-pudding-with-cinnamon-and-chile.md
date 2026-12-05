@@ -21,7 +21,7 @@ hero: assets/images/vegan-chocolate-pudding-with-cinnamon-and-chile.webp
 
     - :candy: 0.75 cup (117 g) sugar
     - :droplet: 0.75 cup (170 g) water
-    - :cheese_wedge: 1 lb silken tofu
+    - :cheese_wedge: 1 lb (454 g) silken tofu
     - :chestnut: 8 oz (227 g) semi-sweet chocolate
     - :flower_playing_cards: 1 tsp vanilla
     - :chestnut: 1.5 tsp (4 g) ground cinnamon
@@ -32,7 +32,7 @@ hero: assets/images/vegan-chocolate-pudding-with-cinnamon-and-chile.webp
 
     - :candy: 0.5 cup (100 g) + 1 Tbsp sugar
     - :baby_bottle: 0.5 cup (114 g) + 1 Tbsp water
-    - :cheese_wedge: 12 oz silken tofu
+    - :cheese_wedge: 12 oz (340 g) silken tofu
     - :chestnut: 6 oz (170 g) semi-sweet chocolate
     - :flower_playing_cards: 0.75 tsp vanilla
     - :bread: 1-1/8 tsp ground cinnamon

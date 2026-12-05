@@ -15,7 +15,7 @@ hero: assets/images/candied-jalapenos.webp
 
 ## :salt: Ingredients
 
-- :hot_pepper: 1.5 lbs fresh jalapenos (about 30 peppers)
+- :hot_pepper: 1.5 lbs (680 g) fresh jalapenos (about 30 peppers)
 - :apple: 1 cup (280 g) apple cider vinegar
 - :candy: 3 cups (594 g) granulated sugar
 - :garlic: 1 tsp garlic powder

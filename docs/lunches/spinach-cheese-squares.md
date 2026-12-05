@@ -30,7 +30,7 @@ hero: assets/images/spinach-cheese-squares.webp
 - :glass_of_milk: 1 cup (227 g) milk
 - :salt: 1 tsp salt
 - 1 tsp [baking powder](../ingredients/baking-powder.md)
-- :cheese: 1 lb sharp cheddar cheese
+- :cheese: 1 lb (454 g) sharp cheddar cheese
 - :leafy_green: 20 oz (567 g) frozen chopped spinach
 
 ## :cooking: Cookware

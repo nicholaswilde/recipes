@@ -28,7 +28,7 @@ hero: assets/images/sprouted-kitchen-spring-noodles-artichokes-and-lemons.webp
 - :apple: 0.25 tsp nutmeg
 - :hot_pepper: 0.5 tsp cayenne
 - :herb: 1 tsp (2 g) Italian herbs
-- :spaghetti: 12 oz orecchiette
+- :spaghetti: 12 oz (340 g) orecchiette
 - :carrot: 1.25 cups (124 g) grated pecorino
 - :leafy_green: 3 cups arugula
 - :apple: some dill

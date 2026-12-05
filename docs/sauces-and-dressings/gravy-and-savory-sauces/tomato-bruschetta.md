@@ -17,7 +17,7 @@ hero: assets/images/tomato-bruschetta.webp
 
 ## :salt: Ingredients
 
-- :tomato: 1 lb plum tomatoes
+- :tomato: 1 lb (454 g) plum tomatoes
 - :salt: 1 tsp salt
 - :olive: 5 Tbsp (62 g) olive oil
 - :garlic: 2 cloves garlic, minced

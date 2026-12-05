@@ -25,7 +25,7 @@ By weight:
 
 ## :salt: Ingredients
 
-- :butter: 0.75 lb unsalted butter
+- :butter: 0.75 lb (340 g) unsalted butter
 - :candy: 1 cup (198 g) granulated sugar
 - :flower_playing_cards: 1 tsp vanilla
 - :bread: 3.5 cup (420 g) all-purpose flour

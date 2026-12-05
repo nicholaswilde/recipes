@@ -28,7 +28,7 @@ hero: assets/images/english-shortbread.webp
 ## :salt: Ingredients
 
 - :candy: 0.25 cup (39 g) sugar
-- 0.25 lb [butter](../ingredients/butter/butter.md)
+- 0.25 lb (113 g) [butter](../ingredients/butter/butter.md)
 - 1 tsp [vanilla extract](../ingredients/extracts/vanilla-extract.md)
 - :bread: 1 cup (120 g) all-purpose flour
 - :candy: 1 sugar

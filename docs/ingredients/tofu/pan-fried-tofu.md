@@ -16,7 +16,7 @@ hero: assets/images/pan-fried-tofu.webp
 
 ## :salt: Ingredients
 
-- :ice_cube: 12 oz tofu cubes
+- :ice_cube: 12 oz (340 g) tofu cubes
 - :apple: 1 Tbsp (14 g) tamari or soy sauce
 - :garlic: 0.5 tsp garlic powder
 - :chestnut: 0.5 tsp (1 g) onion powder

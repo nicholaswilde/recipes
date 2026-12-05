@@ -18,7 +18,7 @@ hero: assets/images/game-changers-oat-and-lentil-meatloaf.webp
 - :leafy_green: 2 stalks celery
 - :tea: 0.5 onion
 - :garlic: 2 cloves garlic
-- :cheese_wedge: 10 oz firm tofu
+- :cheese_wedge: 10 oz (283 g) firm tofu
 - :chestnut: 0.25 cup (32 g) walnuts
 - :maple_leaf: 0.5 cup (64 g) brown lentils
 - :olive: 1.25 cups (111 g) quick-cooking oats

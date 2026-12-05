@@ -16,7 +16,7 @@ hero: assets/images/rosemary-roasted-cashews.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 1.25 lbs cashew nuts
+- :chestnut: 1.25 lbs (567 g) cashew nuts
 - :herb: 2 Tbsp rosemary
 - :hot_pepper: 0.5 tsp cayenne
 - :candy: 2 Tbsp (27 g) dark brown sugar

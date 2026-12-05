@@ -28,7 +28,7 @@ hero: assets/images/martha-stewarts-new-york-style-cheesecake.webp
 
     ### :cheese_wedge: Cake
 
-    - :cheese_wedge: 2.625 lbs (5.25 pkgs) cream cheese
+    - :cheese_wedge: 2.625 lbs (1191 g) (5.25 pkgs) cream cheese
     - :candy: 1.6875 cups (335 g) granulated sugar
     - :ear_of_rice: 0.375 cup (45 g) all-purpose flour
     - :icecream: 1 tsp vanilla
@@ -48,7 +48,7 @@ hero: assets/images/martha-stewarts-new-york-style-cheesecake.webp
 
     ### :cheese_wedge: Cake
 
-    - :cheese_wedge: 3.5 lbs (7 pkgs) cream cheese
+    - :cheese_wedge: 3.5 lbs (1588 g) (7 pkgs) cream cheese
     - :candy: 2.25 cups (446 g) granulated sugar
     - :ear_of_rice: 0.5 cup (60 g) all-purpose flour
     - :icecream: 1.5 tsp vanilla

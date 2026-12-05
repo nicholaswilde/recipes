@@ -18,7 +18,7 @@ hero: assets/images/brussels-sprout-melts.webp
 
 - :butter: 8 Tbsp (113 g) unsalted butter
 - :seedling: 2 large yellow onions
-- :leafy_green: 8 oz Brussels sprouts
+- :leafy_green: 8 oz (227 g) Brussels sprouts
 - :cheese_wedge: 8 oz (227 g) Swiss cheese
 - :apple: 1 tsp (5 g) [Vegetarian Worcestershire Sauce][2] or balsamic vinegar
 - :salt: 0.5 tsp kosher salt

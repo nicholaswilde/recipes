@@ -25,7 +25,7 @@ hero: assets/images/sweet-potato-casserole.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 3 lbs sweet potatoes
+- :sweet_potato: 3 lbs (1361 g) sweet potatoes
 - :tangerine: 0.5 cup (140 g) + 1%Tbsp orange juice
 - :wine_glass: 3 Tbsp brandy
 - :tangerine: 1 tsp (2 g) grated orange rind

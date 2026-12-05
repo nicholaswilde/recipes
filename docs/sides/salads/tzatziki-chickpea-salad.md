@@ -24,7 +24,7 @@ hero: assets/images/tzatziki-chickpea-salad.webp
 - :droplet: some water
 - :salt: some salt
 - :salt: some pepper
-- :cucumber: 1 pound Persian cucumbers
+- :cucumber: 1 pound (454 g) Persian cucumbers
 - :beans: 2 cans chickpeas
 - :apple: 1 handful fresh dill
 - :herb: 1 handful fresh mint leaves

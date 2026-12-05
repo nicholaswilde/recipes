@@ -16,7 +16,7 @@ hero: assets/images/grilled-mushrooms-with-rosemary-lemon-basting-butter.webp
 
 ## :salt: Ingredients
 
-- :mushroom: 1 lb white, cremini, shiitake, portobello, oyster, maitake, and/or king oyster mushrooms
+- :mushroom: 1 lb (454 g) white, cremini, shiitake, portobello, oyster, maitake, and/or king oyster mushrooms
 - :butter: 4 Tbsp butter
 - :takeout_box: 1 Tbsp (9 g) soy sauce
 - :herb: 2 tsp rosemary

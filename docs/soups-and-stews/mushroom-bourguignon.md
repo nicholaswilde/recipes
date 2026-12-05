@@ -21,7 +21,7 @@ hero: assets/images/mushroom-bourguignon.webp
 
 - :olive: 2 Tbsp (25 g) olive oil, divided
 - :baby_bottle: 2 Tbsp (28 g) unsalted butter, softened; divided
-- :apple: 2 lbs portobello mushrooms, in 1/4-inch slices (stems saved; can use cremini instead)
+- :apple: 2 lbs (907 g) portobello mushrooms, in 1/4-inch slices (stems saved; can use cremini instead)
 - :tea: 1/2 carrot, finely diced
 - :beans: 1 small yellow onion, finely diced
 - :garlic: 2 cloves garlic, minced

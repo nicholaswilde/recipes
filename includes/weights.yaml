@@ -261,7 +261,15 @@ weights:
     grams_per_cup: 227
     aliases:
     - cream
-  cream (heavy cream, light cream, or half-and-half): 227
+  cream (heavy cream, light cream, or half-and-half):
+    grams_per_cup: 227
+    aliases:
+    - half & half
+    - half-and-half
+    - heavy cream
+    - heavy whipping cream
+    - light cream
+    - whipping cream
   cream cheese: 227
   cream of coconut: 284
   crystallized ginger: 184
@@ -397,6 +405,7 @@ weights:
   milk (evaporated):
     grams_per_cup: 226
     aliases:
+    - evaporated milk
     - milk
   milk (fresh): 227
   millet (whole):

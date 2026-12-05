@@ -23,7 +23,7 @@ hero: assets/images/cannoli.png
 - :egg: 1 large whole egg
 - :egg: 1 egg yolk
 - :wine_glass: 0.5 cup marsala wine
-- :blue_circle: 16 oz [Ricotta](../ingredients/ricotta.md)
+- :blue_circle: 16 oz (454 g) [Ricotta](../ingredients/ricotta.md)
 - :candy: 0.5 cup (56 g) confectioners' sugar
 - :flower_playing_cards: 1 tsp vanilla
 

@@ -16,7 +16,7 @@ hero: assets/images/best-gazpacho.webp
 
 ## :salt: Ingredients
 
-- :tomato: 2 lbs ripe red tomatoes, cored and roughly cut
+- :tomato: 2 lbs (907 g) ripe red tomatoes, cored and roughly cut
 - :hot_pepper: 1 Italian frying pepper (or cubanelle / Anaheim pepper), cored, seeded and roughly cut
 - :apple: 1 cucumber (approx. 8 inches), peeled and roughly cut
 - :hot_pepper: 1 small mild onion, peeled and roughly cut

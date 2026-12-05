@@ -28,7 +28,7 @@ hero: assets/images/beatty's-chocolate-cake.webp
 - :flower_playing_cards: 1 tsp pure vanilla extract
 - :coffee: 1 cup (85 g) freshly brewed hot coffee
 - :cheese_wedge: 6 ounces (170 g) good semisweet chocolate (such as Valrhona Le Noir 56% Cacao)
-- :glass_of_milk: 0.5 pound unsalted butter, at room temperature
+- :glass_of_milk: 0.5 pound (227 g) unsalted butter, at room temperature
 - :baby_bottle: 1 extra-large egg yolk, at room temperature
 - :flower_playing_cards: 1 tsp pure vanilla extract
 - :baby_bottle: 1.25 cups (31 g) sifted confectioners’ sugar

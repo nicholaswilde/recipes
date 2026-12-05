@@ -20,7 +20,7 @@ hero: assets/images/tomato-pie.webp
 - :glass_of_milk: 4 Tbsp (56 g) cold unsalted butter
 - :salt: 0.5 tsp fine sea salt
 - :baby_bottle: 3 Tbsp (43 g) ice-cold water
-- :tomato: 2.25 lbs assorted heirloom tomatoes
+- :tomato: 2.25 lbs (1021 g) assorted heirloom tomatoes
 - :salt: 1.25 tsp kosher salt
 - :tea: 1 sweet onion
 - :salt: 1.25 tsp (2 g) freshly ground pepper

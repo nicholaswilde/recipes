@@ -17,7 +17,7 @@ hero: assets/images/almond-extract.png
 ## :salt: Ingredients
 
 - :chestnut: 10 raw, unsalted almonds
-- :tumbler_glass: 2 oz vodka or bourbon
+- :tumbler_glass: 2 fl oz vodka or bourbon
 
 ## :cooking: Cookware
 

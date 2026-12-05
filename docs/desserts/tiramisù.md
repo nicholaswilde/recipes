@@ -18,12 +18,12 @@ hero: assets/images/tiramisù.webp
 - :egg: 4 large egg yolks
 - :candy: 0.5 cup (99 g) sugar
 - :glass_of_milk: 0.75 cup heavy cream
-- :cheese_wedge: 8 oz mascarpone
+- :cheese_wedge: 8 oz (227 g) mascarpone
 - :coffee: 1.75 cups espresso or very strong coffee
 - :tumbler_glass: 2 Tbsp rum or cognac
 - :chocolate_bar: 2 Tbsp cocoa powder
 - :baguette_bread: 24 [ladyfinger][1]
-- :chocolate_bar: 1.5 oz chocolate (optional)
+- :chocolate_bar: 1.5 oz (43 g) chocolate (optional)
 
 ## :cooking: Cookware
 

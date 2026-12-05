@@ -20,7 +20,7 @@ hero: assets/images/breakfast-tofu-scramble.webp
 - :hot_pepper: 120 g green pepper
 - :hot_pepper: 120 g red pepper
 - :mushroom: 180 g mushrooms
-- :cheese_wedge: 16 oz extra-firm tofu
+- :cheese_wedge: 16 oz (454 g) extra-firm tofu
 - :curry: 0.25 tsp (1 g) turmeric
 - :chestnut: 1 tsp (3 g) cumin
 - :salt: some pepper

@@ -16,8 +16,8 @@ hero: assets/images/vegetarian-sausage-gravy.webp
 
 ## :salt: Ingredients
 
-- :hotdog: 1 lb vegetarian sausage
-- :hotdog: 1 lb soy chorizo (alternative)
+- :hotdog: 1 lb (454 g) vegetarian sausage
+- :hotdog: 1 lb (454 g) soy chorizo (alternative)
 - :stew: 1 [heavy blond roux][1]
 - :glass_of_milk: 1 cup whole milk
 - :chestnut: 1 pinch nutmeg

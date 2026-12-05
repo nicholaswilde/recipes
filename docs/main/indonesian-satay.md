@@ -24,7 +24,7 @@ hero: assets/images/indonesian-satay.webp
 - :maple_leaf: 6 Tbsp (80 g) brown sugar
 - :garlic: 3 cloves garlic
 - :apple: 1.5 cups (360 g) Indonesian sweet soy sauce (sweet medium ketchup)
-- 2 lbs top sirloin
+- 2 lbs (907 g) top sirloin
 
 ## :cooking: Cookware
 

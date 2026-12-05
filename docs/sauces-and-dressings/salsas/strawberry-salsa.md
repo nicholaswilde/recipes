@@ -22,11 +22,11 @@ comments: true
 - :hot_pepper: 1 red jalapeno or Fresno chile
 - :tomato: 4 large Roma tomatoes
 - :tea: 1 large red onion
-- :strawberry: 1 lb strawberries
+- :strawberry: 1 lb (454 g) strawberries
 - :garlic: 4 cloves garlic
 - :tangerine: 2 limes
 - :tangerine: 1 lemon
-- :apple: 4 oz (168 g) agave syrup
+- :apple: 4 fl oz (168 g) agave syrup
 - :hot_pepper: 2 large red bell peppers
 - :salt: 1 tbsp salt
 - :salt: 1 tsp pepper

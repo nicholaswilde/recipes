@@ -32,7 +32,7 @@ servings: 13
 - :glass_of_milk: 0.33 cup (75 g) whole milk
 - :candy: 3.25 cups (650 g) powdered sugar
 - :salt: 1 tsp kosher salt
-- :olive: 96 oz (2376 g) vegetable oil
+- :olive: 96 fl oz (2376 g) vegetable oil
 
 ## :cooking: Cookware
 

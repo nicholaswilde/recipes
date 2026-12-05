@@ -16,7 +16,7 @@ hero: assets/images/crispy-herbes-de-provence-potatoes.png
 ## :salt: Ingredients
 
 - :butter: 2 Tbsp butter
-- :sweet_potato: 2.5 lbs gold potatoes
+- :sweet_potato: 2.5 lbs (1134 g) gold potatoes
 - :butter: 6 Tbsp butter
 - :cheese_wedge: 1 cups (100 g) Parmesan
 - :bread: 0.25 cup (12 g) panko [Breadcrumbs](../../ingredients/breadcrumbs.md)

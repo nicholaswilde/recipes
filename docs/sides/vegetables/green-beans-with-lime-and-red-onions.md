@@ -16,7 +16,7 @@ hero: assets/images/green-beans-with-lime-and-red-onions.webp
 
 ## :salt: Ingredients
 
-- :beans: 1 pound green beans
+- :beans: 1 pound (454 g) green beans
 - :droplet: 3 tablespoons (43 g) water
 - :olive: 2 tablespoons (25 g) extra-virgin olive oil
 - :garlic: 4 cloves garlic cloves

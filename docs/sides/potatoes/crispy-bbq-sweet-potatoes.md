@@ -31,7 +31,7 @@ hero: assets/images/crispy-bbq-sweet-potatoes.webp
 - :wine_glass: 1 Tbsp (13 g) red wine vinegar
 - :takeout_box: 1 tsp (3 g) prepared mustard
 - :salt: 0.5 tsp (2 g) black pepper
-- :sweet_potato: 1 lb sweet potatoes
+- :sweet_potato: 1 lb (454 g) sweet potatoes
 
 ## :cooking: Cookware
 

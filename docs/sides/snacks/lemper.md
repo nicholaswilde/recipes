@@ -20,7 +20,7 @@ hero: assets/images/lemper.webp
 - :droplet: 1 can water
 - :salt: 1 tsp salt
 - :herb: 2 bay leaves
-- :apple: 2 lbs ground beef
+- :apple: 2 lbs (907 g) ground beef
 - :tea: 1 medium onion
 - :garlic: 4 cloves garlic
 - 0.5 tsp [Sambal Oelek](../../sauces-and-dressings/gravy-and-savory-sauces/sambal-oelek.md)

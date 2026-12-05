@@ -19,7 +19,7 @@ hero: assets/images/brandy-snaps.webp
 === "Cookies"
 
     - :candy: 0.33 cup (103 g) dark corn syrup
-    - :hot_pepper: 0.25 lb unsalted butter, cut into pieces
+    - :hot_pepper: 0.25 lb (113 g) unsalted butter, cut into pieces
     - :candy: 0.5 cup (99 g) granulated sugar
     - :bread: 0.5 cup (60 g) all-purpose flour
 

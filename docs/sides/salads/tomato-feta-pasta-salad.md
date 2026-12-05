@@ -19,10 +19,10 @@ hero: assets/images/tomato-feta-pasta-salad.webp
 
 === "Salad"
 
-    - 0.5 lb [fusilli pasta][1]
-    - :tomato: 1 lb tomatoes
+    - 0.5 lb (227 g) [fusilli pasta][1]
+    - :tomato: 1 lb (454 g) tomatoes
     - :olive: 0.75 cup (106 g) Kalamata olives
-    - :cheese_wedge: 1 lb feta
+    - :cheese_wedge: 1 lb (454 g) feta
     - :tea: 6 sun-dried tomatoes
 
 === "Dressing"

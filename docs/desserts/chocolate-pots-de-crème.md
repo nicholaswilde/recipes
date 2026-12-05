@@ -18,7 +18,7 @@ hero: assets/images/chocolate-pots-de-crème.webp
 - :glass_of_milk: 2 cups heavy cream
 - :glass_of_milk: 1 cup milk (2% or whole)
 - :egg: 8 large egg yolks
-- :chestnut: 12 oz bittersweet chocolate (66-72% cacao)
+- :chestnut: 12 oz (340 g) bittersweet chocolate (66-72% cacao)
 - :candy: 0.5 cups granulated sugar
 - :salt: 0.5 tsp flaky sea salt
 - :flower_playing_cards: 1 tsp vanilla extract

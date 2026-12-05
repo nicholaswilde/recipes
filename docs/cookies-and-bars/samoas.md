@@ -29,7 +29,7 @@ hero: assets/images/samoas.png
 === "Coconut Topping"
 
     - :coconut: 3 cups (678 g) coconut
-    - 20 oz caramels
+    - 20 oz (567 g) caramels
     - :glass_of_milk: 4 Tbsp (57 g) milk
     - :chestnut: 12 oz (340 g) dark chocolate
 

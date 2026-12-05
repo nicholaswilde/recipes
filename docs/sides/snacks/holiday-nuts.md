@@ -15,7 +15,7 @@ hero: assets/images/holiday-nuts.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 1 lb pecans halves
+- :chestnut: 1 lb (454 g) pecans halves
 - :butter: 1 stick butter
 - :beans: 2 egg whites
 - :candy: 1 cup (156 g) sugar

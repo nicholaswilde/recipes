@@ -15,7 +15,7 @@ hero: assets/images/brussels-sprouts-with-warm-honey-glaze.webp
 
 ## :salt: Ingredients
 
-- :leafy_green: 1.5 lb Brussels sprouts
+- :leafy_green: 1.5 lb (680 g) Brussels sprouts
 - :olive: 0.25 cup (50 g) olive oil
 - :salt: 0.5 tsp salt
 - :salt: some pepper

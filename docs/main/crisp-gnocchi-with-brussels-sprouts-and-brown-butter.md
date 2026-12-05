@@ -15,7 +15,7 @@ hero: assets/images/crisp-gnocchi-with-brussels-sprouts-and-brown-butter.webp
 
 ## :salt: Ingredients
 
-- :leafy_green: 1 pound Brussels sprouts
+- :leafy_green: 1 pound (454 g) Brussels sprouts
 - :tangerine: 1 lemon
 - :olive: 3 Tbsp (38 g) extra-virgin olive oil
 - :salt: 0.5 tsp kosher salt

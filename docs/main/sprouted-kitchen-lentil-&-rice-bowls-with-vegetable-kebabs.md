@@ -27,14 +27,14 @@ hero: assets/images/sprouted-kitchen-lentil-&-rice-bowls-with-vegetable-kebabs.w
 - :ear_of_rice: 0.75 cup (128 g) cooked [lentils][2]
 - :apple: 1 pkg TJ's frozen [brown rice][3]
 - :leafy_green: 3 cups spinach
-- :sweet_potato: 0.5 lb potatoes
+- :sweet_potato: 0.5 lb (227 g) potatoes
 - :butter: 2 Tbsp butter
 - :olive: 2 Tbsp (25 g) olive oil
 - :tea: 2 yellow onions
 - :olive: some olive oil
 - :garlic: 2 tsp garlic powder
 - :hot_pepper: 1 pinch cayenne
-- :sweet_potato: 0.5 lb potatoes
+- :sweet_potato: 0.5 lb (227 g) potatoes
 - :eggplant: 1 small eggplant
 - :tea: 0.5 red onion
 - :hot_pepper: 2 bell peppers

@@ -23,7 +23,7 @@ hero: assets/images/one-pan-orzo-with-spinach-and-feta.webp
 - :butter: 2 Tbsp (28 g) unsalted butter
 - :tea: 4 large scallions (trimmed and thinly sliced)
 - :garlic: 3 cloves garlic (minced)
-- :leafy_green: 8 oz baby spinach leaves (coarsely chopped)
+- :leafy_green: 8 oz (227 g) baby spinach leaves (coarsely chopped)
 - :salt: 0.5 tsp kosher salt
 - :stew: 1.75 cups (322 g) low-sodium vegetable stock
 - :ear_of_rice: 1 cup (200 g) orzo

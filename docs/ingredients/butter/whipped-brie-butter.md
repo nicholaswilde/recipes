@@ -17,8 +17,8 @@ hero: assets/images/whipped-brie-butter.webp
 
 ## :salt: Ingredients
 
-- :butter: 2 oz (56 g) unsalted butter
-- 6 oz brie
+- :butter: 2 oz (57 g) unsalted butter
+- 6 oz (170 g) brie
 - :glass_of_milk: 2 Tbsp (28 g) heavy cream
 - :salt: some flaky sea salt
 - :honey_pot: some honey

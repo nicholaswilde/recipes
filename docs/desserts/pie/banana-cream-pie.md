@@ -25,7 +25,7 @@ hero: assets/images/banana-cream-pie.webp
 - :egg: 2 large eggs
 - :chestnut: 0.5 cup (56 g) cornstarch
 - :bread: 1 graham cracker crust
-- :banana: 3 lbs (6 to 7) banana
+- :banana: 3 lbs (1361 g) (6 to 7) banana
 - :candy: 2 tsp (8 g) granulated sugar
 - :flower_playing_cards: 0.5 tsp vanilla
 

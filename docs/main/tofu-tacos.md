@@ -17,7 +17,7 @@ hero: assets/images/tofu-tacos.webp
 
 ## :salt: Ingredients
 
-- :cheese_wedge: 16 oz extra firm tofu
+- :cheese_wedge: 16 oz (454 g) extra firm tofu
 - :olive: 1 Tbsp (12 g) olive oil
 - 2 Tbsp [soy sauce][1]
 - 2 Tbsp [Tomato Paste](../ingredients/tomato-paste.md)

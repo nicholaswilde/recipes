@@ -15,13 +15,13 @@ hero: assets/images/charred-brussels-sprouts-with-walnuts-&-gorgonzola.webp
 
 ## :salt: Ingredients
 
-- :broccoli: 4 lbs Brussels sprouts
+- :broccoli: 4 lbs (1814 g) Brussels sprouts
 - :garlic: 2 cloves garlic
 - :olive: 6 Tbsp olive oil
 - :salt: some salt
 - :salt: some pepper
 - :chestnut: 2 cups walnuts
-- :cheese_wedge: 8 oz crumbled Gorgonzola
+- :cheese_wedge: 8 oz (227 g) crumbled Gorgonzola
 - :champagne: 0.25 cup balsamic vinegar
 
 ## :cooking: Cookware

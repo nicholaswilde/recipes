@@ -16,7 +16,7 @@ hero: assets/images/air-fryer-tofu.webp
 
 ## :salt: Ingredients
 
-- :cheese_wedge: 16 oz tofu
+- :cheese_wedge: 16 oz (454 g) tofu
 - :apple: 2 Tbsp (28 g) tamari or soy sauce
 - :garlic: 1 tsp garlic powder
 - :chestnut: 1 tsp (2 g) onion powder

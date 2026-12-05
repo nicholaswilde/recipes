@@ -16,7 +16,7 @@ hero: assets/images/mushroom-pastor.webp
 
 ## :salt: Ingredients
 
-- :mushroom: 1 lb oyster mushrooms
+- :mushroom: 1 lb (454 g) oyster mushrooms
 - :hot_pepper: 2 dried guajillo chiles
 - :hot_pepper: 1 dried ancho chile
 - 1 chipotle in adobo

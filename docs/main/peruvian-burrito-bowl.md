@@ -33,7 +33,7 @@ hero: assets/images/peruvian-burrito-bowl.webp
     - :ear_of_rice: 1 cup (110 g) quinoa
     - :droplet: 2 cups (454 g) water
     - 1 can refried [black beans][1]
-    - :corn: 2 lb sweet potatoes
+    - :corn: 2 lb (907 g) sweet potatoes
     - :olive: 2 Tbsp (25 g) olive oil
     - :avocado: 1 avocado
     - :tomato: 2 tomatoes

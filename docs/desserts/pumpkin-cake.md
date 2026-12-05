@@ -23,7 +23,7 @@ hero: assets/images/pumpkin-cake.webp
 - :candy: 1.5 cups (297 g) granulated sugar
 - :glass_of_milk: 1 cup (226 g) salted butter (softened)
 - :baby_bottle: 4 eggs (at room temperature)
-- :baby_bottle: 15 oz (426 g) pumpkin
+- :baby_bottle: 15 oz (425 g) pumpkin
 - :bread: 1 cup (120 g) all-purpose flour
 - :candy: 0.5 cup (106 g) packed brown sugar
 - :chestnut: 0.5 tsp (2 g) ground cinnamon

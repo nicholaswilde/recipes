@@ -15,7 +15,7 @@ hero: assets/images/greek-style-lemon-roasted-potatoes.png
 
 ## :salt: Ingredients
 
-- :potato: 1.5 lbs yellow potatoes
+- :potato: 1.5 lbs (680 g) yellow potatoes
 - :olive: 0.5 cup olive oil
 - :stew: 1 cup chicken broth
 - :salt: 2 tsp salt

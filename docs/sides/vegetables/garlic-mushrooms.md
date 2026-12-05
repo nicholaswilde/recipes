@@ -17,7 +17,7 @@ hero: assets/images/garlic-mushrooms.webp
 ## :salt: Ingredients
 
 - :olive: some olive oil
-- :mushroom: 1 lb mushrooms
+- :mushroom: 1 lb (454 g) mushrooms
 - :salt: some salt
 - :salt: some pepper
 - :tea: 1 cup (210 g) red onion
@@ -25,7 +25,7 @@ hero: assets/images/garlic-mushrooms.webp
 - :herb: 1 Tbsp rosemary
 - :garlic: 1 Tbsp garlic
 - :tangerine: 1 Tbsp (14 g) lemon juice
-- :stew: 2 oz (59 ml) white wine or white vermouth or vegetable stock
+- :stew: 2 fl oz (59 ml) white wine or white vermouth or vegetable stock
 - :herb: 2 Tbsp parsley
 - :tangerine: 1 lemon zest
 - :butter: 2 Tbsp butter

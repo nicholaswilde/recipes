@@ -15,7 +15,7 @@ hero: assets/images/spicy-garlic-edamame.webp
 
 ## :salt: Ingredients
 
-- :beans: 16 oz edamame
+- :beans: 16 oz (454 g) edamame
 - :butter: 3 quarts salted water
 - 0.5 tsp (2 g) arrowroot starch
 - :olive: 1 Tbsp (14 g) coconut oil

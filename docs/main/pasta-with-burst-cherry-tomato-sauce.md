@@ -33,7 +33,7 @@ hero: assets/images/pasta-with-burst-cherry-tomato-sauce.webp
     - :olive: 0.25 cup (50 g) olive oil
     - :garlic: 2 cloves garlic
     - 2 fillets [anchovy][1]
-    - :apple: 2 lbs cherry tomatoes
+    - :apple: 2 lbs (907 g) cherry tomatoes
     - :salt: 1.5 tsp salt
     - :candy: 0.25 tsp (1 g) sugar
     - :hot_pepper: 0.13 tsp (1 g) red pepper flakes

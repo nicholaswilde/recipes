@@ -20,19 +20,19 @@ hero: assets/images/spinach-and-ricotta-gnudi-with-tomato-butter-sauce.webp
 
 - :glass_of_milk: 1.5 cups whole-milk [ricotta](../ingredients/ricotta.md)
 - :ear_of_rice: 0.5 cup all-purpose flour
-- :cheese_wedge: 1 oz Parmesan
+- :cheese_wedge: 1 oz (28 g) Parmesan
 - :bread: 1 Tbsp panko
 - :salt: 0.75 tsp salt
 - :salt: 0.5 tsp pepper
 - :lemon: 0.25 tsp lemon zest
-- :leafy_green: 10 oz frozen whole-leaf spinach
+- :leafy_green: 10 oz (283 g) frozen whole-leaf spinach
 - :egg: 2 large egg whites
 
 ### Sauce
 
 - :butter: 4 Tbsp unsalted butter
 - :garlic: 3 cloves garlic
-- :tomato: 12 oz cherry or grape tomatoes
+- :tomato: 12 oz (340 g) cherry or grape tomatoes
 - :sake: 2 tsp cider vinegar
 - :droplet: 1 qt water
 - :salt: 1.5 tsp salt

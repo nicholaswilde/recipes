@@ -16,7 +16,7 @@ hero: assets/images/creamed-spinach.webp
 
 ## :salt: Ingredients
 
-- :leafy_green: 1 lb spinach
+- :leafy_green: 1 lb (454 g) spinach
 - :butter: 4 oz (113 g) unsalted butter
 - :tea: 1 cup (142 g) red onion, diced
 - :bread: 2 oz (57 g) all-purpose flour
@@ -27,7 +27,7 @@ hero: assets/images/creamed-spinach.webp
 - :droplet: 1 dash hot sauce
 - :tangerine: 1 Tbsp (14 g) lemon juice
 - :cheese_wedge: 4 oz (113 g) English cheddar
-- 4 oz Gruyere
+- 4 oz (113 g) Gruyere
 - :tangerine: 1 lemon zest
 - :cheese_wedge: 2 Tbsp (12 g) Parmesan cheese
 - :herb: 2 Tbsp parsley

@@ -18,7 +18,7 @@ hero: assets/images/vegan-salisbury-steak.webp
 ## :salt: Ingredients
 
 - :egg: 1 vegan egg replacer
-- :apple: 1 lb vegan ground beef
+- :apple: 1 lb (454 g) vegan ground beef
 - :bread: 0.5 cup [seasoned breadcrumbs][4]
 - :glass_of_milk: 2 Tbsp (7 g) oat or unsweetened almond milk
 - :onion: 1 pkg [onion soup mix][2]

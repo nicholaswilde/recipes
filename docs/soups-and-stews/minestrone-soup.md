@@ -29,9 +29,9 @@ hero: assets/images/minestrone-soup.webp
     - :stew: 5 cups (990 g) vegetable stock
     - :salt: some salt
     - :salt: some pepper
-    - :beans: 0.5 lb green beans
+    - :beans: 0.5 lb (227 g) green beans
     - :herb: 2 Tbsp cup parsley
-    - :bread: 0.25 lb cavatelli pasta, or any small pasta
+    - :bread: 0.25 lb (113 g) cavatelli pasta, or any small pasta
     - :herb: 2 Tbsp basil
     - :glass_of_milk: 0.5 28-oz can cannellini beans
     - :apple: 0.5 head escarole lettuce or green leaves
@@ -51,9 +51,9 @@ hero: assets/images/minestrone-soup.webp
     - :stew: 10 cups (1980 g) vegetable stock
     - :salt: some salt
     - :salt: some pepper
-    - :beans: 1 lb green beans
+    - :beans: 1 lb (454 g) green beans
     - :herb: 0.25 cup parsley
-    - :bread: 0.5 lb cavatelli pasta, or any small pasta
+    - :bread: 0.5 lb (227 g) cavatelli pasta, or any small pasta
     - :herb: 0.25 cup basil
     - :glass_of_milk: 1 28-oz can cannellini beans
     - :apple: 1 head escarole lettuce or green leaves

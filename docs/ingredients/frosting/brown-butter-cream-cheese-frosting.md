@@ -25,7 +25,7 @@ hero: assets/images/brown-butter-cream-cheese-frosting.webp
 - :cheese_wedge: 16 oz (454 g) cream cheese
 - :hamburger: 1 vanilla bean
 - :salt: 1 pinch kosher salt
-- :candy: 1 lb confectioners' sugar
+- :candy: 1 lb (454 g) confectioners' sugar
 
 | :fork_and_knife_with_plate: Layers |
 |:----------------------------------:|

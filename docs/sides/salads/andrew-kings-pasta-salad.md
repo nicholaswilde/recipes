@@ -25,7 +25,7 @@ hero: assets/images/andrew-kings-pasta-salad.webp
 - :hot_pepper: 0.5 jar sliced pepperoncinis
 - :onion: 0.5 red onion (optional)
 - :bell_pepper: 1 bell pepper (optional)
-- :green_salad: 16 oz Light Olive Garden Dressing
+- :green_salad: 16 fl oz (473 ml) Light Olive Garden Dressing
 - :herb: 10 basil leaves
 - :cheese_wedge: 1 shredded Parmesan
 - :salt: 1 sea salt

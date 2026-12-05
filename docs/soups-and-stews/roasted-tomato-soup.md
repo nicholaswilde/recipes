@@ -26,9 +26,9 @@ hero: assets/images/roasted-tomato-soup.png
     - :salt: 1 pinch pepper
     - :maple_leaf: 1 tsp (4 g) brown sugar
     - :wine_glass: 1 tsp balsamic vinegar
-    - :tomato: 3.5 lbs tomatoes
+    - :tomato: 3.5 lbs (1588 g) tomatoes
     - :stew: 1 qt vegetable stock
-    - :glass_of_milk: 4 oz (114 g) heavy cream
+    - :glass_of_milk: 4 fl oz (114 g) heavy cream
 
 === "Pesto"
 

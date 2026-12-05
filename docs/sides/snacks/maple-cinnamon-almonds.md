@@ -21,7 +21,7 @@ hero: assets/images/maple-cinnamon-almonds.webp
 - :candy: 2 Tbsp (20 g) sugar
 - :chestnut: 1.5 tsp (6 g) cinnamon
 - :salt: 0.25 tsp salt
-- :chestnut: 1 lb blanched whole almonds
+- :chestnut: 1 lb (454 g) blanched whole almonds
 - :candy: 0.25 cup (28 g) crystallized sugar (optional)
 
 !!! note

@@ -15,16 +15,16 @@ hero: assets/images/eggplant-parm-meatballs.webp
 - :herb: 1 Tbsp basil
 - :salt: 0.25 tsp (1 g) black pepper
 - :potato: 1 cup (112 g) bread crumbs
-- :eggplant: 12 oz eggplant
+- :eggplant: 12 oz (340 g) eggplant
 - :garlic: 6 cloves garlic
-- 24 oz [marinara sauce][1]
+- 24 oz (680 g) [marinara sauce][1]
 - :cheese_wedge: 2 Tbsp (8 g) nutritional yeast
 - :olive: 3 Tbsp (38 g) olive oil
 - :tea: 1 medium onion
 - :herb: 1 tsp oregano
 - :herb: 0.25 cup parsley
 - :salt: 0.75 tsp salt
-- :bread: 16 oz spaghetti
+- :bread: 16 oz (454 g) spaghetti
 - :herb: 0.5 tsp thyme
 
 ## :cooking: Cookware

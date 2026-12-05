@@ -22,7 +22,7 @@ hero: assets/images/mushroom-barbacoa-bowl.webp
 - :chestnut: 1 Tbsp (9 g) cumin
 - :herb: 1 tsp oregano
 - :chestnut: 1 pinch cloves
-- :mushroom: 2 lbs portobello mushrooms
+- :mushroom: 2 lbs (907 g) portobello mushrooms
 - :salt: some salt
 - :salt: some pepper
 - :apple: 2 cups (510 g) cooked [brown rice][2]

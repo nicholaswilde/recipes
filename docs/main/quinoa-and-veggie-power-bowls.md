@@ -16,7 +16,7 @@ hero: assets/images/quinoa-and-veggie-power-bowls.webp
 ## :salt: Ingredients
 
 - :ear_of_rice: 4 cups (680 g) cooked [quinoa][2]
-- :leafy_green: 16 oz Brussels sprouts
+- :leafy_green: 16 oz (454 g) Brussels sprouts
 - :olive: 1 Tbsp (12 g) olive oil
 - :apple: 1 Tbsp (14 g) adobo sauce
 - :honey_pot: 1 Tbsp (20 g) maple syrup

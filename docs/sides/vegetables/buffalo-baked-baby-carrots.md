@@ -15,7 +15,7 @@ hero: assets/images/buffalo-baked-baby-carrots.webp
 
 ## :salt: Ingredients
 
-- :leafy_green: 1 lb baby carrots
+- :leafy_green: 1 lb (454 g) baby carrots
 - :bread: 0.5 cup (60 g) all-purpose flour
 - :garlic: 0.5 tsp garlic powder
 - :salt: 0.5 tsp salt

@@ -34,7 +34,7 @@ hero: assets/images/pumpkin-squares.webp
 
 ### :cupcake: [Cream Cheese Frosting][1]
 
-- :bagel: 4 oz softened cream cheese
+- :bagel: 4 oz (113 g) softened cream cheese
 - :butter: 0.25 cup butter
 - :icecream: 1 tsp vanilla
 - :candy: 2 cups sugar

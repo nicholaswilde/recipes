@@ -15,7 +15,7 @@ hero: assets/images/creamy-roasted-carrot-soup.webp
 
 ## :salt: Ingredients
 
-- :carrot: 2 lb carrots
+- :carrot: 2 lb (907 g) carrots
 - :olive: 3 Tbsp (38 g) olive oil
 - :salt: 0.75 tsp salt
 - :seedling: 1 medium yellow onion

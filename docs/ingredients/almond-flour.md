@@ -15,7 +15,7 @@ hero: assets/images/almond-flour.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 1 lb [blanched almonds][1]
+- :chestnut: 1 lb (454 g) [blanched almonds][1]
 
 ## :cooking: Cookware
 

@@ -20,7 +20,7 @@ hero: assets/images/gochujang-buttered-noodles.webp
 
 ## :salt: Ingredients
 
-- :bread: 1 pound spaghetti or other long pasta
+- :bread: 1 pound (454 g) spaghetti or other long pasta
 - :butter: 6 Tbsp (85 g) unsalted butter
 - :garlic: 12 cloves garlic
 - :salt: some salt

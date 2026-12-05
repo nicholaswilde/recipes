@@ -21,7 +21,7 @@ hero: assets/images/disney's-frozen-pineapple-treat.webp
 ## :salt: Ingredients
 
 - :icecream: 1 scoop vanilla ice scream
-- :pineapple: 4 oz pineapple juice
+- :pineapple: 4 fl oz pineapple juice
 - :pineapple: 2 cups frozen pineapple
 
 ## :cooking: Cookware

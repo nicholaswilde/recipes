@@ -35,7 +35,7 @@ hero: assets/images/cinnamon-chocolate-cake.webp
     - 1 stick margarine
     - :chocolate_bar: 2 Tbsp (14 g) cocoa powder
     - :glass_of_milk: 6 Tbsp (85 g) milk
-    - :candy: 1 lb confectioners' sugar
+    - :candy: 1 lb (454 g) confectioners' sugar
     - :flower_playing_cards: 1 tsp vanilla
     - :chestnut: 1 tsp (4 g) cinnamon
     - :chestnut: 1 cup (128 g) chopped walnuts

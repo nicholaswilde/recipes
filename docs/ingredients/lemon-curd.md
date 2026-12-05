@@ -18,7 +18,7 @@ hero: assets/images/lemon-curd.webp
 
 - :tangerine: 3 lemons
 - :candy: 1.5 cup (234 g) sugar
-- :butter: 0.25 lb butter
+- :butter: 0.25 lb (113 g) butter
 - :egg: 4 eggs
 - :tangerine: 0.5 cup (112 g) lemon juice
 - :salt: 0.13 tsp salt

@@ -17,7 +17,7 @@ hero: assets/images/maple-roasted-brussels-sprouts-with-pumpkin-seeds.webp
 
 ## :salt: Ingredients
 
-- :leafy_green: 2 lbs Brussels sprouts
+- :leafy_green: 2 lbs (907 g) Brussels sprouts
 - :olive: 2 Tbsp (25 g) olive oil
 - :salt: 0.5 tsp salt
 - :salt: 0.5 tsp pepper

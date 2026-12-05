@@ -17,7 +17,7 @@ hero: assets/images/chili-colorado.webp
 
 - :tea: 2 medium brown onions
 - :garlic: 4 cloves garlic
-- :ice_cube: 2 lbs top sirloin cubes
+- :ice_cube: 2 lbs (907 g) top sirloin cubes
 - :salt: 0.5 tsp salt
 - :salt: 0.5 tsp pepper
 - :salt: 1 tsp garlic salt

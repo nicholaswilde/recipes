@@ -23,10 +23,10 @@ hero: assets/images/lasagna-soup.webp
 - :hot_pepper: 1 cup (156 g) red, yellow, or orange bell pepper (chopped)
 - :herb: 2 tsp (5 g) dried [Italian seasoning](../ingredients/seasonings/italian-seasoning.md) (crushed)
 - :garlic: 3 cloves garlic (minced)
-- :cut_of_meat: 1 lb uncooked bulk Italian sausage
+- :cut_of_meat: 1 lb (454 g) uncooked bulk Italian sausage
 - :spaghetti: 10 oz (283 g) dried lasagna noodles (broken into bite-size pieces)
 - :leafy_green: 4 cups (568 g) fresh spinach (torn)
-- :glass_of_milk: 15 oz (426 g) whole-milk [ricotta](../ingredients/ricotta.md)
+- :glass_of_milk: 15 oz (425 g) whole-milk [ricotta](../ingredients/ricotta.md)
 - :cheese_wedge: 1 Shredded Parmesan cheese
 - :herb: 1 fresh basil (chopped)
 - :hot_pepper: 1 crushed red pepper

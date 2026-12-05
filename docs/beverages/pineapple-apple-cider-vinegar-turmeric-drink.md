@@ -24,7 +24,7 @@ hero: assets/images/pineapple-apple-cider-vinegar-turmeric-drink.webp
 - :leafy_green: 0.5 tsp (2 g) ginger (optional)
 - :tangerine: 2 Tbsp (28 g) lime juice
 - :baby_bottle: some ice
-- :baby_bottle: 12 oz (342 g) sparkling water
+- :baby_bottle: 12 fl oz (355 ml) sparkling water
 
 ## :pencil: Instructions
 

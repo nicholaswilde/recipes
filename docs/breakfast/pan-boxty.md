@@ -17,7 +17,7 @@ hero: assets/images/pan-boxty.webp
 ## :salt: Ingredients
 
 - 1 cup [mashed potatoes][1]
-- :sweet_potato: 1 lb Russet potatoes
+- :sweet_potato: 1 lb (454 g) Russet potatoes
 - :bread: 0.67 cups (80 g) all-purpose flour
 - :seedling: 1 tsp caraway seeds (optional)
 - :salt: 1 tsp salt

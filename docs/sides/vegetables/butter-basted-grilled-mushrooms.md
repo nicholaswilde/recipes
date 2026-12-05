@@ -15,7 +15,7 @@ hero: assets/images/butter-basted-grilled-mushrooms.webp
 
 ## :salt: Ingredients
 
-- :baby_bottle: 1 lb mushrooms (at least 2 inch wide)
+- :baby_bottle: 1 lb (454 g) mushrooms (at least 2 inch wide)
 - :olive: 0.5 tsp (2 g) vegetable oil
 - :salt: 0.5 tsp pepper
 - :salt: 0.25 tsp salt

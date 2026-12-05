@@ -37,7 +37,7 @@ hero: assets/images/ina-garten's-coconut-cake.webp
     - :butter: 2 sticks unsalted butter
     - :flower_playing_cards: 0.75 tsp vanilla
     - :flower_playing_cards: 0.25 tsp (1 g) almond extract
-    - :candy: 1 lb confectioners’ sugar
+    - :candy: 1 lb (454 g) confectioners’ sugar
     - :coconut: 6 oz (170 g) sweetened shredded coconut
 
 ## :cooking: Cookware

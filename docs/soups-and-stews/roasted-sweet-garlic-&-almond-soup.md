@@ -18,7 +18,7 @@ hero: assets/images/roasted-sweet-garlic-&-almond-soup.webp
 - :garlic: 3 bulbs garlic
 - :tea: 1 white onion
 - :olive: some olive oil
-- :takeout_box: 9 oz (255 g) half-and-half
+- :takeout_box: 9 fl oz (255 g) half-and-half
 - 1 qt [vegetable broth][1]
 - :bread: 1 loaf ciabatta
 - :wine_glass: 2 Tbsp (18 g) white wine vinegar

@@ -15,7 +15,7 @@ hero: assets/images/lemon-and-pea-alfredo.webp
 
 ## :salt: Ingredients
 
-- :droplet: 1 lb fusilli con buco pasta
+- :droplet: 1 lb (454 g) fusilli con buco pasta
 - :butter: 3 Tbsp (42 g) unsalted butter
 - :olive: 2 Tbsp (25 g) olive oil
 - :garlic: 1 clove garlic

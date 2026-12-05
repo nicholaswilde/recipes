@@ -19,7 +19,7 @@ hero: assets/images/america's-test-kitchen-best-baked-potatoes.webp
 - :salt: 2 Tbsps salt
 - :droplet: 0.5 cup (114 g) water
 - :olive: 1 Tbsp (12 g) vegetable oil
-- :cheese_wedge: 4 oz (114 g) goat cheese
+- :cheese_wedge: 4 oz (113 g) goat cheese
 - :olive: 2 Tbsp (25 g) olive oil
 - :herb: 2 Tbsp parsley
 - :garlic: 1 Tbsp (10 g) shallots

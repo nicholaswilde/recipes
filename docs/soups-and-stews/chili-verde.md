@@ -19,7 +19,7 @@ hero: assets/images/chili-verde.webp
 - :garlic: 4 cloves garlic
 - :hot_pepper: 4 green chilis
 - :tea: 2 small cans canned green chilis (alternative)
-- :ice_cube: 2 lbs pork tenderloin cubes
+- :ice_cube: 2 lbs (907 g) pork tenderloin cubes
 - :salt: 0.5 tsp salt
 - :salt: 0.5 tsp pepper
 - :salt: 1 tsp garlic salt

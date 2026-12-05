@@ -15,7 +15,7 @@ hero: assets/images/tomato-powder.webp
 
 ## :salt: Ingredients
 
-- :tomato: 2 lbs roma tomatoes
+- :tomato: 2 lbs (907 g) roma tomatoes
 
 ## :cooking: Cookware
 

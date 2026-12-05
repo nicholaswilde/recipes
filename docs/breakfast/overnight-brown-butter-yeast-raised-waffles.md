@@ -21,9 +21,9 @@ hero: assets/images/overnight-brown-butter-yeast-raised-waffles.png
 - :butter: 6 Tbsp butter
 - :candy: 4 tsp granulated sugar
 - :salt: 1 tsp salt
-- :glass_of_milk: 10 oz cold milk
+- :glass_of_milk: 10 oz (283 g) cold milk
 - :egg: 1 large egg
-- :ear_of_rice: 7.5 oz all-purpose flour
+- :ear_of_rice: 7.5 oz (213 g) all-purpose flour
 - :microbe: 1.25 tsp instant yeast
 - :cup_with_straw: 0.25 tsp baking soda
 

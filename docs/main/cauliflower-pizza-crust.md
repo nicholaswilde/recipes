@@ -18,7 +18,7 @@ hero: assets/images/cauliflower-pizza-crust.webp
 
 ## :salt: Ingredients
 
-- :broccoli: 2.5 lbs cauliflower
+- :broccoli: 2.5 lbs (1134 g) cauliflower
 - :egg: 1 large egg
 - :cheese_wedge: 0.5 cup (56 g) Parmesan cheese (or Mozzarella cheese)
 - :herb: 1 tsp (2 g) Italian seasoning

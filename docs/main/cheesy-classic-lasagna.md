@@ -25,11 +25,11 @@ hero: assets/images/cheesy-classic-lasagna.webp
 
 ## :salt: Ingredients
 
-- :cut_of_meat: 1 lb vegetarian Italian sausage
+- :cut_of_meat: 1 lb (454 g) vegetarian Italian sausage
 - :tea: 0.5 cup (48 g) onion
 - :garlic: 1 garlic clove
-- :tomato: 16 oz [tomato sauce](../sauces-and-dressings/gravy-and-savory-sauces/tomato-sauce.md)
-- :tomato: 12 oz [tomato paste](../ingredients/tomato-paste.md)
+- :tomato: 16 oz (454 g) [tomato sauce](../sauces-and-dressings/gravy-and-savory-sauces/tomato-sauce.md)
+- :tomato: 12 oz (340 g) [tomato paste](../ingredients/tomato-paste.md)
 - :droplet: 1.5 cups (340 g) hot water
 - :herb: 1 tsp (2 g) dried basil leaves
 - :herb: 1 tsp (2 g) dried oregano leaves
@@ -38,7 +38,7 @@ hero: assets/images/cheesy-classic-lasagna.webp
 - :cheese: 0.5 cup (50 g) Parmesan cheese
 - :egg: 3 [eggs](../ingredients/eggs.md)
 - :salt: 0.5 tsp salt
-- :spaghetti: 8 oz lasagna noodles
+- :spaghetti: 8 oz (227 g) lasagna noodles
 - :cheese: 2 cups (226 g) mozzarella cheese
 - :cheese: 2 cups (454 g) Muenster cheese
 

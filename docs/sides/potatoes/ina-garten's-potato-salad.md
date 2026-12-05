@@ -17,7 +17,7 @@ hero: assets/images/ina-garten's-potato-salad.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 3 lbs small white potatoes
+- :chestnut: 3 lbs (1361 g) small white potatoes
 - :salt: 2 Tbsp salt
 - :egg: 1 cup [mayonnaise][1]
 - :glass_of_milk: 0.25 cup [buttermilk][2]

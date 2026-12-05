@@ -25,7 +25,7 @@ hero: assets/images/spaghetti-all'assassina.webp
 - :hot_pepper: 0.5 tsp (2 g) red pepper flakes
 - :apple: 1 cup (232 g) tomato passata
 - :salt: 1.75 tsp salt
-- :bread: 12 oz spaghetti
+- :bread: 12 oz (340 g) spaghetti
 - :olive: 2 Tbsp (25 g) olive oil
 
 ## :cooking: Cookware

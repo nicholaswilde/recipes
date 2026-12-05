@@ -15,8 +15,8 @@ hero: assets/images/carrot-slaw.png
 
 ## :salt: Ingredients
 
-- :carrot: 1 lb carrot
-- :leafy_green: 7 oz green cabbage
+- :carrot: 1 lb (454 g) carrot
+- :leafy_green: 7 oz (198 g) green cabbage
 - :onion: 0.5 red onion
 - :olive: 2 Tbsp olive oil
 - :apple: 2 Tbsp apple cider vinegar

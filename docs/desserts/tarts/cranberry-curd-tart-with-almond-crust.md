@@ -18,7 +18,7 @@ hero: assets/images/cranberry-curd-tart-with-almond-crust.webp
 
 === "Filling"
 
-    - :apple: 1 lb cranberries
+    - :apple: 1 lb (454 g) cranberries
     - :candy: 1.25 cups (248 g) granulated sugar
     - :droplet: 0.5 cup (114 g) water
     - :salt: 1 pinch salt
@@ -28,7 +28,7 @@ hero: assets/images/cranberry-curd-tart-with-almond-crust.webp
 
 === "Crust"
 
-    - 4 oz [almond flour][2]
+    - 4 oz (113 g) [almond flour][2]
     - :chestnut: 2 oz (57 g) cornstarch
     - :candy: 2.33 oz (66 g) granulated sugar
     - :salt: 0.5 tsp salt

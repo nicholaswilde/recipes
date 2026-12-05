@@ -19,7 +19,7 @@ hero: assets/images/coconut-curried-vegetables-with-rice.webp
 - :salt: 0.13 tsp pepper
 - :coconut: 1 14-oz can coconut milk
 - :tangerine: 1 tsp (5 g) lime juice
-- :carrot: 1 lbs frozen vegetables
+- :carrot: 1 lbs (454 g) frozen vegetables
 - :beans: 1 cup (150 g) frozen peas
 
 ## :cooking: Cookware

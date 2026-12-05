@@ -19,7 +19,7 @@ hero: assets/images/rosemary-spiced-nuts.webp
 
 ## :salt: Ingredients
 
-- :chestnut: 1 lb mixed nuts
+- :chestnut: 1 lb (454 g) mixed nuts
 - :butter: 1 Tbsp (14 g) unsalted butter
 - :honey_pot: 1 Tbsp (20 g) maple syrup
 - :herb: 2 Tbsp (5 g) fresh rosemary

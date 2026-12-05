@@ -19,7 +19,7 @@ hero: assets/images/honey-garlic-veggie-skewers.webp
 - :honey_pot: 0.25 cup honey
 - :garlic: 2 cloves garlic
 - :olive: 1 tbsp (12 g) olive oil
-- :carrot: 1.5 lbs mixed vegetables
+- :carrot: 1.5 lbs (680 g) mixed vegetables
 - :takeout_box: some wooden or metal skewers
 
 ## :cooking: Cookware

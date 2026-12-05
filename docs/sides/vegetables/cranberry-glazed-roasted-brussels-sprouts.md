@@ -18,7 +18,7 @@ hero: assets/images/cranberry-glazed-roasted-brussels-sprouts.webp
 
 ## :salt: Ingredients
 
-- :leafy_green: 1.5 lbs Brussels sprouts
+- :leafy_green: 1.5 lbs (680 g) Brussels sprouts
 - :olive: 3 Tbsp (38 g) olive oil
 - :salt: 0.75 tsp salt
 - :salt: 0.5 tsp pepper

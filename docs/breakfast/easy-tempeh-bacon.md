@@ -15,7 +15,7 @@ hero: assets/images/easy-tempeh-bacon.webp
 
 ## :salt: Ingredients
 
-- :takeout_box: 8 ounces tempeh
+- :takeout_box: 8 ounces (227 g) tempeh
 - :olive: 1 tbsp (14 g) avocado oil
 - :takeout_box: 3 tbsp tamari
 - :honey_pot: 2.5 tbsp (49 g) maple syrup

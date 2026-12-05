@@ -19,7 +19,7 @@ hero: assets/images/new-york-style-cheesecake.webp
 
 - 1 [shortbread crust][1]
 - :beans: 1 egg white
-- :cheese_wedge: 2.5 lbs cream cheese
+- :cheese_wedge: 2.5 lbs (1134 g) cream cheese
 - :candy: 1.75 cups (273 g) sugar
 - :baby_bottle: 3 Tbsp (29 g) all-purpose flour (optional)
 - :tangerine: 1 tsp (5 g) lemon zest

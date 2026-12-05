@@ -29,7 +29,7 @@ hero: assets/images/vegan-kale-caesar-with-crispy-chickpeas.webp
 - :salt: 0.25 tsp kosher salt
 - :salt: 0.5 tsp (2 g) freshly ground black pepper
 - :cheese_wedge: 3 Tbsp (11 g) nutritional yeast
-- :leafy_green: 1 lb kale
+- :leafy_green: 1 lb (454 g) kale
 - :tangerine: 0.5 lemon
 - :salt: some kosher salt
 

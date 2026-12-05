@@ -33,7 +33,7 @@ servings: 6
 - :herb: 1 tsp (3 g) fennel seeds
 - :herb: 1 tsp (3 g) coriander seeds
 - :hot_pepper: 1 tsp (2 g) whole black peppercorns
-- :bacon: 4 oz salt pork or slab bacon, cut into 1/2-inch cubes (optional)
+- :bacon: 4 oz (113 g) salt pork or slab bacon, cut into 1/2-inch cubes (optional)
 - :butter: 3 Tbsp (42 g) unsalted [butter](../ingredients/butter/butter.md)
 - :onion: 1 medium onion, finely diced
 - :garlic: 2 medium garlic cloves, minced or grated

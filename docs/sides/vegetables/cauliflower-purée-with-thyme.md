@@ -17,7 +17,7 @@ hero: assets/images/cauliflower-purée-with-thyme.webp
 
 - :stew: 1 cup [Vegetable Broth](../../ingredients/vegetable-broth.md)
 - :salt: 1 tsp salt
-- :broccoli: 2 lbs cauliflower
+- :broccoli: 2 lbs (907 g) cauliflower
 - :butter: 1.5 Tbsp butter[^1]
 - :salt: some pepper
 - :herb: 1 tsp thyme

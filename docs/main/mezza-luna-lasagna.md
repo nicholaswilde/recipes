@@ -20,7 +20,7 @@ hero: assets/images/mezza-luna-lasagna.webp
 - :salt: 1 sea salt
 - :salt: 1 black pepper
 - :cheese_wedge: 2 jars [Alfredo Sauce](../sauces-and-dressings/gravy-and-savory-sauces/alfredo-sauce.md)
-- :cheese_wedge: 15 oz (426 g) [Ricotta](../ingredients/ricotta.md) cheese
+- :cheese_wedge: 15 oz (425 g) [Ricotta](../ingredients/ricotta.md) cheese
 - :leafy_green: 2 cups (280 g) frozen spinach (chopped, defrosted and squeezed of some water)
 - :peanuts: 0.25 tsp nutmeg
 - :spaghetti: 12 sheets no boil lasagna noodles

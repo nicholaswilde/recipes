@@ -29,7 +29,7 @@ hero: assets/images/slow-cooker-indian-spiced-chickpeas-and-red-potatoes.webp
 - 2 Tbsp [Tomato Paste](../ingredients/tomato-paste.md)
 - 1 cup [vegetable broth][2]
 - :glass_of_milk: 2 15-oz cans [chickpeas][3]
-- :hot_pepper: 1 lb red potatoes, cut into 1/2" pieces
+- :hot_pepper: 1 lb (454 g) red potatoes, cut into 1/2" pieces
 - :herb: 1 small bunch cilantro
 - :tangerine: 1 lime
 

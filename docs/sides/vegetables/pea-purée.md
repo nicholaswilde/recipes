@@ -18,7 +18,7 @@ hero: assets/images/pea-purée.webp
 - :butter: 8 Tbsp butter
 - :garlic: 2 cloves garlic
 - :garlic: 2 medium shallots
-- :green_circle: 2 lb frozen peas
+- :green_circle: 2 lb (907 g) frozen peas
 - :carrot: 2 cups [Vegetable Broth](../../ingredients/vegetable-broth.md)
 - :salt: 0.25 tsp salt
 - :salt: 0.13 tsp white pepper

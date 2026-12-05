@@ -15,7 +15,7 @@ hero: assets/images/tomato-sauce.webp
 
 ## :salt: Ingredients
 
-- :tomato: 4 lbs plum tomato
+- :tomato: 4 lbs (1814 g) plum tomato
 - :tomato: 2 28-oz cans whole peeled plum tomatoes (alternative)
 - :butter: 6 Tbsp (85 g) unsalted butter
 - :olive: 4 Tbsp (50 g) olive oil

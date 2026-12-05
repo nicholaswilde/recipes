@@ -21,7 +21,7 @@ hero: assets/images/two-layer-cheesecake.webp
 - :candy: 2 Tbsp (20 g) sugar
 - :chestnut: 1.5 tsp (6 g) cinnamon
 - :baby_bottle: 6 Tbsp (85 g) unsalted butter (melted)
-- :birthday: 24 oz (681 g) cream cheese (softened)
+- :birthday: 24 oz (680 g) cream cheese (softened)
 - :candy: 1 cup (156 g) sugar
 - :baby_bottle: 3 large eggs (well beaten)
 - :flower_playing_cards: 0.5 tsp vanilla extract

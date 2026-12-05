@@ -17,7 +17,7 @@ hero: assets/images/loaded-vegan-potato-skins.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 1 lb potatoes
+- :sweet_potato: 1 lb (454 g) potatoes
 - :glass_of_milk: 0.5 cup (113 g) dairy-free milk
 - 2 Tbsp [tofu mayonnaise][2]
 - :salt: 1 tsp salt

@@ -17,7 +17,7 @@ hero: assets/images/aunt-marys-cherry-mashers.webp
 ## :salt: Ingredients
 
 - :glass_of_milk: 1 7.2-ounce package Betty Crocker Home Style Fluffy White Frosting Mix
-- :candy: 1 lb confectioners' sugar
+- :candy: 1 lb (454 g) confectioners' sugar
 - 6 Tbsp margarine
 - :glass_of_milk: 1 10-oz jar maraschino cherries
 - :flower_playing_cards: 0.5 tsp vanilla

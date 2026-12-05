@@ -23,7 +23,7 @@ hero: assets/images/vegan-mushroom-stew.webp
 - :leafy_green: 1 cup (142 g) celery
 - :salt: some salt
 - :salt: some pepper
-- :mushroom: 1 lb mushrooms
+- :mushroom: 1 lb (454 g) mushrooms
 - :garlic: 6 cloves garlic
 - :herb: 2 tsp thyme
 - :herb: 1 tsp oregano
@@ -31,7 +31,7 @@ hero: assets/images/vegan-mushroom-stew.webp
 - :bread: 2 Tbsp (15 g) all-purpose flour
 - :wine_glass: 0.25 cup balsamic vinegar
 - :takeout_box: 2 Tbsp (18 g) soy sauce
-- :seedling: 1 lb yellow potatoes
+- :seedling: 1 lb (454 g) yellow potatoes
 - :beans: 1 cup (210 g) split red lentils
 - :apple: 1 15-oz can tomato sauce
 - 3 cups [Vegetable Broth](../ingredients/vegetable-broth.md)

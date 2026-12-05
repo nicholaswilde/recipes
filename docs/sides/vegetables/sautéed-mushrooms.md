@@ -15,7 +15,7 @@ hero: assets/images/sautéed-mushrooms.webp
 
 ## :salt: Ingredients
 
-- :mushroom: 1.25 lbs mushrooms
+- :mushroom: 1.25 lbs (567 g) mushrooms
 - :droplet: 0.25 cup water
 - :carrot: 0.5 tsp vegetable oil
 - :butter: 1 Tbsp unsalted butter

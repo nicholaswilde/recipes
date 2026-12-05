@@ -18,7 +18,7 @@ servings: 4
 
 ## :salt: Ingredients
 
-- :potato: 2.5 lbs russet potatoes, peeled and cut into 1- to 2-inch cubes
+- :potato: 2.5 lbs (1134 g) russet potatoes, peeled and cut into 1- to 2-inch cubes
 - :salt: kosher salt
 - :butter: 8 Tbsp (113 g) unsalted [butter](../ingredients/butter/butter.md)
 - :olive: 2 Tbsp (25 g) olive oil

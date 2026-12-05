@@ -19,7 +19,7 @@ hero: assets/images/thyme-and-white-bean-pot-pies.webp
 - :tea: 1 large white or yellow onion
 - :salt: some salt
 - :salt: some pepper
-- :carrot: 1 lb carrots
+- :carrot: 1 lb (454 g) carrots
 - :bread: 30 g all-purpose flour
 - :wine_glass: 0.5 cup (99 g) dry white wine (optional)
 - 3 cups [vegetable broth][2]

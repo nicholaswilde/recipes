@@ -19,7 +19,7 @@ hero: assets/images/french-onion-soup.webp
 ## :salt: Ingredients
 
 - :butter: 4 Tbsp (56 g) unsalted butter
-- :tea: 4 lbs onions
+- :tea: 4 lbs (1814 g) onions
 - :salt: 1 tsp salt
 - :candy: 1 tsp (3 g) sugar
 - :wine_glass: 1 cup (210 g) dry red wine
@@ -28,7 +28,7 @@ hero: assets/images/french-onion-soup.webp
 - :herb: 2 bay leaves
 - :salt: 0.5 tsp pepper
 - :salt: 0.5 tsp salt
-- :baguette_bread: 6 oz baguette
+- :baguette_bread: 6 oz (170 g) baguette
 - :olive: 3 Tbsp (38 g) olive oil
 - :salt: 0.25 tsp salt
 - :salt: 0.25 tsp pepper

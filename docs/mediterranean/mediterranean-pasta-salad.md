@@ -16,7 +16,7 @@ hero: assets/images/mediterranean-pasta-salad.webp
 
 ## :salt: Ingredients
 
-- :wine_glass: 0.5 lb red lentil pasta
+- :wine_glass: 0.5 lb (227 g) red lentil pasta
 - :olive: 1 Tbsp (12 g) olive oil
 - :tea: 0.5 red onion
 - :chestnut: 2 Tbsp (18 g) pine nuts

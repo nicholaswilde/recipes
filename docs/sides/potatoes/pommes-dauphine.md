@@ -15,7 +15,7 @@ hero: assets/images/pommes-dauphine.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 1 lb russet potatoes
+- :sweet_potato: 1 lb (454 g) russet potatoes
 - :baby_bottle: 2 qt cold water
 - :salt: 2 tsp salt
 - :butter: 2 Tbsp butter

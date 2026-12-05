@@ -15,7 +15,7 @@ hero: assets/images/texas-potato-pancakes.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 2 lbs russet potatoes
+- :sweet_potato: 2 lbs (907 g) russet potatoes
 - :bread: 0.5 cup (60 g) all-purpose flour
 - 2 large [eggs][2]
 - :tea: 0.33 cup (32 g) onion

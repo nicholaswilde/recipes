@@ -24,8 +24,8 @@ hero: assets/images/spinach-salad-with-gorgonzola-and-pear.webp
 - :salt: 0.25 tsp pepper
 - :droplet: 0.25 cup (56 g) canola oil
 - :tangerine: 1 Tbsp (14 g) lemon juice
-- :leafy_green: 8 oz spinach
-- 3 oz Gorgonzola
+- :leafy_green: 8 oz (227 g) spinach
+- 3 oz (85 g) Gorgonzola
 - :chestnut: 0.5 cup (64 g) walnuts
 - :seedling: 0.25 cup (35 g) pomegranate seeds
 

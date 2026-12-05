@@ -16,7 +16,7 @@ hero: assets/images/steamed-broccoli-with-vinaigrette.webp
 
 ## :salt: Ingredients
 
-- :broccoli: 2 lbs broccoli
+- :broccoli: 2 lbs (907 g) broccoli
 - :salt: 0.5 tsp salt
 - some [vinaigrette][1]
 

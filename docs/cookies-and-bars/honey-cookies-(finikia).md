@@ -22,7 +22,7 @@ hero: assets/images/honey-cookies-(finikia).webp
 - :tangerine: 0.5 lemon juice
 - :tangerine: 1 Tbsp (14 g) lemon zest
 - :flower_playing_cards: 1 tsp vanilla
-- :tumbler_glass: 1.5 oz cognac or rum
+- :tumbler_glass: 1.5 fl oz cognac or rum
 - :olive: 0.75 cup (150 g) olive oil
 - :chestnut: 1 tsp baking soda
 - :chestnut: 1 tsp baking powder

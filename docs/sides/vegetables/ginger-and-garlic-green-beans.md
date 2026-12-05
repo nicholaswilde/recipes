@@ -17,7 +17,7 @@ hero: assets/images/ginger-and-garlic-green-beans.webp
 ## :salt: Ingredients
 
 - :droplet: some water
-- :beans: 2.5 pounds green beans
+- :beans: 2.5 pounds (1134 g) green beans
 - :olive: 2 tablespoons (25 g) vegetable oil
 - :sweet_potato: 2 tablespoons (28 g) fresh ginger
 - :garlic: 2 cloves garlic cloves

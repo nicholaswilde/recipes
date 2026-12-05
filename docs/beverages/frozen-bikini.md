@@ -25,13 +25,13 @@ hero: assets/images/frozen-bikini.webp
 
 ## :salt: Ingredients
 
-- :tangerine: 2 oz vodka
-- :peach: 1 oz peach schnapps
-- :tangerine: 2 oz (56 g) orange juice
-- :peach: 3 oz peach nectar
+- :tangerine: 2 fl oz vodka
+- :peach: 1 fl oz peach schnapps
+- :tangerine: 2 fl oz (59 ml) orange juice
+- :peach: 3 fl oz peach nectar
 - :tangerine: 1 splash lemon juice
 - :ice_cube: 4 oz (113 g) crushed ice
-- :champagne: 1 oz champagne
+- :champagne: 1 fl oz champagne
 
 ## :cooking: Cookware
 

@@ -19,7 +19,7 @@ hero: assets/images/mushroom-risotto.webp
 
 - :mushroom: 0.5 cup (64 g) dried porcini mushrooms
 - :olive: 2 Tbsp (25 g) olive oil
-- :apple: 1 lb [sautéed][2] any kind of fresh mushrooms
+- :apple: 1 lb (454 g) [sautéed][2] any kind of fresh mushrooms
 - :garlic: 2 shallots
 - :garlic: 2 clove
 - :herb: 2 sprig thyme

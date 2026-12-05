@@ -16,14 +16,14 @@ hero: assets/images/potato-au-gratin.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 4 lbs Yukon gold potatoes
+- :sweet_potato: 4 lbs (1814 g) Yukon gold potatoes
 - :glass_of_milk: 4 cups (908 g) heavy cream
 - :apple: 1 tsp nutmeg
 - :garlic: 8 cloves garlic
 - :salt: some salt
 - :salt: some pepper
 - :cheese_wedge: 4 oz (113 g) cheddar
-- 4 oz Gruyere
+- 4 oz (113 g) Gruyere
 - :cheese_wedge: 2 oz (57 g) Mozzarella
 - :butter: some butter
 

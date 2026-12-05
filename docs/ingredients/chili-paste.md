@@ -17,7 +17,7 @@ hero: assets/images/chili-paste.webp
 
 - :tea: 1 large onion
 - :garlic: 10 cloves garlic
-- :herb: 1 lb fresh chillies
+- :herb: 1 lb (454 g) fresh chillies
 - :chestnut: 3 cashews
 - 5 candlenuts (alternative)
 - 5 macadamia (alternative)

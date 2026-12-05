@@ -29,7 +29,7 @@ tags:
 - :salt: 0.5 tsp salt
 - 1 dash white pepper
 - :herb: 1 bay leaf
-- :sweet_potato: 2.25 lbs potatoes
+- :sweet_potato: 2.25 lbs (1021 g) potatoes
 - 3.5 tbsp Swiss cheese
 
 ## :cooking: Cookware

@@ -16,7 +16,7 @@ hero: assets/images/empanadas.webp
 
 ## :salt: Ingredients
 
-- :apple: 2 lbs lean ground beef
+- :apple: 2 lbs (907 g) lean ground beef
 - :tea: 1 onion
 - :garlic: 3 cloves garlic
 - :chestnut: 1 tsp (3 g) cumin

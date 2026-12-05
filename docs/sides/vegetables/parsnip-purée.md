@@ -17,11 +17,11 @@ hero: assets/images/parsnip-purée.webp
 
 ## :salt: Ingredients
 
-- :carrot: 1 lb parsnips
+- :carrot: 1 lb (454 g) parsnips
 - :glass_of_milk: 2 cups heavy cream
 - :herb: 2 sprigs thyme
 - :garlic: 2 cloves garlic
-- :butter: 4 oz butter
+- :butter: 4 oz (113 g) butter
 - :salt: 1 tsp salt
 - :salt: 1 tsp pepper
 - :herb: some parsley

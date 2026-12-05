@@ -18,7 +18,7 @@ hero: assets/images/trapani-style-pasta.webp
 
 ## :salt: Ingredients
 
-- :spaghetti: 1 lb pasta
+- :spaghetti: 1 lb (454 g) pasta
 - :cheese_wedge: 2 oz (57 g) Parmesan
 - :chestnut: 0.75 cup (64 g) almonds
 - :garlic: 2 cloves garlic

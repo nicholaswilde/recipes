@@ -21,18 +21,18 @@ hero: assets/images/maria-agresta’s-gnocchi-alla-cilentana.png
 
     - :egg: 2 eggs
     - :ear_of_rice: 4 cups (480 g) all-purpose flour
-    - :droplet: 3.5 oz water
+    - :droplet: 3.5 oz (99 g) water
     - :salt: 1 pinch salt
 
 === "Sauce"
 
-    - :tomato: 2.2 lbs tomatoes
+    - :tomato: 2.2 lbs (998 g) tomatoes
     - :onion: 0.25 red onion
     - :olive: 3 Tbsp olive oil
     - :garlic: 1 clove garlic
     - :herb: 20 leaves basil
     - :salt: 2 tsp salt
-    - :cheese_wedge: 10.6 oz smoked mozzarella
+    - :cheese_wedge: 10.6 oz (301 g) smoked mozzarella
     - :salt: some black pepper
     - :cheese_wedge: some pecorino cheese
 

@@ -28,11 +28,11 @@ hero: assets/images/easy-vegan-ramen.webp
     - :mushroom: 0.5 oz (14 g) dehydrated shiitake mushrooms
     - :olive: 1 tsp (5 g) sesame oil
     - :takeout_box: 1 Tbsp (18 g) white or yellow miso paste
-    - 8 oz ramen noodles
+    - 8 oz (227 g) ramen noodles
 
 === "Topping"
 
-    - :cheese_wedge: 10 oz extra-firm tofu
+    - :cheese_wedge: 10 oz (283 g) extra-firm tofu
     - :tea: some [miso-glazed carrots][2] (optional)
     - :apple: some [miso-glazed baby bok choy][1] (optional)
     - :tea: 0.5 cup (71 g) chopped green onion (optional)

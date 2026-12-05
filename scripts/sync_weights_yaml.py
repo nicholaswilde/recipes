@@ -95,6 +95,21 @@ EXCLUDE_SMALL_UNITS_EXCEPT = [
     "syrup",
 ]
 
+# Explicit density aliases for ingredient variants not covered by parenthetical stripping.
+EXTRA_ALIASES: dict[str, list[str]] = {
+    "cream (heavy cream, light cream, or half-and-half)": [
+        "half & half",
+        "half-and-half",
+        "heavy cream",
+        "heavy whipping cream",
+        "light cream",
+        "whipping cream",
+    ],
+    "milk (evaporated)": [
+        "evaporated milk",
+    ],
+}
+
 UNICODE_FRACTIONS = {
     "¼": " 1/4",
     "½": " 1/2",
@@ -253,8 +268,13 @@ def build_weights_data(measuring_path: Path) -> dict:
                 aliases.append(base)
                 claimed_aliases.add(base)
 
+        for extra in EXTRA_ALIASES.get(name, []):
+            if extra not in existing_keys and extra not in claimed_aliases:
+                aliases.append(extra)
+                claimed_aliases.add(extra)
+
         if aliases:
-            weights[name] = {"grams_per_cup": gpc, "aliases": aliases}
+            weights[name] = {"grams_per_cup": gpc, "aliases": sorted(aliases)}
         else:
             weights[name] = gpc
 

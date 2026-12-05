@@ -20,8 +20,8 @@ hero: assets/images/vegetarian-paella.webp
 - :onion: 1 small yellow onion
 - :bell_pepper: 1 medium bell pepper
 - :hot_pepper: 0.5 tsp paprika
-- :hotdog: 1 pound soy chorizo
-- :tomato: 6 oz crushed tomatoes
+- :hotdog: 1 pound (454 g) soy chorizo
+- :tomato: 6 oz (170 g) crushed tomatoes
 - :stew: 2 cups [vegetable broth][1]
 - :rice: 1 cup Arborio rice
 - :tulip: 0.13 tsp saffron

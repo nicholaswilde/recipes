@@ -19,8 +19,8 @@ hero: assets/images/lumpia.webp
 - :tea: 0.5 medium onion
 - :olive: 1 tsp (4 g) vegetable oil
 - :garlic: 2 cloves garlic
-- :apple: 1 lb ground pork or chicken
-- :leafy_green: 0.5 lb shrimp (optional)
+- :apple: 1 lb (454 g) ground pork or chicken
+- :leafy_green: 0.5 lb (227 g) shrimp (optional)
 - :garlic: 0.75 tsp garlic powder
 - :chestnut: 1 tsp (2 g) onion powder
 - :salt: 1 tsp salt

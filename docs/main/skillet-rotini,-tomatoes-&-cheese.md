@@ -25,7 +25,7 @@ hero: assets/images/skillet-rotini,-tomatoes-&-cheese.webp
 
 ## :salt: Ingredients
 
-- :cut_of_meat: 1 lb vegetarian Italian sausage
+- :cut_of_meat: 1 lb (454 g) vegetarian Italian sausage
 - :olive: 2 tsp (8 g) olive oil
 - :onion: 5 green onions, cut into 1-inch diagonal pieces
 - :spaghetti: 4 cups rotini [pasta](../ingredients/pasta.md)

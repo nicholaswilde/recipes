@@ -16,7 +16,7 @@ hero: assets/images/apple-butter.webp
 ## :salt: Ingredients
 
 - :chocolate_bar: 24 oz (680 g) unsweetened applesauce
-- :chestnut: 5.5 lbs sweet apples (alternative)
+- :chestnut: 5.5 lbs (2495 g) sweet apples (alternative)
 - :chestnut: 0.5 tsp (2 g) cinnamon
 - :apple: 0.25 tsp nutmeg
 - :apple: 0.25 tsp allspice

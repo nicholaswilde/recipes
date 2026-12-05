@@ -17,7 +17,7 @@ hero: assets/images/corn-and-avocado-summer-salad.webp
 
 ## :salt: Ingredients
 
-- :tomato: 1 lbs heirloom cherry tomatoes
+- :tomato: 1 lbs (454 g) heirloom cherry tomatoes
 - :bread: 3 each ears of corn
 - :avocado: 2 each avocados
 - :tea: 0.5 each red onion

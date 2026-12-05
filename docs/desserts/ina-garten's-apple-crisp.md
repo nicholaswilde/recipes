@@ -18,7 +18,7 @@ hero: assets/images/ina-garten's-apple-crisp.webp
 
 === "Crisp"
 
-    - :apple: 5 lbs apples
+    - :apple: 5 lbs (2268 g) apples
     - :tangerine: 1 orange zest
     - :tangerine: 1 lemon zest
     - :tangerine: 2 Tbsp (28 g) orange juice

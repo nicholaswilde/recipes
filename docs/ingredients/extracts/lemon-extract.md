@@ -17,7 +17,7 @@ hero: assets/images/lemon-extract.webp
 ## :salt: Ingredients
 
 - :tangerine: 1 lemon
-- :tangerine: 2 oz vodka
+- :tangerine: 2 fl oz vodka
 
 ## :cooking: Cookware
 

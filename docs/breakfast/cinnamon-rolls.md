@@ -36,7 +36,7 @@ hero: assets/images/cinnamon-rolls.png
 === "Cream Cheese Frosting"
 
     - :glass_of_milk: 8 Tbsp (113 g) unsalted butter, room temperature
-    - :baby_bottle: 4 oz (114 g) cream cheese, room temperature
+    - :baby_bottle: 4 oz (113 g) cream cheese, room temperature
     - :flower_playing_cards: 1 tsp vanilla extract
     - :candy: 1 cup (113 g) confectioners' sugar
     - :salt: 1 pinch salt

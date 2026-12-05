@@ -20,8 +20,8 @@ hero: assets/images/tomato-ragu.webp
 - :tea: 1.5 cup (144 g) onion
 - :leafy_green: 0.5 cup (71 g) celery
 - :carrot: 0.5 cup (71 g) carrots
-- :baby_bottle: 1.5 lbs vegetarian sausage
-- :mushroom: 0.5 lb mushrooms
+- :baby_bottle: 1.5 lbs (680 g) vegetarian sausage
+- :mushroom: 0.5 lb (227 g) mushrooms
 - :apple: 1 Tbsp fresh thyme
 - :garlic: 2 Tbsp garlic
 - :baby_bottle: 2 28-oz cans tomatoes

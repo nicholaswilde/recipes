@@ -16,7 +16,7 @@ hero: assets/images/pasta-salad.webp
 
 ## :salt: Ingredients
 
-- :ribbon: 1 lb pasta salad pasta
+- :ribbon: 1 lb (454 g) pasta salad pasta
 - :salt: some garlic salt
 - :chestnut: some onion powder
 - :salt: some salt

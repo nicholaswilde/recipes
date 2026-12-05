@@ -15,8 +15,8 @@ hero: assets/images/strawberry-rhubarb-crisp.webp
 
 ## :salt: Ingredients
 
-- :apple: 1 pound rhubarb stalks, trimmed and sliced 1/2-inch thick
-- :strawberry: 0.5 pound strawberries, hulled and quartered
+- :apple: 1 pound (454 g) rhubarb stalks, trimmed and sliced 1/2-inch thick
+- :strawberry: 0.5 pound (227 g) strawberries, hulled and quartered
 - :candy: 0.5 cup (99 g) granulated sugar
 - :chestnut: 1.5 tablespoons (10 g) cornstarch
 - :flower_playing_cards: 1 teaspoon vanilla extract

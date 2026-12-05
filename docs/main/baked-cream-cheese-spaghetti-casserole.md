@@ -16,7 +16,7 @@ hero: assets/images/baked-cream-cheese-spaghetti-casserole.webp
 
 ## :salt: Ingredients
 
-- :apple: 1 lb ground soy meat
+- :apple: 1 lb (454 g) ground soy meat
 - :glass_of_milk: 1 28-oz jar [marinara][1]
 - :baby_bottle: 1 12-oz pkg spaghetti
 - :cheese_wedge: 8 oz (227 g) cream cheese

@@ -16,8 +16,8 @@ hero: assets/images/pickled-carrots-and-daikon.png
 
 ## :salt: Ingredients
 
-- :carrot: 2 lbs carrots
-- :seedling: 2 lbs daikon radishes
+- :carrot: 2 lbs (907 g) carrots
+- :seedling: 2 lbs (907 g) daikon radishes
 - :candy: 4 tsp granulated sugar
 - :salt: 2 tsp salt
 - :candy: 1 cup (198 g) granulated sugar

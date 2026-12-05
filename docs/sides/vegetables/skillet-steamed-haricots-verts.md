@@ -15,7 +15,7 @@ hero: assets/images/skillet-steamed-haricots-verts.webp
 
 ## :salt: Ingredients
 
-- 12 oz haricots verts
+- 12 oz (340 g) haricots verts
 - :droplet: 0.25 cup (57 g) water
 - :salt: 0.25 tsp salt
 - :butter: 1 Tbsp (14 g) unsalted butter

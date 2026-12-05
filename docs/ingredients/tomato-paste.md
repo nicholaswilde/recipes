@@ -17,7 +17,7 @@ hero: assets/images/tomato-paste.png
 
 ## :salt: Ingredients
 
-- :tomato: 8 lbs roma tomatoes
+- :tomato: 8 lbs (3629 g) roma tomatoes
 - :olive: 2 Tbsp olive oil
 - :fallen_leaf: 4 bay leaf
 

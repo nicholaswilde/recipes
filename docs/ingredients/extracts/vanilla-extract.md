@@ -17,7 +17,7 @@ hero: assets/images/vanilla-extract.webp
 ## :salt: Ingredients
 
 - :apple: 3 vanilla beans
-- :tangerine: 2 oz vodka or bourbon
+- :tangerine: 2 fl oz vodka or bourbon
 
 ## :cooking: Cookware
 

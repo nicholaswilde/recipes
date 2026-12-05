@@ -61,7 +61,7 @@ jobs:
 
       - name: Install cook-docs
         env:
-          COOK_DOCS_VERSION: "0.9.7"
+          COOK_DOCS_VERSION: "0.9.8"
         run: |
           mkdir -p "${HOME}/.local/bin"
           pkg="cook-docs_${COOK_DOCS_VERSION}_Linux_x86_64"

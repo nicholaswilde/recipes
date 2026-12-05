@@ -27,7 +27,7 @@ hero: assets/images/pumpkin-cheesecake.webp
     - :chestnut: 0.25 tsp cloves
     - :sweet_potato: 0.25 tsp (1 g) ginger
     - :apple: 0.13 tsp nutmeg
-    - :cheese_wedge: 1 lb cream cheese
+    - :cheese_wedge: 1 lb (454 g) cream cheese
     - :egg: 2 large eggs
     - :egg: 2 large egg yolks
     - :melon: 1 cup (255 g) canned or cooked pumpkin

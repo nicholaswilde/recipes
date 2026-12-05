@@ -16,7 +16,7 @@ hero: assets/images/mom's-potatoes.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 5 lbs Russet potatoes
+- :sweet_potato: 5 lbs (2268 g) Russet potatoes
 - :chestnut: 2 Tbsp (14 g) cornstarch
 - :glass_of_milk: 2 cup (454 g) milk
 - :butter: 2 Tbsp butter

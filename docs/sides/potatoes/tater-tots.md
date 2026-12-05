@@ -15,7 +15,7 @@ hero: assets/images/tater-tots.webp
 
 ## :salt: Ingredients
 
-- :sweet_potato: 2 lbs russet potatoes
+- :sweet_potato: 2 lbs (907 g) russet potatoes
 - :bread: 1 Tbsp (8 g) all-purpose flour
 - :garlic: 1 tsp garlic powder
 - :chestnut: 0.5 tsp (1 g) onion powder

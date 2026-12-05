@@ -17,8 +17,8 @@ hero: assets/images/lemon-tart.webp
 
 - :chestnut: 10 oz (283 g) pine nuts
 - :candy: 1/3 cup (52 g) sugar
-- :bread: 1 lb all-purpose flour
-- :butter: 8 oz (226 g) unsalted butter
+- :bread: 1 lb (454 g) all-purpose flour
+- :butter: 8 oz (227 g) unsalted butter
 - :egg: 1 large egg
 - :flower_playing_cards: 1 tsp pure vanilla extract
 - :egg: 2 large eggs

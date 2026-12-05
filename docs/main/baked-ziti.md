@@ -17,7 +17,7 @@ hero: assets/images/baked-ziti.webp
 
 ## :salt: Ingredients
 
-- 1 lb [penne pasta][2]
+- 1 lb (454 g) [penne pasta][2]
 - :glass_of_milk: 2 16-oz jars [marinara sauce][1]
 - :cheese_wedge: 16 oz (454 g) mozzarella
 - :glass_of_milk: 1 16-oz container [ricotta][3]

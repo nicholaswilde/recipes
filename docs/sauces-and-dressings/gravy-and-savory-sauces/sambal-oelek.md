@@ -18,7 +18,7 @@ hero: assets/images/sambal-oelek.webp
 
 ## :salt: Ingredients
 
-- :hot_pepper: 1 lb fresh red chili peppers
+- :hot_pepper: 1 lb (454 g) fresh red chili peppers
 - :garlic: 2 cloves garlic cloves
 - :salt: 1.5 tsp coarse salt
 - :wine_glass: 2 Tbsp (4 g) rice vinegar

@@ -29,7 +29,7 @@ hero: assets/images/cream-of-mushroom.webp
 - :salt: 1 tsp salt
 - :salt: 0.5 tsp (2 g) black pepper
 - :apple: 1 pinch nutmeg
-- :glass_of_milk: 3 oz (85 g) milk
+- :glass_of_milk: 3 fl oz (85 g) milk
 - :glass_of_milk: 200 ml (192 g) whipping cream
 - 6 croutons
 - :butter: 1 small nub butter

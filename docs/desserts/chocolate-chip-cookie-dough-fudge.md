@@ -23,7 +23,7 @@ hero: assets/images/chocolate-chip-cookie-dough-fudge.webp
 - :bread: 0.75 cup (90 g) all-purpose flour
 - :salt: 0.5 tsp salt
 - :chocolate_bar: 1.33 cups (235 g) mini semi-sweet chocolate chips
-- :candy: 1 lb confectioners' sugar
+- :candy: 1 lb (454 g) confectioners' sugar
 - :cheese_wedge: 1 8-oz pkg cream cheese
 - :flower_playing_cards: 1 tsp vanilla
 

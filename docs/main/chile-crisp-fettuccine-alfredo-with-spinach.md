@@ -20,8 +20,8 @@ hero: assets/images/chile-crisp-fettuccine-alfredo-with-spinach.webp
 - :butter: 4 Tbsp butter
 - :baby_bottle: 1 to 2 Tbsp chile crisp, plus more to taste
 - :glass_of_milk: 1 cup (227 g) heavy cream
-- :bread: 1 lb dried fettuccine
-- :leafy_green: 5 oz baby spinach
+- :bread: 1 lb (454 g) dried fettuccine
+- :leafy_green: 5 oz (142 g) baby spinach
 - :baby_bottle: ¾ cup finely grated Parmesan, plus more for serving
 
 ## :cooking: Cookware

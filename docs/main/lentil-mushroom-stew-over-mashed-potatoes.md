@@ -24,7 +24,7 @@ hero: assets/images/lentil-mushroom-stew-over-mashed-potatoes.webp
 - :herb: 2 Tbsp thyme
 - :beans: 0.67 cup (141 g) green lentils
 - 2 cups [vegetable broth][2]
-- :seedling: 1 lb yellow potatoes
+- :seedling: 1 lb (454 g) yellow potatoes
 - :salt: some salt
 - :salt: some pepper
 - :olive: 2 Tbsp (25 g) olive oil

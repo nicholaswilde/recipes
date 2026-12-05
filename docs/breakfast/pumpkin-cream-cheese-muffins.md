@@ -25,7 +25,7 @@ hero: assets/images/pumpkin-cream-cheese-muffins.webp
 - :salt: 1 tsp salt
 - :chestnut: 1.5 tsp (4 g) ground cinnamon
 - :chestnut: 0.5 tsp (2 g) ground nutmeg
-- :melon: 15 oz (426 g) pumpkin puree
+- :melon: 15 oz (425 g) pumpkin puree
 - :candy: 1 cup (198 g) granulated sugar
 - :maple_leaf: 1 cup (213 g) brown sugar
 - :egg: 5 eggs

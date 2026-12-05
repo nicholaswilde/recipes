@@ -18,7 +18,7 @@ hero: assets/images/grilled-tofu-with-chimichurri-sauce.png
 - :candy: 2 tsp granulated garlic
 - :hot_pepper: 1 tsp smoked paprika
 - :chestnut: 1 tsp (3 g) cumin
-- :cheese_wedge: 1 lb extra-firm tofu
+- :cheese_wedge: 1 lb (454 g) extra-firm tofu
 - :olive: some olive oil
 - :salt: some salt
 - 1 [Chimichurri Sauce][2]

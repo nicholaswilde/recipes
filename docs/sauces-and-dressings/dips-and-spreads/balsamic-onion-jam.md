@@ -16,7 +16,7 @@ hero: assets/images/balsamic-onion-jam.webp
 
 ## :salt: Ingredients
 
-- :beans: 2 lbs sweet onions
+- :beans: 2 lbs (907 g) sweet onions
 - :wine_glass: 0.5 cup balsamic vinegar
 - :honey_pot: 0.5 cup (156 g) maple syrup
 - :salt: 1.5 tsp salt

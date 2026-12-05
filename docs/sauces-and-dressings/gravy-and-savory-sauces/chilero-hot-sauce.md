@@ -26,7 +26,7 @@ hero: assets/images/chilero-hot-sauce.webp
     - :hot_pepper: 0.75 jalapeno peppers
     - :hot_pepper: 0.5 spicy chili peppers (like habanero)
     - :salt: 0.5 tsp salt
-    - :takeout_box: 3 oz (89 ml) white vinegar
+    - :takeout_box: 3 fl oz (89 ml) white vinegar
 
 === "serves 24"
 
@@ -38,7 +38,7 @@ hero: assets/images/chilero-hot-sauce.webp
     - :hot_pepper: 6 jalapeno peppers
     - :hot_pepper: 4 spicy chili peppers (like habanero)
     - :salt: 1 Tbsp salt
-    - :takeout_box: 24 oz (710 ml) white vinegar
+    - :takeout_box: 24 fl oz (710 ml) white vinegar
 
 ## :cooking: Cookware
 

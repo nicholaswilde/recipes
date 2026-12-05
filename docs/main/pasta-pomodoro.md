@@ -21,7 +21,7 @@ hero: assets/images/pasta-pomodoro.webp
 - :olive: 2 Tbsp (25 g) olive oil
 - :tea: 0.33 cup (47 g) onion, finely diced
 - :garlic: 1 tsp (3 g) garlic, finely diced
-- :tomato: 1 lb cherry or Campari tomatoes, cut in half
+- :tomato: 1 lb (454 g) cherry or Campari tomatoes, cut in half
 - :herb: some basil leaves
 - :salt: some salt
 - :salt: some pepper

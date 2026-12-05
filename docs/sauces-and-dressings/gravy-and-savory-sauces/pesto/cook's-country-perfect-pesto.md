@@ -20,7 +20,7 @@ hero: assets/images/cook's-country-perfect-pesto.webp
 
 - :chestnut: 0.5 cup (71 g) pine nuts
 - :olive: 0.75 cup (150 g) olive oil, divided
-- :herb: 4 oz basil stems
+- :herb: 4 oz (113 g) basil stems
 - :salt: 2.25 tsp salt, divided
 - :cheese_wedge: 1.25 oz (35 g) Parmesan
 - :garlic: 2 cloves garlic

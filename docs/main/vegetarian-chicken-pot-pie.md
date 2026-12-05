@@ -19,7 +19,7 @@ hero: assets/images/vegetarian-chicken-pot-pie.webp
 - :herb: 2 tsp (3 g) poultry seasoning
 - :salt: 0.5 tsp kosher salt
 - :salt: 0.5 tsp (2 g) black pepper
-- :poultry_leg: 2.5 lb vegetarian chicken pieces (cut into 1-inch pieces)
+- :poultry_leg: 2.5 lb (1134 g) vegetarian chicken pieces (cut into 1-inch pieces)
 - :olive: 1 Tbsp (12 g) vegetable oil
 - :olive: 1 Tbsp (12 g) vegetable oil
 - :stew: 0.5 cup (99 g) vegetable broth

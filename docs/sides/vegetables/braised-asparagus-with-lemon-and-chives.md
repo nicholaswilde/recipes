@@ -15,7 +15,7 @@ hero: assets/images/braised-asparagus-with-lemon-and-chives.webp
 
 ## :salt: Ingredients
 
-- :apple: 1 lb thick asparagus
+- :apple: 1 lb (454 g) thick asparagus
 - :droplet: 1 cup (227 g) water
 - 0.25 cup [vegetable broth][1]
 - :olive: 2 Tbsp (25 g) olive oil

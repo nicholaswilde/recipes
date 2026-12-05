@@ -32,7 +32,7 @@ hero: assets/images/bacardi-rum-cake.webp
 - :droplet: 0.5 cup (114 g) cold water
 - :olive: 0.5 cup (99 g) vegetable oil
 - :tumbler_glass: 0.5 cup (106 g) dark rum
-- 0.25 lb [butter](../../ingredients/butter/butter.md)
+- 0.25 lb (113 g) [butter](../../ingredients/butter/butter.md)
 - :droplet: 0.25 cup (57 g) water
 - :candy: 1 cup (198 g) granulated sugar
 - :tumbler_glass: 0.5 cup (106 g) dark rum

@@ -18,7 +18,7 @@ hero: assets/images/slow-cooker-black-bean-chili.webp
 
 ## :salt: Ingredients
 
-- :burrito: 1 lb [dried black beans][2]
+- :burrito: 1 lb (454 g) [dried black beans][2]
 - :hot_pepper: 2 tsp (4 g) chili powder
 - :apple: 1 chipotle chili in adobo sauce
 - :garlic: 6 cloves garlic

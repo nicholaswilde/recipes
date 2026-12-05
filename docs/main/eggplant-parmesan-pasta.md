@@ -29,7 +29,7 @@ hero: assets/images/eggplant-parmesan-pasta.webp
 - :olive: 8 Tbsps olive oil
 - :bread: 0.75 cups (150 g) panko bread crumbs
 - :droplet: 0.5 cups (72 g) pasta water
-- :spaghetti: 1 lb short pasta
+- :spaghetti: 1 lb (454 g) short pasta
 - 2 Tbsps [Tomato Paste](../ingredients/tomato-paste.md)
 - :droplet: 1.5 cups (340 g) water
 

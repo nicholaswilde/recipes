@@ -16,7 +16,7 @@ hero: assets/images/vegan-ranch-dressing.webp
 
 ## :salt: Ingredients
 
-- :butter: 2 lb tofu
+- :butter: 2 lb (907 g) tofu
 - :herb: 1.5 Tbsp parsley
 - :onion: 0.75 onion
 - :garlic: 2 cloves garlic

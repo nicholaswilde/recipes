@@ -16,7 +16,7 @@ hero: assets/images/creamy-cilantro-dressing.webp
 
 ## :salt: Ingredients
 
-- :cheese_wedge: 12 oz organic firm silken tofu
+- :cheese_wedge: 12 oz (340 g) organic firm silken tofu
 - :herb: 1 bunch cilantro
 - :garlic: 2 cloves garlic
 - :tea: 0.5 white onion

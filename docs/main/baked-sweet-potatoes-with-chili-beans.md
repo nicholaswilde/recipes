@@ -17,7 +17,7 @@ hero: assets/images/baked-sweet-potatoes-with-chili-beans.webp
 ## :salt: Ingredients
 
 - :corn: 4 small sweet potatoes
-- :apple: 0.5 lb pinto beans
+- :apple: 0.5 lb (227 g) pinto beans
 - :tea: 1 yellow onion
 - :olive: 2 tsp (8 g) olive oil
 - :garlic: 2 cloves garlic

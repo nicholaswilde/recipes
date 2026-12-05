@@ -15,7 +15,7 @@ hero: assets/images/bread-and-butter-pickles.webp
 
 ## :salt: Ingredients
 
-- :apple: 1.5 lbs pickling cucumbers sliced 1/4-inch thick (which is about 5.5 cups)
+- :apple: 1.5 lbs (680 g) pickling cucumbers sliced 1/4-inch thick (which is about 5.5 cups)
 - :apple: 1.5 Tbsp coarse salt
 - :tea: 1 cup (240 g) thinly sliced sweet onion
 - :candy: 1 cup (198 g) granulated sugar

@@ -39,7 +39,7 @@ hero: assets/images/grammys-texas-sheet-cake.webp
 === "Icing"
 
     - :butter: 113 g unsalted butter
-    - :cheese_wedge: 4 oz (114 g) cream cheese
+    - :cheese_wedge: 4 oz (113 g) cream cheese
     - :candy: 454 g confectioners' sugar
     - :chocolate_bar: 16 g cocoa powder
     - :flower_playing_cards: 1 Tbsp vanilla

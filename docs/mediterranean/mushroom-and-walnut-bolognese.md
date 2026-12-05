@@ -16,7 +16,7 @@ hero: assets/images/mushroom-and-walnut-bolognese.webp
 ## :salt: Ingredients
 
 - :olive: 2 Tbsp olive oil
-- :mushroom: 1 lb button or cremini mushrooms
+- :mushroom: 1 lb (454 g) button or cremini mushrooms
 - :onion: 1 medium onion
 - :carrot: 1 carrot
 - :leafy_green: 1 rib celery
