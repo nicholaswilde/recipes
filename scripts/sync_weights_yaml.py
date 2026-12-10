@@ -97,6 +97,10 @@ EXCLUDE_SMALL_UNITS_EXCEPT = [
 
 # Explicit density aliases for ingredient variants not covered by parenthetical stripping.
 EXTRA_ALIASES: dict[str, list[str]] = {
+    "bell peppers (fresh)": [
+        "green bell pepper",
+        "red bell pepper",
+    ],
     "cream (heavy cream, light cream, or half-and-half)": [
         "half & half",
         "half-and-half",

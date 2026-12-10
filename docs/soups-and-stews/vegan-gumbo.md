@@ -26,25 +26,25 @@ total time: 150 minutes
 
 - :tea: 2 cups (284 g) onion
 - :leafy_green: 2 cups (284 g) celery
-- :hot_pepper: 1.5 cups green bell pepper
-- :hot_pepper: 1/2 cup red bell pepper
+- :hot_pepper: 1.5 cups (213 g) green bell pepper
+- :hot_pepper: 1/2 cup (71 g) red bell pepper
 - :garlic: 1/2 cup (112 g) garlic
 - :droplet: 8 cups (1816 g) water
 - :stew: 3 tbsp no-chicken bouillon base
 - :tomato: 14.5 oz (411 g) fire-roasted tomatoes
 - :tomato: 1 cup (180 g) fresh tomato
-- :sake: 1/2 cup red wine
+- :wine_glass: 1/2 cup red wine
 - :takeout_box: 1 tbsp tamari
 - :tomato: 1 tbsp (15 g) [tomato paste](../ingredients/tomato-paste.md)
 - :takeout_box: 1 tbsp ume plum vinegar
 - :apple: 1 tbsp vegan Worcestershire sauce
 - :herb: 10 tbsp fresh parsley
 - :herb: 2 tbsp fresh oregano
-- :apple: 1 tbsp fresh thyme
-- :salt: 1 tbsp hot pepper
-- :apple: 1 tsp stone-ground mustard
+- :herb: 1 tbsp fresh thyme
+- :hot_pepper: 1 tbsp hot pepper
+- :seedling: 1 tsp stone-ground mustard
 - :bacon: 1 tsp liquid smoke
-- :carrot: 1 cup neutral vegetable oil
+- :olive: 1 cup (198 g) vegetable oil
 - :bread: 1.25 cups (150 g) all-purpose flour
 - :cheese: 1/2 cup (30 g) nutritional yeast
 - :onion: 1 tbsp onion powder
@@ -53,26 +53,26 @@ total time: 150 minutes
 - :herb: 1 tsp dried parsley
 - :herb: 1 tsp dried thyme
 - :hot_pepper: 1 tsp smoked paprika
-- :apple: 1 tsp smoked sea salt
+- :salt: 1 tsp smoked sea salt
 - :hot_pepper: 1/2 tsp cayenne pepper
-- :apple: 1/2 tsp dried ground sage
-- :hot_pepper: 1/2 tsp ground white pepper
+- :herb: 1/2 tsp dried ground sage
+- :salt: 1/2 tsp ground white pepper
 - :salt: 1/2 tsp black pepper
 - :corn: 2 ears corn
 - :herb: 8 bay leaves
 - :beans: 1/2 cup (50 g) green onions
-- :tangerine: 3 cups fresh okra
+- :leafy_green: 3 cups fresh okra
 - :baby_bottle: 2 cups filtered water
-- :apple: 4 cups cooked rice
+- :rice: 4 cups cooked rice
 
 ## :cooking: Cookware
 
 - :bowl_with_spoon: 1 bowl
 - :bowl_with_spoon: 1 large bowl
-- :bowl_with_spoon: 1 large cast-iron skillet
-- :bowl_with_spoon: 1 large wooden spatula
+- :shallow_pan_of_food: 1 large cast-iron skillet
+- :spoon: 1 large wooden spatula
 - :bowl_with_spoon: 1 small bowl
-- :bowl_with_spoon: 1 large stockpot
+- :shallow_pan_of_food: 1 large stockpot
 
 ## :pencil: Instructions
 
@@ -91,7 +91,7 @@ optional), stone-ground mustard (or Creole mustard), and liquid smoke. Set aside
 
 ### Step 3
 
-In a clean, well-greased large cast-iron skillet (wipe out any residue first), heat neutral vegetable oil over
+In a clean, well-greased large cast-iron skillet (wipe out any residue first), heat vegetable oil (neutral) over
 medium-high heat. Once hot, add all-purpose flour and stir constantly with a large wooden spatula until well combined.
 Reduce heat to medium and continue stirring constantly until the roux is dark brown, 15 to 20 minutes, taking care not
 to let it burn.

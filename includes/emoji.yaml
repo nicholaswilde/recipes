@@ -2,9 +2,6 @@
 emoji:
   cookware:
     - bowl_with_spoon:
-        - large stockpot
-        - large wooden spatula
-        - large cast-iron skillet
         - salad spinner
         - half sheet pan
         - steamer basket
@@ -148,6 +145,8 @@ emoji:
         - pastry
         - pastry brush
     - shallow_pan_of_food:
+        - large stockpot
+        - large cast-iron skillet
         - serving platter
         - casserole dish
         - 20x30cm baking tin
@@ -194,6 +193,7 @@ emoji:
         - freezer
         - fridge
     - spoon:
+        - large wooden spatula
         - soup spoon
         - fish spatula
         - rubber spatula
@@ -225,11 +225,6 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
-        - cooked rice
-        - dried ground sage
-        - smoked sea salt
-        - stone-ground mustard
-        - fresh thyme
         - seedless raspberry jam
         - honey or maple syrup
         - agave syrup
@@ -585,7 +580,6 @@ emoji:
     - canned_food:
         - black beans
     - carrot:
-        - neutral vegetable oil
         - vegetable oil, (for frying)
         - salt for veggies
         - carrot
@@ -948,6 +942,8 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - fresh thyme
+        - dried ground sage
         - fresh chives
         - fresh parsley or chives
         - oregano
@@ -1004,7 +1000,7 @@ emoji:
         - raw unpasteurized honey
         - pancake syrup
     - hot_pepper:
-        - ground white pepper
+        - hot pepper
         - diced green chiles
         - fresh cracked black pepper
         - candied jalapenos
@@ -1097,6 +1093,7 @@ emoji:
     - jack_o_lantern:
         - pumpkin coffee cake
     - leafy_green:
+        - fresh okra
         - romaine lettuce
         - marinated artichoke hearts
         - alfalfa sprouts
@@ -1242,12 +1239,14 @@ emoji:
     - ribbon:
         - bow tie pasta chips
     - rice:
+        - cooked rice
         - old-fashioned rice pudding
         - instant brown rice
     - sake:
-        - red wine
         - red wine vinaigrette
     - salt:
+        - smoked sea salt
+        - ground white pepper
         - celery salt
         - Sea salt and freshly ground black pepper
         - fine sea salt
@@ -1274,6 +1273,7 @@ emoji:
     - sandwich:
         - applied grilled cheese
     - seedling:
+        - stone-ground mustard
         - green cardamom pods
         - cardamom powder
         - Dijon mustard
@@ -1483,6 +1483,7 @@ emoji:
     - watermelon:
         - watermelon agua fresca
     - wine_glass:
+        - red wine
         - wine
         - red wine vinegar
         - rice vinegar
