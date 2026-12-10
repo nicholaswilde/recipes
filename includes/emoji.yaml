@@ -2,6 +2,9 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - large stockpot
+        - large wooden spatula
+        - large cast-iron skillet
         - salad spinner
         - half sheet pan
         - steamer basket
@@ -222,6 +225,11 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
+        - cooked rice
+        - dried ground sage
+        - smoked sea salt
+        - stone-ground mustard
+        - fresh thyme
         - seedless raspberry jam
         - honey or maple syrup
         - agave syrup
@@ -319,6 +327,7 @@ emoji:
         - sliced avocado
         - diced avocado
     - baby_bottle:
+        - filtered water
         - rose water
         - ghee or oil for deep frying
         - ghee for greasing
@@ -576,6 +585,7 @@ emoji:
     - canned_food:
         - black beans
     - carrot:
+        - neutral vegetable oil
         - vegetable oil, (for frying)
         - salt for veggies
         - carrot
@@ -994,6 +1004,7 @@ emoji:
         - raw unpasteurized honey
         - pancake syrup
     - hot_pepper:
+        - ground white pepper
         - diced green chiles
         - fresh cracked black pepper
         - candied jalapenos
@@ -1234,6 +1245,7 @@ emoji:
         - old-fashioned rice pudding
         - instant brown rice
     - sake:
+        - red wine
         - red wine vinaigrette
     - salt:
         - celery salt
@@ -1296,6 +1308,7 @@ emoji:
         - star bread
         - savory star bread
     - stew:
+        - no-chicken bouillon base
         - unsalted vegetable broth
         - reduced-sodium chicken broth
         - vegetable or chicken broth
@@ -1330,6 +1343,7 @@ emoji:
     - taco:
         - chipotle breakfast tacos
     - takeout_box:
+        - ume plum vinegar
         - soy sauce powder
         - sherry vinegar
         - citric acid
@@ -1419,6 +1433,7 @@ emoji:
         - active dry yeast
         - instant yeast
     - tomato:
+        - fire-roasted tomatoes
         - salsa verde
         - tomato paste
         - ketchup
