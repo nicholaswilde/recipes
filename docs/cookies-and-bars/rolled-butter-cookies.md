@@ -82,8 +82,9 @@ Bake on lightly greased baking sheets at 375 °F for 10 to 12 minutes.
 
 Let cool 1 to 2 minutes after baking before removing to wire racks to cool completely.
 
-## :link: Source
+## :link: Sources
 
 - Recipe Box
+- Adapted from "Traditional Butter Cutouts," Los Angeles Times (December 2, 1976).
 
 [1]: <../assets/images/rolled-butter-cookies.webp>
