@@ -8,6 +8,7 @@ tags:
   - dessert
   - recipe-box
   - vegetarian
+  - holiday
 source: Recipe Box
 servings: 42
 prep time: 20 minutes
@@ -17,6 +18,10 @@ hero: assets/images/rolled-butter-cookies.webp
 ---
 
 # :butter: Rolled Butter Cookies
+
+!!! note
+
+    Classic, sturdy butter-sugar cutouts with a tender crumb and a slight lift from baking powder, making them ideal for rolling, stamping, and decorating with icing. Unlike pressed spritz cookies, this dough relies on whole eggs and a firm chill so the shapes hold cleanly in the oven. If you chill the dough overnight, let it sit at room temperature for about 15 minutes before rolling.
 
 ![Rolled Butter Cookies][1]{ loading=lazy }
 
