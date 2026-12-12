@@ -8,6 +8,9 @@ hero: assets/images/butter-cookies.webp
 
 # :cookie: Butter Cookies
 
+!!! note
+    These are **piped** Danish-style butter cookies—unleavened, vanilla-almond flavored, and thinned with a splash of milk for a large star tip. Chill the shapes *after* piping so they don't spread. For chilled-and-rolled cutout cookies built for icing, see [Rolled Butter Cookies](rolled-butter-cookies.md).
+
 ![Butter Cookies](../assets/images/butter-cookies.webp){ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
