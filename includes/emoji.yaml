@@ -2,6 +2,7 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - cheesecloth
         - salad spinner
         - half sheet pan
         - steamer basket
@@ -132,6 +133,7 @@ emoji:
         - airtight container
         - plastic wrap
     - page_facing_up:
+        - kitchen twine
         - baking parchment
         - aluminum foil
         - paper towels
@@ -159,6 +161,7 @@ emoji:
         - medium saucepan
         - saucepan
         - large saucepan
+        - large stainless steel saucepan
         - 3-quart saucepan
         - small saucepan
         - large pot
@@ -225,6 +228,8 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
+        - Honeycrisp or Pink Lady apple, sliced
+        - apple cider
         - seedless raspberry jam
         - honey or maple syrup
         - agave syrup
@@ -942,6 +947,8 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - whole cloves
+        - whole allspice berries
         - fresh thyme
         - dried ground sage
         - fresh chives
@@ -1114,6 +1121,7 @@ emoji:
         - frozen spinach (chopped, defrosted and squeezed of some water)
         - frozen chopped spinach
     - lemon:
+        - lemon, 6 strips of peel removed
         - olde tyme lemonade
         - freshly squeezed lemon juice (4-5 lemons, depending upon size)
     - magic_wand:
