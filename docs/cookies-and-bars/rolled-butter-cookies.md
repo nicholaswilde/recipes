@@ -6,9 +6,9 @@ tags:
   - cookie
   - cookies-and-bars
   - dessert
+  - holiday
   - recipe-box
   - vegetarian
-  - holiday
 source: Recipe Box
 servings: 42
 prep time: 20 minutes
