@@ -73,10 +73,10 @@ To orchestrate the entire recipe import process (scraping from a URL, YouTube vi
 * **Protocol**:
 
   ```bash
-  uv run scripts/import_recipe_workflow.py <URL_video_ID_or_issue> [category]
+  uv run scripts/import_recipe_workflow.py <target...> [-c <category>] [--commit] [--quiet]
   ```
 
-* **Under the Hood**: Runs `scripts/scrape_to_cook.py` to scrape the recipe from a URL, YouTube video ID, or extracted URL from a GitHub issue description. Maps missing emojis with `scripts/check_recipe_emojis.py --fix`, compiles and organizes via `scripts/move.sh` (`cook-docs` handles frontmatter, emojis, gram weights, cross-links, asset copy, and merge), and runs the typos spellchecker. It detects and prompts (or auto-whitelists in non-interactive modes) proper nouns flagged by the spellchecker using `scripts/whitelist_typos.py`.
+* **Under the Hood**: Runs `scripts/scrape_to_cook.py` to scrape the recipe from a URL, YouTube video ID, or extracted URL from a GitHub issue description. Uses `scripts/recipe_import_helpers.py` for single-call issue metadata extraction and deterministic `applied-kitchen` tagging, `terasi`/`sambal oelek` links, and Pancake Princess source links. Maps missing emojis with `scripts/check_recipe_emojis.py --fix`, compiles and organizes via `scripts/move.sh` (`cook-docs` handles frontmatter, emojis, gram weights, cross-links, asset copy, and merge), and runs the typos spellchecker. It detects and prompts (or auto-whitelists in non-interactive modes) proper nouns flagged by the spellchecker using `scripts/whitelist_typos.py`.
 
 #### Manual Recipe Import Orchestrator
 

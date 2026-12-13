@@ -1,40 +1,49 @@
 ---
 name: import-manual-recipe
 description: >-
-  Import recipes from manual sources, images, PDFs, or unscrapable websites into CookLang format with strict validation. Trigger: /import-manual-recipe, 'import manual recipe'.
+  Import recipes from manual sources, images, PDFs, or unscrapable websites into
+  CookLang format with strict validation. Trigger: /import-manual-recipe, 'import manual recipe'.
 ---
 
 # Import Manual Recipe
 
-Guide for importing recipes from manual sources, images, PDFs, or unscrapable websites (e.g. Serious Eats).
+Import manual, image, PDF, or unscrapable-site recipes (e.g. Serious Eats) via single-pass orchestrator.
+
+## Token Efficiency
+
+- Never read `zensical.toml`, `includes/emoji.yaml`, `includes/weights.yaml`, or `dictionary.txt`
+  into context; let `import_manual_recipe.py` / `cook-docs` handle them.
+- Fetch issue metadata in one `ctx_execute` call (`uv run scripts/recipe_import_helpers.py --issue <num>`);
+  run `lit parse` inside `ctx_execute` and print only extracted recipe text.
+- `applied-kitchen` tagging, `terasi` / `sambal oelek` link substitutions, and Pancake Princess source links
+  are applied automatically by `import_manual_recipe.py`.
 
 ## Protocol
 
-1. **Extract/Format:**
-   - Image/PDF: Download and extract text (`lit parse` via `liteparse` skill).
-   - Format into CookLang `.cook` file (use YAML metadata to pass strict validation).
-   - **Hero Image Check**: Inspect the GitHub issue for the "Hero Image" checkbox
-     (`- [X] Generate hero image` / `- [x] Generate hero image`).
-     - **If checked**: Generate a hero image using the `generate-hero-image` skill (`generate_image` tool).
-       Do NOT reuse original issue/source images.
-     - **If unchecked**: Do not generate an AI image; only include an image if the source provides a usable
-       photograph of the prepared dish.
+1. **Extract & Draft:**
+    - Image/PDF: extract text via `lit parse` (`liteparse` skill) in `ctx_execute`.
+    - Draft `.cook` file (YAML frontmatter + inline ingredients).
+    - Check issue `Hero Image` checkbox (`- [X]` / `- [x] Generate hero image`):
+        - **Checked:** Generate hero image via `generate-hero-image` (`generate_image`);
+          do NOT reuse issue/source image.
+        - **Unchecked:** Skip AI image; include source photo only if usable dish photo.
 
-2. **Run Orchestrator:**
+2. **Run Single-Pass Orchestrator:**
 
-   ```bash
-   uv run scripts/import_manual_recipe.py <cook_file> [-i <image_path>] [-c <category>] [-n <issue_number>] [--commit]
-   ```
+    ```bash
+    rtk uv run scripts/import_manual_recipe.py <cook_file> [-i <image_path>] [-c <category>] [-n <issue_number>] [--commit]
+    ```
 
    *Example:*
 
-   ```bash
-   uv run scripts/import_manual_recipe.py "Rolls.cook" -i "rolls.jpg" -c breads --commit
-   ```
+    ```bash
+    rtk uv run scripts/import_manual_recipe.py "Rolls.cook" -i "rolls.jpg" -c breads --commit
+    ```
 
-3. **Pipeline Steps (Auto):**
-   - Copies `.cook` and image to `cook/<category>/`.
-   - Runs `check_recipe_emojis.py --fix` so `includes/emoji.yaml` is updated before compiling.
-   - Runs `move.sh` (`cook-docs doctor --only syntax,ignored`, single-file `cook-docs` compile with `[category_tags]`, H1 `titleEmoji`, emojis, weights, ingredient & step cross-links, WebP conversion, merge, and `zensical.toml` nav sync, plus Pillow/PNG post-processing and `rumdl fmt`).
-   - Spellchecks via `generate_typos_config.py` and `typos`.
-   - Commits via `gh` CLI.
+3. **Auto Pipeline (No Extra Validation Needed Unless Error):**
+    - Copies `.cook` + image to `cook/<category>/`.
+    - Runs `check_recipe_emojis.py --fix` -> updates `includes/emoji.yaml`.
+    - Runs `move.sh` (`cook-docs doctor --only syntax,ignored`, single-file `cook-docs` compile,
+      WebP/PNG optimization, `zensical.toml` nav sync, `rumdl fmt`, `mdfm fmt/check`,
+      `typos --format brief`, `lychee --no-progress`).
+    - Runs `generate_typos_config.py` + `typos` spellcheck and commits via `gh` CLI when `--commit` passed.

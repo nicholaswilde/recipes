@@ -25,6 +25,12 @@ try:
 except ImportError:
     from scrape_to_cook import download_file as _download_file
 
+_SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+from recipe_import_helpers import fetch_issue_metadata  # noqa: E402
+
 
 def download_file(url, dest):
     """Download a PDF file using shared browser headers and curl fallback."""
@@ -33,15 +39,8 @@ def download_file(url, dest):
     print("Download completed successfully.")
 
 def check_hero_image_requested(issue_number):
-    try:
-        cmd = ["gh", "issue", "view", str(issue_number), "--json", "body"]
-        res = subprocess.run(cmd, capture_output=True, text=True, check=True)
-        import json
-        data = json.loads(res.stdout)
-        body = data.get("body", "")
-        return bool(re.search(r'-\s*\[[xX]\]\s*Generate hero image', body))
-    except Exception:
-        return False
+    meta = fetch_issue_metadata(issue_number)
+    return bool(meta and meta.get("hero_image_requested"))
 
 def auto_crop_recipe_image(page_image_path, output_image_path):
     print("Attempting to auto-detect and crop hero image from page 1...")
@@ -198,9 +197,19 @@ def main():
         
         hero_requested = False
         if args.issue:
-            hero_requested = check_hero_image_requested(args.issue)
+            issue_meta = fetch_issue_metadata(args.issue)
+            hero_requested = bool(
+                issue_meta
+                and (
+                    issue_meta.get("hero_image_requested")
+                    or issue_meta.get("is_applied_kitchen")
+                )
+            )
             if hero_requested:
-                print(f"\nNotice: Issue #{args.issue} requested an AI-generated hero image.")
+                print(
+                    f"\nNotice: Issue #{args.issue} requires an "
+                    "AI-generated hero image."
+                )
 
         # Build manual import command
         manual_cmd = ["uv", "run", "scripts/import_manual_recipe.py", cook_file_path]

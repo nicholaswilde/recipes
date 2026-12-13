@@ -1,0 +1,159 @@
+---
+name: Auto Import Recipe
+
+on:  # yamllint disable-line rule:truthy
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: 'Space-separated GitHub issue numbers, recipe URLs, or YouTube IDs'
+        required: true
+        type: string
+      category:
+        description: 'Optional target category override (e.g. breads, main)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.issue.number || 'dispatch' }}
+  cancel-in-progress: false
+
+jobs:
+  auto-import:
+    name: Auto Import Scrapable Recipe
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'auto-import'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Install webp tools
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends webp
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: uv sync --frozen
+
+      - name: Install cook-docs
+        env:
+          COOK_DOCS_VERSION: "0.9.8"
+        run: |
+          mkdir -p "${HOME}/.local/bin"
+          pkg="cook-docs_${COOK_DOCS_VERSION}_Linux_x86_64"
+          base="https://github.com/nicholaswilde/cook-docs/releases/download"
+          url="${base}/v${COOK_DOCS_VERSION}/${pkg}.tar.gz"
+          curl -fsSL "${url}" | tar -xz --strip-components=1 -C "${HOME}/.local/bin" "${pkg}/cook-docs"
+          echo "${HOME}/.local/bin" >> "${GITHUB_PATH}"
+          "${HOME}/.local/bin/cook-docs" --version
+
+      - name: Install mdfm
+        env:
+          MDFM_VERSION: "0.1.3"
+        run: |
+          mkdir -p "${HOME}/.local/bin"
+          pkg="mdfm-${MDFM_VERSION}-x86_64-unknown-linux-musl"
+          base="https://github.com/nicholaswilde/mdfm/releases/download"
+          url="${base}/v${MDFM_VERSION}/${pkg}.tar.gz"
+          curl -fsSL "${url}" | tar -xz --strip-components=1 -C "${HOME}/.local/bin" "${pkg}/mdfm"
+          echo "${HOME}/.local/bin" >> "${GITHUB_PATH}"
+          "${HOME}/.local/bin/mdfm" --version
+
+      - name: Install typos
+        env:
+          TYPOS_VERSION: "1.52.2"
+        run: |
+          mkdir -p "${HOME}/.local/bin"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          pkg="typos-v${TYPOS_VERSION}-x86_64-unknown-linux-musl.tar.gz"
+          url="https://github.com/crate-ci/typos/releases/download/v${TYPOS_VERSION}/${pkg}"
+          curl -fsSL "${url}" | tar -xz -C "$tmp"
+          bin="$(find "$tmp" -type f -name typos | head -n 1)"
+          install -m 0755 "$bin" "${HOME}/.local/bin/typos"
+          "${HOME}/.local/bin/typos" --version
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run zero-AI recipe import
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          TARGETS: ${{ inputs.targets }}
+          CATEGORY: ${{ inputs.category }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+
+          if [ "${EVENT_NAME}" = "issues" ]; then
+            BRANCH="auto-import/issue-${ISSUE_NUMBER}"
+            ARGS=("${ISSUE_NUMBER}")
+          else
+            BRANCH="auto-import/batch-${RUN_ID}"
+            read -r -a ARGS <<< "${TARGETS}"
+          fi
+
+          if git ls-remote --exit-code --heads origin "${BRANCH}" >/dev/null 2>&1; then
+            BRANCH="${BRANCH}-${RUN_ID}"
+          fi
+          git checkout -b "${BRANCH}"
+
+          if [ -n "${CATEGORY}" ]; then
+            ARGS+=("-c" "${CATEGORY}")
+          fi
+          ARGS+=("--commit" "--quiet")
+
+          set +e
+          uv run scripts/import_recipe_workflow.py "${ARGS[@]}"
+          IMPORT_RC=$?
+          set -e
+
+          COMMIT_COUNT="$(git rev-list --count origin/main..HEAD)"
+          if [ "${COMMIT_COUNT}" -gt 0 ]; then
+            git push -u origin "${BRANCH}"
+            if [ "${EVENT_NAME}" = "issues" ]; then
+              PR_TITLE="feat: auto-import recipe from issue #${ISSUE_NUMBER}"
+              PR_BODY="Automated zero-AI import for #${ISSUE_NUMBER}."$'\n\n'"Fixes #${ISSUE_NUMBER}"
+              PR_BODY="${PR_BODY}"$'\n\n'"Workflow run: ${RUN_URL}"
+            else
+              PR_TITLE="feat: auto-import recipe batch (${RUN_ID})"
+              PR_BODY="Automated zero-AI batch import for targets: \`${TARGETS}\`"
+              PR_BODY="${PR_BODY}"$'\n\n'"Workflow run: ${RUN_URL}"
+            fi
+            PR_URL="$(gh pr create --base main --head "${BRANCH}" --title "${PR_TITLE}" --body "${PR_BODY}")"
+            if [ "${EVENT_NAME}" = "issues" ]; then
+              PR_NOTE="Relates to #${ISSUE_NUMBER}. @${ISSUE_AUTHOR} please review this automated import"
+              PR_NOTE="${PR_NOTE} and confirm it looks good."
+              gh pr comment "${PR_URL}" --body "${PR_NOTE}"
+              gh issue comment "${ISSUE_NUMBER}" --body "Opened PR ${PR_URL} via zero-AI auto-import."
+              gh issue edit "${ISSUE_NUMBER}" --remove-label "auto-import"
+            fi
+          fi
+
+          if [ "${IMPORT_RC}" -ne 0 ]; then
+            if [ "${EVENT_NAME}" = "issues" ] && [ "${COMMIT_COUNT}" -eq 0 ]; then
+              FAIL_NOTE="Automatic scraping failed (likely Cloudflare/anti-bot protection or image/PDF-only source)."
+              FAIL_NOTE="${FAIL_NOTE} See ${RUN_URL}. Removing \`auto-import\` label for manual/AI import."
+              gh issue comment "${ISSUE_NUMBER}" --body "${FAIL_NOTE}"
+              gh issue edit "${ISSUE_NUMBER}" --remove-label "auto-import"
+            fi
+            exit "${IMPORT_RC}"
+          fi

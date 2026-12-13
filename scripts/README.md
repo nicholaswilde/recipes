@@ -18,8 +18,9 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 | `scripts/hyperlink_ingredient.py` | `task hyperlink-ingredient TARGET="<path>" INGREDIENT="<name>"` | Hyperlinks occurrences of an ingredient to its recipe/file. |
 | `scripts/hyperlink_ingredient_global.py` | `task hyperlink-ingredient-global INGREDIENT="<name>"` | Globally hyperlinks occurrences of an ingredient across all recipes. |
 | `scripts/scrape_to_cook.py` | - | Scrapes a recipe webpage URL and compiles it into a CookLang `.cook` file while downloading the image. |
-| `scripts/import_recipe_workflow.py` | - | Orchestrates the entire recipe import workflow (scrape, emoji mapping, `move.sh` / `cook-docs`, spellcheck, whitelist). |
+| `scripts/import_recipe_workflow.py` | `task import-batch` | Orchestrates single or batch recipe imports (scrape/PDF, emoji mapping, `move.sh` / `cook-docs`, spellcheck, `--commit`). |
 | `scripts/import_manual_recipe.py` | - | Orchestrates the manual recipe import pipeline (`.cook`, image, emoji mapping, `move.sh` / `cook-docs`, spellcheck, commit). |
+| `scripts/recipe_import_helpers.py` | - | Extracts issue metadata JSON (`--issue`) and automates `terasi`/`sambal oelek` links, `applied-kitchen` tag, and Pancake Princess links. |
 | `scripts/whitelist_typos.py` | - | Whitelists words in the typos dictionary, sorts the file, and rebuilds typos config. |
 | `scripts/find_missing_sources.py` | `task check-missing-sources` | Scans markdown recipes to find files that do not have a Source/Sources section. |
 | `scripts/check_missing_images.py` | `task check-missing-images` | Scans recipe files (querying `hero` via `mdfm`) to find missing hero images or embeds. |
@@ -60,11 +61,12 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 
 #### [import_recipe_workflow.py](import_recipe_workflow.py)
 
-* **Usage**: `uv run scripts/import_recipe_workflow.py <URL_or_issue> [category]`
-* **Description**: Orchestrates the entire single recipe import pipeline: scrapes a recipe URL or
-  extracts it from a GitHub issue, maps missing emojis via `check_recipe_emojis.py --fix`, compiles and
-  organizes the recipe via `move.sh` (`cook-docs`), and runs the spellchecker (with auto-whitelisting for
-  proper nouns).
+* **Usage**: `uv run scripts/import_recipe_workflow.py <target...> [-c <category>] [--commit] [--quiet]`
+  (or `task import-batch -- <target...>`)
+* **Description**: Orchestrates single or batch scrapable recipe imports without AI: scrapes URLs/YouTube or
+  extracts URLs from GitHub issues (auto-routing `.pdf` URLs to `import_pdf_workflow.py`), maps missing emojis via
+  `check_recipe_emojis.py --fix`, compiles and organizes via `move.sh` (`cook-docs`), runs spellcheck
+  (auto-whitelisting proper nouns), and optionally creates conventional commits (`--commit`).
 
 #### [import_manual_recipe.py](import_manual_recipe.py)
 
@@ -73,6 +75,13 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
   to the correct category under `cook/`, maps missing emojis via `check_recipe_emojis.py --fix`, runs `move.sh`
   (`cook-docs`) to compile enriched Markdown and process images, and runs the spellchecker (with auto-whitelisting
   of proper nouns). Supports interactive category selection, GitHub issue lookup, and automated conventional committing.
+
+#### [recipe_import_helpers.py](recipe_import_helpers.py)
+
+* **Usage**: `uv run scripts/recipe_import_helpers.py --issue <num>` (or `--normalize-cook <path>` /
+  `--postprocess-md <path>`)
+* **Description**: Extracts compact GitHub issue metadata JSON in one call and deterministically automates
+  `applied-kitchen` tagging, `terasi`/`sambal oelek` relative links, and Pancake Princess source links.
 
 ---
 

@@ -20,16 +20,20 @@ import shutil
 import subprocess
 import glob
 
+_SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+from recipe_import_helpers import (  # noqa: E402
+    fetch_issue_metadata,
+    normalize_cook_file,
+    postprocess_markdown,
+)
+
+
 def check_hero_image_requested(issue_number):
-    try:
-        cmd = ["gh", "issue", "view", str(issue_number), "--json", "body"]
-        res = subprocess.run(cmd, capture_output=True, text=True, check=True)
-        import json
-        data = json.loads(res.stdout)
-        body = data.get("body", "")
-        return bool(re.search(r'-\s*\[[xX]\]\s*Generate hero image', body))
-    except Exception:
-        return False
+    meta = fetch_issue_metadata(issue_number)
+    return bool(meta and meta.get("hero_image_requested"))
 
 def find_categories():
     cook_dir = "cook"
@@ -74,11 +78,28 @@ def main():
     parser.add_argument("--commit", action="store_true", help="Automatically commit the imported recipe")
     
     args = parser.parse_args()
-    
-    if args.issue and not args.image:
-        if check_hero_image_requested(args.issue):
-            print(f"\nWarning: Issue #{args.issue} has 'Generate hero image' checked, but no image was supplied with -i.")
-            print("Please consider generating a hero image using the generate-hero-image skill first.\n")
+
+    issue_meta = fetch_issue_metadata(args.issue) if args.issue else None
+    is_applied_kitchen = bool(
+        issue_meta and issue_meta.get("is_applied_kitchen")
+    )
+    pancake_princess_url = (
+        issue_meta.get("pancake_princess_url") if issue_meta else None
+    )
+    hero_requested = bool(
+        issue_meta
+        and (issue_meta.get("hero_image_requested") or is_applied_kitchen)
+    )
+
+    if args.issue and not args.image and hero_requested:
+        print(
+            f"\nWarning: Issue #{args.issue} requires a generated hero image, "
+            "but no image was supplied with -i."
+        )
+        print(
+            "Please generate a hero image using the generate-hero-image "
+            "skill first.\n"
+        )
     
     cook_file = args.cook_file
     if not os.path.exists(cook_file):
@@ -154,6 +175,12 @@ def main():
             else:
                 print(f"Image already at '{target_img_path}'")
 
+    cook_changes = normalize_cook_file(
+        target_cook_path, is_applied_kitchen=is_applied_kitchen
+    )
+    if cook_changes:
+        print(f"Normalized .cook ({', '.join(cook_changes)})")
+
     # Step 2: Ensure recipe emojis are mapped before cook-docs compiles
     print("\n--- Step 2: Verifying and auto-fixing recipe emojis ---")
     emoji_cmd = ["uv", "run", "scripts/check_recipe_emojis.py", "--fix", target_cook_path]
@@ -171,7 +198,15 @@ def main():
         print(f"Error: Target markdown file was not created at {md_path}")
         sys.exit(1)
     print(f"Target markdown file successfully created at: {md_path}")
-    
+
+    md_changes = postprocess_markdown(
+        md_path,
+        pancake_princess_url=pancake_princess_url,
+        is_applied_kitchen=is_applied_kitchen,
+    )
+    if md_changes:
+        print(f"Post-processed markdown ({', '.join(md_changes)})")
+
     # Step 4: Run spellcheck & whitelist
     print("\n--- Step 4: Running spellchecker and auto-whitelisting proper nouns ---")
     run_command(["uv", "run", "scripts/generate_typos_config.py"])

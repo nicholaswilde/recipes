@@ -214,6 +214,10 @@ tasks:
     desc: Import a recipe from a URL or GitHub issue number.
     cmds:
       - uv run scripts/import_recipe_workflow.py {{shellQuote .URL}} {{if .CATEGORY}}{{shellQuote .CATEGORY}}{{end}}
+  import-batch:
+    desc: Batch import scrapable recipe URLs, PDFs, or GitHub issue numbers without AI.
+    cmds:
+      - uv run scripts/import_recipe_workflow.py {{.CLI_ARGS}}
   whitelist-typo:
     desc: Whitelist words in the typos dictionary and rebuild config.
     cmds:

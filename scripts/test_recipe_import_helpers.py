@@ -1,0 +1,244 @@
+################################################################################
+#
+# test_recipe_import_helpers.py
+# ----------------
+# Unit tests for deterministic recipe import helpers
+#
+# @author nιcнolaѕ wιlde, 0x08b7d7a3
+# @date 13 Dec 2026
+# @version 0.1.0
+#
+################################################################################
+
+import importlib.util
+import json
+import os
+import shutil
+import tempfile
+import unittest
+from unittest.mock import MagicMock, patch
+
+
+def _load_helpers():
+    spec = importlib.util.spec_from_file_location(
+        "recipe_import_helpers", "scripts/recipe_import_helpers.py"
+    )
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+class TestRecipeImportHelpers(unittest.TestCase):
+    def setUp(self):
+        self.test_dir = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.test_dir)
+
+    @patch("subprocess.run")
+    def test_fetch_issue_metadata_full(self, mock_run):
+        helpers = _load_helpers()
+        payload = {
+            "title": "Applied Kitchen Corn Salad",
+            "body": (
+                "Source: https://example.com/corn-salad.\n"
+                "Bake-off: https://www.thepancakeprincess.com/best-corn/\n"
+                "![img](https://github.com/user-attachments/assets/abc-123)\n"
+                "- [X] Generate hero image\n"
+            ),
+            "labels": [{"name": "new recipe"}, {"name": "enhancement"}],
+        }
+        mock_res = MagicMock(stdout=json.dumps(payload), returncode=0)
+        mock_run.return_value = mock_res
+
+        meta = helpers.fetch_issue_metadata("42")
+        self.assertEqual(meta["issue"], "42")
+        self.assertEqual(meta["title"], "Applied Kitchen Corn Salad")
+        self.assertEqual(meta["recipe_url"], "https://example.com/corn-salad")
+        self.assertEqual(
+            meta["pancake_princess_url"],
+            "https://www.thepancakeprincess.com/best-corn/",
+        )
+        self.assertEqual(
+            meta["attachments"],
+            ["https://github.com/user-attachments/assets/abc-123"],
+        )
+        self.assertTrue(meta["hero_image_requested"])
+        self.assertTrue(meta["is_applied_kitchen"])
+        self.assertEqual(meta["labels"], ["new recipe", "enhancement"])
+
+    @patch("subprocess.run")
+    def test_fetch_issue_metadata_pancake_princess_only(self, mock_run):
+        helpers = _load_helpers()
+        payload = {
+            "title": "Bake-off winner",
+            "body": "https://www.thepancakeprincess.com/best-roll/",
+            "labels": [],
+        }
+        mock_run.return_value = MagicMock(
+            stdout=json.dumps(payload), returncode=0
+        )
+
+        meta = helpers.fetch_issue_metadata(99)
+        self.assertEqual(
+            meta["recipe_url"],
+            "https://www.thepancakeprincess.com/best-roll/",
+        )
+        self.assertIsNone(meta["pancake_princess_url"])
+        self.assertFalse(meta["hero_image_requested"])
+        self.assertFalse(meta["is_applied_kitchen"])
+
+    @patch("subprocess.run")
+    def test_fetch_issue_metadata_youtube_id_fallback(self, mock_run):
+        helpers = _load_helpers()
+        payload = {
+            "title": "YT recipe",
+            "body": "Video ID: dQw4w9WgXcQ",
+            "labels": [],
+        }
+        mock_run.return_value = MagicMock(
+            stdout=json.dumps(payload), returncode=0
+        )
+
+        meta = helpers.fetch_issue_metadata(100)
+        self.assertEqual(meta["recipe_url"], "dQw4w9WgXcQ")
+
+    def test_normalize_cook_yaml_frontmatter(self):
+        helpers = _load_helpers()
+        cook_path = os.path.join(self.test_dir, "Spicy Dish.cook")
+        with open(cook_path, "w", encoding="utf-8") as f:
+            f.write(
+                "---\n"
+                "title: Spicy Dish\n"
+                "source: Applied Kitchen\n"
+                "tags:\n"
+                "  - main\n"
+                "  - vegetarian\n"
+                "---\n\n"
+                "Add @terasi{1/2%tsp}, @shrimp paste{1%tsp}, "
+                "@belacan{1%tsp}, and @sambal ulek{1%Tbsp}.\n"
+            )
+
+        changes = helpers.normalize_cook_file(cook_path)
+        self.assertEqual(
+            changes,
+            [
+                "terasi->vegetarian terasi",
+                "sambal ulek->sambal oelek",
+                "tag:applied-kitchen",
+            ],
+        )
+        with open(cook_path, "r", encoding="utf-8") as f:
+            content = f.read()
+        self.assertEqual(content.count("@vegetarian terasi{"), 3)
+        self.assertIn("@sambal oelek{1%Tbsp}", content)
+        self.assertIn("  - applied-kitchen\n", content)
+
+        # Idempotent on second call
+        self.assertEqual(helpers.normalize_cook_file(cook_path), [])
+
+    def test_normalize_cook_metadata_headers_and_self_skip(self):
+        helpers = _load_helpers()
+        header_cook = os.path.join(self.test_dir, "Hash.cook")
+        with open(header_cook, "w", encoding="utf-8") as f:
+            f.write(
+                ">> source: Applied Kitchen\n"
+                ">> tags: breakfast, vegetarian\n\n"
+                "Cook @potatoes{2}.\n"
+            )
+        changes = helpers.normalize_cook_file(header_cook)
+        self.assertEqual(changes, ["tag:applied-kitchen"])
+        with open(header_cook, "r", encoding="utf-8") as f:
+            self.assertIn("applied-kitchen", f.read())
+
+        self_terasi = os.path.join(self.test_dir, "Vegetarian Terasi.cook")
+        with open(self_terasi, "w", encoding="utf-8") as f:
+            f.write("Simulates @terasi{1%tsp}.\n")
+        self.assertEqual(helpers.normalize_cook_file(self_terasi), [])
+
+    def test_postprocess_markdown_links_and_idempotency(self):
+        helpers = _load_helpers()
+        nested = os.path.join(self.test_dir, "docs", "sides", "potatoes")
+        os.makedirs(nested, exist_ok=True)
+        md_path = os.path.join(nested, "dish.md")
+        with open(md_path, "w", encoding="utf-8") as f:
+            f.write(
+                "---\n"
+                "tags:\n"
+                "  - side\n"
+                "---\n\n"
+                "# Dish\n\n"
+                "## :salt: Ingredients\n\n"
+                "- 1/2 tsp terasi\n"
+                "- 1 Tbsp sambal ulek\n"
+                "- 1 tsp [Sambal Oelek]"
+                "(../../sauces-and-dressings/gravy-and-savory-sauces/"
+                "sambal-oelek.md)\n\n"
+                "## :pencil: Instructions\n\n"
+                "1. Stir in vegetarian terasi and sambal oelek; "
+                "ignore `terasi`.\n"
+            )
+
+        orig_cwd = os.getcwd()
+        try:
+            os.chdir(self.test_dir)
+            rel_md = os.path.relpath(md_path, self.test_dir)
+            changes = helpers.postprocess_markdown(rel_md)
+            self.assertEqual(
+                changes, ["link:vegetarian-terasi", "link:sambal-oelek"]
+            )
+            with open(rel_md, "r", encoding="utf-8") as f:
+                text = f.read()
+            self.assertIn(
+                "[Vegetarian Terasi](../../ingredients/vegetarian-terasi.md)",
+                text,
+            )
+            self.assertIn(
+                "[Sambal Oelek](../../sauces-and-dressings/"
+                "gravy-and-savory-sauces/sambal-oelek.md)",
+                text,
+            )
+            self.assertIn("ignore `terasi`.", text)
+            # Second call is a no-op
+            self.assertEqual(helpers.postprocess_markdown(rel_md), [])
+        finally:
+            os.chdir(orig_cwd)
+
+    def test_postprocess_markdown_pancake_princess_and_applied_kitchen(self):
+        helpers = _load_helpers()
+        docs_dir = os.path.join(self.test_dir, "docs", "breads")
+        os.makedirs(docs_dir, exist_ok=True)
+        md_path = os.path.join(docs_dir, "rolls.md")
+        with open(md_path, "w", encoding="utf-8") as f:
+            f.write(
+                "---\n"
+                "tags:\n"
+                "  - bread\n"
+                "---\n\n"
+                "# Rolls\n\n"
+                "## :link: Source\n\n"
+                "- [King Arthur](https://www.kingarthurbaking.com/rolls)\n\n"
+                "[1]: <../assets/images/rolls.webp>\n"
+            )
+
+        pp_url = "https://www.thepancakeprincess.com/best-roll-bake-off/"
+        changes = helpers.postprocess_markdown(
+            md_path, pancake_princess_url=pp_url, is_applied_kitchen=True
+        )
+        self.assertEqual(
+            changes, ["source:pancake-princess", "tag:applied-kitchen"]
+        )
+        with open(md_path, "r", encoding="utf-8") as f:
+            out = f.read()
+        self.assertIn(f"- [The Pancake Princess]({pp_url})\n\n[1]:", out)
+        self.assertIn("  - applied-kitchen\n", out)
+        self.assertEqual(
+            helpers.postprocess_markdown(
+                md_path, pancake_princess_url=pp_url, is_applied_kitchen=True
+            ),
+            [],
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

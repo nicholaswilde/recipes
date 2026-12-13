@@ -55,7 +55,7 @@ function spell_check() {
   if command_exists typos; then
     uv run scripts/generate_typos_config.py || true
     for p in "${arr[@]}"; do
-      typos "${p}" || true
+      typos --format brief "${p}" || true
     done
   elif command_exists npx; then
     npx -y spellchecker-cli -d "${ROOT_DIR}/dictionary.txt" -f "${arr[@]}" || true
@@ -68,7 +68,7 @@ function links_check() {
     for path in "${@}"; do
       s=$(get_new_markdown_path "${path}")
       s=$(realpath --relative-to="${ROOT_DIR}" "${s}")
-      (cd "${ROOT_DIR}" && lychee "${s}") || true
+      (cd "${ROOT_DIR}" && lychee --no-progress "${s}") || true
     done
   else
     lb_infoln "lychee not found, skipping links check"

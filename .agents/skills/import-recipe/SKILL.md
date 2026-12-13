@@ -10,64 +10,79 @@ description: >-
 
 Import recipe from URL or GitHub issue.
 
+## Token Efficiency
+
+- Never read `zensical.toml`, `includes/emoji.yaml`, `includes/weights.yaml`, or `dictionary.txt` whole
+  into context; let `cook-docs` / `check_recipe_emojis.py` manage them or query via `ctx_execute` / `rtk rg`.
+- Fetch GitHub issue metadata in one `ctx_execute` call:
+  `uv run scripts/recipe_import_helpers.py --issue <num>` (returns `recipe_url`, `pancake_princess_url`,
+  `attachments`, `hero_image_requested`, `is_applied_kitchen`, `labels`).
+- `applied-kitchen` tagging, `terasi` / `sambal oelek` link substitutions, and Pancake Princess source links
+  are applied automatically by `import_recipe_workflow.py` and `import_manual_recipe.py`.
+- Run `lit parse` inside `ctx_execute` and print only extracted recipe text.
+- For scrapable URLs/issues/YouTube, prefer single-command `rtk uv run scripts/import_recipe_workflow.py`
+  (0 extra LLM turns). When batching manual OCR->CookLang drafting, delegate to `flash` subagents.
+
 ## Protocol
 
-1. **Auto Import:**
+1. **Auto Import (URL / Issue / YouTube — 0 AI Tokens):**
 
-   ```bash
-   uv run scripts/import_recipe_workflow.py <URL_or_issue_number> [category]
-   ```
+    ```bash
+    rtk uv run scripts/import_recipe_workflow.py <target...> [-c <category>] [--commit] [--quiet]
+    # or via Taskfile:
+    task import-batch -- <target...> [--commit] [--quiet]
+    ```
 
-   (Scrapes, compiles, formats, spellchecks, commits automatically)
-   - **Headless Scraping via Browserless:** Sites with anti-bot or Cloudflare protection (e.g. Allrecipes, NYT Cooking)
-     are automatically rendered via a local Browserless Chromium container (`http://localhost:3000`).
-     Ensure Browserless is running (`docker run -d --name browserless -p 3000:3000 ghcr.io/browserless/chromium`).
-     The scraper extracts the rendered JSON-LD schema without manual PDF export.
-   - **YouTube Videos in Issues:** If a GitHub issue contains a YouTube URL (or YouTube video ID, e.g. Issue #1444),
-     the workflow automatically routes to the YouTube parse workflow (`scripts/youtube_recipe.py` via `scripts/scrape_to_cook.py`).
-     It extracts ingredients from the video description, reads video captions using `youtube-transcript-api` to determine steps,
-     and downloads the highest-resolution YouTube thumbnail.
+    - Accepts multiple URLs, PDFs, YouTube IDs, or GitHub issue numbers in one shell run (backwards-compatible with
+      `<URL_or_issue_number> [category]`).
+    - Scrapes (via local Browserless Chromium at `http://localhost:3000` for Cloudflare/anti-bot sites),
+      parses YouTube (`scripts/youtube_recipe.py` + captions), routes `.pdf` URLs to `import_pdf_workflow.py`,
+      runs `check_recipe_emojis.py --fix`, compiles via `scripts/move.sh`, spellchecks, and commits (`--commit`).
+    - **GitHub Actions Zero-AI Import:** Apply the `auto-import` label to a scrapable recipe issue (or run the
+      `Auto Import Recipe` workflow manually) to import and open a PR automatically with 0 AI tokens.
 
-2. **Manual Exceptions (Image/PDF/Unscrapable):**
-   - Extract text (`lit parse` via `liteparse` skill).
-   - Draft `.cook` file (use YAML frontmatter to pass strict validation).
-   - Check the issue for the **Hero Image** checkbox (`- [X] Generate hero image` / `- [x] Generate hero image`):
-     - **If checked**: Generate a hero image using the `generate-hero-image` skill (`generate_image` tool).
-       Do NOT reuse the original issue image.
-     - **If unchecked**: Do not generate an AI image; only include an image if the source provides a usable
-       photograph of the prepared dish.
-   - Run manual orchestrator:
+2. **Manual Exceptions (Image / PDF / Unscrapable):**
 
-     ```bash
-     uv run scripts/import_manual_recipe.py <cook_file> [-i <image_path>] [-c <category>] [-n <issue_number>] [--commit]
-     ```
+    - Extract text (`lit parse` via `liteparse` skill inside `ctx_execute`).
+
+    - Draft `.cook` file (YAML frontmatter + inline ingredients).
+
+    - Check issue `Hero Image` checkbox (`- [X]` / `- [x] Generate hero image`):
+        - **Checked:** Generate hero image via `generate-hero-image` skill (`generate_image`);
+          do NOT reuse issue image.
+        - **Unchecked:** Skip AI image; use source dish photo only if usable.
+
+    - Run manual orchestrator:
+
+        ```bash
+        rtk uv run scripts/import_manual_recipe.py <cook_file> [-i <image_path>] [-c <category>] [-n <issue_number>] [--commit]
+        ```
 
 3. **PDF Automation:**
 
-   ```bash
-   uv run python3 scripts/import_pdf_workflow.py <PDF_URL_or_path> [-c <category>] [-n <issue_number>] [--commit]
-   ```
+    ```bash
+    rtk uv run python3 scripts/import_pdf_workflow.py <PDF_URL_or_path> [-c <category>] [-n <issue_number>] [--commit]
+    ```
 
-   - If the issue's **Hero Image** checkbox is checked (`- [X] Generate hero image`), generate a hero image using
-     the `generate-hero-image` skill and supply it with `-i <generated_image_path>` instead of auto-cropping from
-     the PDF.
+    - If issue `Hero Image` checkbox is checked, generate hero image via `generate-hero-image`
+      and pass `-i <generated_image_path>`.
 
-4. **Validation:**
-   - Prefer file-specific spellcheck: `task spellcheck-file FILE="docs/{category}/{recipe-name}.md"`
-   - Validate CookLang syntax and ignored ingredients: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"`
-   - Check companion image and emoji coverage via `cook-docs doctor`:
-     `cook-docs doctor --only images,emojis "cook/{category}/{Recipe Name}.cook"` (or `task doctor -- "cook/{category}/{Recipe Name}.cook"`)
-   - Auto-map missing ingredient/cookware emojis if flagged by `cook-docs doctor --only emojis`:
-     `uv run scripts/check_recipe_emojis.py --fix "cook/{category}/{Recipe Name}.cook"` (then re-run `cook-docs "cook/{category}/{Recipe Name}.cook"` to merge updated emojis; H1 title emojis are populated automatically by `cook-docs` `titleEmoji`)
+4. **Validation (On Error or Manual Edits Only):**
+    - `import_recipe_workflow.py` and `import_manual_recipe.py` already run `check_recipe_emojis.py --fix`,
+      `move.sh` (`cook-docs`, `rumdl`, `mdfm`, `typos`, `lychee`), and spellcheck.
+      Only run below on errors or manual edits outside orchestrator:
+    - Spellcheck: `task spellcheck-file FILE="docs/{category}/{recipe-name}.md"`
+    - Cooklang syntax/ignored: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"`
+    - Companion image & emoji check: `cook-docs doctor --only images,emojis "cook/{category}/{Recipe Name}.cook"`
+    - Auto-map missing emojis: `rtk uv run scripts/check_recipe_emojis.py --fix "cook/{category}/{Recipe Name}.cook"`
+      then re-run `cook-docs "cook/{category}/{Recipe Name}.cook"`.
 
-5. **Commit (If manual):**
+5. **Commit (If Manual):**
 
-   ```bash
-   task commit FILES="cook/{category}/{Recipe Name}.cook"
-   ```
+    ```bash
+    task commit FILES="cook/{category}/{Recipe Name}.cook"
+    ```
 
-## RTK & GitHub CLI Guidelines
+## RTK & GitHub CLI
 
-- Prefix `gh` commands with `rtk` and pipe to `cat` (e.g., `rtk gh issue view <num> | cat`).
-- Prefix git commands with `rtk` (e.g., `rtk git status`).
-- Prevents interactive pager hangs and saves tokens.
+- Prefix `gh` with `rtk` and pipe to `cat` (`rtk gh issue view <num> | cat`); prefix `git` with `rtk`.

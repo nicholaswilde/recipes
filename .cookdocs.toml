@@ -15,7 +15,7 @@ nav_file = "zensical.toml"
 merge = true
 template_files = ["recipe.md.gotmpl"]
 word_wrap = 120
-log_level = "info"
+log_level = "warning"
 
 [category_tags]
 beverages = ["beverage"]

@@ -2,273 +2,202 @@
 
 <!-- rtk-begin -->
 ## RTK Command Guidelines
-- **Git Operations**: Prefix `git` commands with `rtk` (e.g., `rtk git status`, `rtk git diff`, `rtk git log`, `rtk git commit`, `rtk git push`).
-- **GitHub CLI**: Prefix `gh` commands with `rtk` and pipe to `cat` (e.g., `rtk gh issue list | cat`, `rtk gh pr status | cat`). Always pipe to bypass interactive pagers.
-- **File & Directory Inspection**: Use `rtk ls`, `rtk tree`, `rtk find`, or `rtk read` when listing or reading files to get token-optimized output.
-- **Searching**: Use `rtk rg` or `rg` (ripgrep) for line search pattern matching to save tokens.
-- **Spellchecking**: Run `rtk typos --format brief`; `--format brief` strips visual code context blocks to conserve tokens.
-- **Link Checking**: Run `rtk lychee --no-progress [optional: --offline] <target>`; always pass `--no-progress` to suppress terminal escape sequences, and `--offline` when validating local file links.
-- **TOML Operations**: Prefix `taplo` commands with `rtk` (e.g., `rtk taplo fmt`, `rtk taplo lint`, `rtk taplo check`).
-- **Markdown Operations**: Prefix `rumdl` commands with `rtk` (e.g., `rtk rumdl check .`, `rtk rumdl fmt .`).
-- **Ripwire Operations**: Prefix `ripwire` commands with `rtk` (e.g., `rtk ripwire <dir> [flags]`). Always invoke via CLI, never register or use MCP.
-- **Build & Test Outputs**: Use `rtk err` or `rtk test` when running build/test commands to filter output to errors/failures only (e.g., `rtk test task lint`).
-- **Python & UV Operations**: Prefix Python scripts and commands with `uv run`, and prefix `uv` commands with `rtk` (e.g., `rtk uv run <script.py>`, `rtk uv run <command>`, `rtk uv add`, `rtk uv sync`). Never run bare `python` or bare `uv`.
-- **Exceptions**: Inside `ctx_execute` / `ctx_batch` sandbox code, skip `rtk` (only printed output enters context). Drop `rtk` when exact raw bytes or patch required (`git diff` patch).
+
+- **Git / GH:** `rtk git <cmd>`; `rtk gh <cmd> | cat` (bypass pagers).
+- **Files / Search:** `rtk ls|tree|find|read`, `rtk rg` (or `rg`).
+- **Tools:** `rtk typos --format brief`, `rtk lychee --no-progress [--offline] <target>`,
+  `rtk taplo <fmt|lint|check>`, `rtk rumdl <check|fmt> .`, `rtk ripwire <dir> [flags]` (CLI only, no MCP).
+- **Build / Test:** `rtk err` / `rtk test` (e.g. `rtk test task lint`).
+- **Python / UV:** `rtk uv run <cmd|script>`, `rtk uv add|sync`. Never bare `python`, `python3`, `pip`, `uv`.
+- **Exceptions:** Skip `rtk` inside `ctx_execute`/`ctx_batch`; drop `rtk` when raw bytes needed (`git diff`).
 <!-- rtk-end -->
 
 <!-- context-mode-begin -->
 ## Context-Mode Routing Guidelines
 
-- **Derive, Do Not Dump**: Do NOT use `ctx_execute` (with or without `file`) to dump whole file or full config. Print only specific value, matches, count, or known line range needed.
-- **Tool Call Surface**: When using MCP wrappers, call `call_mcp_tool` with `ServerName: "context-mode_context-mode"` (or `"context-mode"`) and `ToolName: "ctx_execute"`, `"ctx_batch"`, `"ctx_index"`, `"ctx_search"`, `"ctx_resume"`, `"ctx_stats"`, or `"ctx_doctor"`.
-- **Plugin MCP Server**: Retain plugin MCP server; do not duplicate `context-mode` in `mcp_config.json`.
-- **Mandatory Routing**:
-  - For analyze/count/filter/compare/search/parse/transform tasks, write code with `ctx_execute` and print only final answer.
-  - For analyzing/exploring inside file, use `ctx_execute` with `file` param (pass absolute path if MCP CWD differs from repo root). Use native `read_file` only when editing requires exact bytes or small known range.
-  - Use `ctx_batch` for multi-command repository reconnaissance.
-  - Use `ctx_execute` for shell commands whose output may exceed short fixed answer.
-  - Use `ctx_index` (`url`) for web content, then `ctx_search` to query it.
-  - Return only derived answers, concise summaries, selected snippets, or file paths.
+- **Derive, Do Not Dump:** Never dump whole files/configs via `ctx_execute`; print only needed values/matches/counts.
+- **MCP:** `call_mcp_tool` (`ServerName: "context-mode_context-mode"` or `"context-mode"`):
+  `ctx_execute`, `ctx_batch`, `ctx_index`, `ctx_search`, `ctx_resume`, `ctx_stats`, `ctx_doctor`.
+  Keep plugin MCP server; do not duplicate in `mcp_config.json`.
+- **Routing:** `ctx_execute` (`file` param for files; shell for large output), `ctx_batch` for multi-command recon,
+  `ctx_index` (`url`) + `ctx_search` for web. Use `read_file` only for small ranges or exact-byte edits.
 <!-- context-mode-end -->
 
 <!-- ponytail-begin -->
 ## Ponytail (Lazy Senior Dev Mode) Guidelines
-- **Stop at the first rung that holds**:
-  1. Does this need to be built at all? (YAGNI)
-  2. Does it already exist in this codebase? Reuse existing helpers/utils/patterns.
-  3. Does the standard library already do this?
-  4. Does a native platform feature cover it?
-  5. Does an already-installed dependency solve it?
-  6. Can this be one line?
-  7. Only then: write the minimum code that works.
-- **Bug fix = root cause, not symptom**: Fix the shared function/path rather than individual callers.
-- **Rules**:
-  - No unrequested abstractions, boilerplate, or avoidable dependencies.
-  - Deletion over addition. Boring over clever. Fewest files possible.
-  - Shortest working diff wins, once the problem is understood.
-  - Mark deliberate simplifications cutting a real corner with a `ponytail:` comment naming the ceiling and upgrade path.
-  - Ensure logic leaves behind ONE runnable check (assert-based demo/self-check or small test file; no frameworks/fixtures). Trivial one-liners need no test.
+
+- **7 Rungs:** 1) YAGNI; 2) Reuse repo helpers; 3) Stdlib; 4) Native platform;
+  5) Installed dep; 6) One-liner; 7) Minimum code.
+- **Rules:** Fix root cause. No unrequested abstractions/deps. Deletion > addition; shortest diff wins.
+  Mark corners `ponytail: <ceiling> -> <upgrade>`. Leave 1 runnable check (skip trivial one-liners).
 <!-- ponytail-end -->
 
 <!-- caveman-begin -->
 ## Caveman Guidelines
-Respond terse like smart caveman. All technical substance stay. Only fluff die.
 
-Rules:
-- Drop: articles (a/an/the), filler (just/really/basically), pleasantries, hedging
-- Fragments OK. Short synonyms. Technical terms exact. Code unchanged.
-- Pattern: [thing] [action] [reason]. [next step].
-- Not: "Sure! I'd be happy to help you with that."
-- Yes: "Bug in auth middleware. Fix:"
-
-Switch level: /caveman lite|full|ultra|wenyan
-Stop: "stop caveman" or "normal mode"
-
-Auto-Clarity: drop caveman for security warnings, irreversible actions, user confused. Resume after.
-
-Boundaries: code/commits/PRs written normal.
+Terse replies: drop articles/filler/pleasantries/hedging; fragments OK; technical terms/code/paths exact.
+Code/commits/PRs normal. Auto-clarity on warnings, irreversible actions, confusion.
+Switch: `/caveman lite|full|ultra|wenyan`; stop: `stop caveman`.
 <!-- caveman-end -->
 
 <!-- codegraph-begin -->
 ## CodeGraph
 
-In repositories indexed by CodeGraph (a `.codegraph/` directory exists at the repo root), reach for it BEFORE grep/find or reading files when you need to understand or locate code:
-
-- **MCP tool** (when available): `codegraph_explore` answers most code questions in one call — the relevant symbols' verbatim source plus the call paths between them, including dynamic-dispatch hops grep can't follow. Name a file or symbol in the query to read its current line-numbered source. If it's listed but deferred, load it by name via tool search.
-- **Shell** (always works): `codegraph explore "<symbol names or question>"` prints the same output.
-
-If there is no `.codegraph/` directory, skip CodeGraph entirely — indexing is the user's decision.
+If `.codegraph/` exists, use `codegraph_explore` MCP (or `codegraph explore "<query>"`) before
+grep/find/read for definitions, call paths, blast radius. Skip if absent.
 <!-- codegraph-end -->
 
 <!-- serena-begin -->
 ## Serena Semantic Code Tools
 
-Serena MCP provides Language Server Protocol (LSP) backed semantic coding tools, token-efficient AST symbol search, reference-aware refactoring, and persistent project memories.
-
-- **Project Activation**: When Serena is available, ensure the workspace is active before querying code. If Serena returns `No active project`, call `activate_project` with the project root directory.
-- **Symbol Inspection Over File Dumps**: Do not dump entire source code files into context. Use `get_symbols_overview` for a high-level view of symbols in a file, or `find_symbol` to retrieve specific classes, functions, or methods with their bodies.
-- **Pattern & Reference Search**: Use `search_for_pattern` to locate symbols when the exact path is unknown, and `find_referencing_symbols` to analyze blast radius and callers.
-- **Atomic Refactoring**: Prefer Serena's reference-aware editing tools (`rename_symbol`, `safe_delete_symbol`, `replace_symbol_body`) over manual regex or line-based text edits when refactoring existing symbols.
-- **Persistent Memory**: Use `read_memory`, `write_memory`, and `list_memories` to retrieve or store durable project facts and conventions across agent sessions.
-- **Diagnostics**: Use `get_diagnostics_for_file` to inspect LSP compiler/linter warnings and errors on modified files.
+`activate_project` if `No active project`. Inspect: `get_symbols_overview`, `find_symbol`,
+`search_for_pattern`, `find_referencing_symbols`; refactor: `rename_symbol`, `safe_delete_symbol`,
+`replace_symbol_body`; verify: `get_diagnostics_for_file`; memories: `read_memory`/`write_memory`/`list_memories`.
 <!-- serena-end -->
 
 <!-- headroom-begin -->
 ## Headroom MCP (Context Window Compression)
-Use Headroom (`headroom`) MCP tools to manage context window consumption on large payloads:
-- `headroom_compress`: Shrink large tool outputs or raw data.
-- `headroom_retrieve`: Retrieve original content by hash if specific details needed.
-- `headroom_stats`: Monitor headroom cache usage.
+
+`headroom_compress` large payloads; `headroom_retrieve` by hash; `headroom_stats` for cache.
 <!-- headroom-end -->
 
 <!-- ripwire-begin -->
 ## Ripwire CLI Guidelines
 
-Use `ripwire` CLI (prefixed with `rtk ripwire`) for AST codebase mapping, call graphs, blast radius, and structural queries:
-
-- **CLI First**: Always invoke `rtk ripwire <dir> [flags]` via CLI; do NOT use MCP server.
-- **Task Orientation**: `rtk ripwire <dir> --for="<task>"` for ranked signatures and bodies.
-- **Task Bundle**: `rtk ripwire <dir> --pack-task="<task>" --legend=compact`.
-- **Stack Trace / Error**: `rtk ripwire <dir> --from-trace=FILE --legend=compact` (`-` for stdin).
-- **Call Graph**: `rtk ripwire <dir> --callers=SYM`, `--callees=SYM`, `--uses=SYM`.
-- **Blast Radius**: `rtk ripwire <dir> --impact=SYM --legend=compact` before changing shared code.
-- **Quality Delta & Gate**: `rtk ripwire <dir> --quality-delta --legend=compact` and `--test-gate --legend=compact`.
-- **Atomic Edits**: `rtk ripwire <dir> --replace-symbol-body=SYM --edit-payload=FILE` without whole-file re-reading.
+`rtk ripwire <dir> [flags]` (no MCP): `--for="<task>"`, `--pack-task="<task>" --legend=compact`,
+`--from-trace=FILE --legend=compact`, `--callers|callees|uses=SYM`, `--impact=SYM --legend=compact`,
+`--quality-delta --legend=compact`, `--test-gate --legend=compact`, `--replace-symbol-body=SYM --edit-payload=FILE`.
 <!-- ripwire-end -->
 
 <!-- ripgrep-guidelines-begin -->
 ## Ripgrep Guidelines
-- **Pattern Searching**: Always use `rg` (ripgrep) or `rtk rg` instead of standard `grep` to search text inside files quickly and save token output.
-- **Scope**: Use `-t py` for Python files, `-l` for file listing, keep context small (`-C 1`).
+
+Use `rg` / `rtk rg` instead of `grep` (`-t py`, `-l`, `-C 1`).
 <!-- ripgrep-guidelines-end -->
 
 <!-- taplo-rules-begin -->
 ## Taplo TOML Rules
-- **Format**: Run `taplo fmt` to format TOML files in-place (`zensical.toml`).
-- **Validation**: Run `taplo lint` to validate TOML syntax and schema.
+
+`rtk taplo fmt` to format, `rtk taplo lint` to validate (`zensical.toml`, `.cookdocs.toml`).
 <!-- taplo-rules-end -->
 
 <!-- mdfm-rules-begin -->
 ## Markdown Frontmatter (`mdfm`) Rules
-- **No `rtk`**: Run `mdfm` directly (no `rtk` filter; `rtk mdfm` saves 0%). See [.agents/rules/mdfm-rules.md](.agents/rules/mdfm-rules.md).
-- **Compact Output**: Pass `--output plain` (TSV, ~90% smaller than default `table`) or `-l`/`--files-only` (~93% smaller). Use `--where` to filter early and `ctx_execute` for bulk scans.
-- **Validation**: `mdfm check docs/ cook/` (`errors_only = true` in `.mdfm.toml`) and `mdfm fmt --check --files-only docs/ cook/`.
+
+Run `mdfm` directly (no `rtk`). See [.agents/rules/mdfm-rules.md](.agents/rules/mdfm-rules.md).
+Use `--output plain` or `-l`/`--files-only`, `--where`. Validate: `mdfm check docs/ cook/`,
+`mdfm fmt --check --files-only docs/ cook/`.
 <!-- mdfm-rules-end -->
 
 <!-- uv-rules-begin -->
 ## Python Tooling & Execution with `uv`
-- **Prefix Python Commands**: Always run Python scripts and tools via `rtk uv run <script>` or `rtk uv run <tool>`. Never invoke bare `python`, `python3`, `pip`, or `uv`.
-- **Lockfile Synchronization**: Keep `uv.lock` and `pyproject.toml` in sync. Run `rtk uv lock` or `rtk uv sync` whenever dependencies are modified, and commit `uv.lock`.
+
+Run Python via `rtk uv run <script|tool>`; never bare `python`, `python3`, `pip`, `uv`.
+Sync `uv.lock` + `pyproject.toml` via `rtk uv lock|sync`; commit `uv.lock`.
 <!-- uv-rules-end -->
 
 <!-- sensitive-information-protection-begin -->
 ## Sensitive Information & Secret Protection
-NEVER commit or stage sensitive personal, financial, or security data to repository:
-1. **Secrets & Credentials**: Never commit `.env` files, API keys, bearer tokens, passwords, or private encryption keys.
-2. **Explicit Staging**: Never use `git add .` when untracked secret files exist; stage explicitly by name.
+
+Never commit/stage `.env`, API keys, bearer tokens, passwords, private keys (`*.pem`, `*.key`).
+Never `git add .` when untracked secrets exist; stage explicitly.
 <!-- sensitive-information-protection-end -->
 
 ## Project Overview & Tech Stack
 
-This project is a personal recipe collection managed as a documentation site using [Zensical](file:///home/nicholas/git/nicholaswilde/recipes/zensical.toml) ([MkDocs](file:///home/nicholas/git/nicholaswilde/recipes/mkdocs.yml)). Recipes are authored in [Cooklang](https://cooklang.org/docs/spec/) format (`.cook`), converted to Markdown (`.md`), and served by Zensical. The site is deployed to GitHub Pages via automated CI/CD workflows.
-
-- **Static Site Generator:** Zensical / MkDocs with custom CSS/JS and MathJax support.
-- **Design System:** [.agents/design.md](file:///home/nicholas/git/nicholaswilde/recipes/.agents/design.md) (Zensical Material `indigo` palette, typography, spacing, and component tokens).
-- **Recipe Source:** Cooklang (`cook/**/*.cook`) organized by category subdirectories (e.g., `cook/breakfast/`, `cook/desserts/`).
-- **Intermediate Docs:** Markdown (`docs/**/*.md`) served by Zensical.
-- **Automation & Tools:** Taskfile ([Taskfile.yml](file:///home/nicholas/git/nicholaswilde/recipes/Taskfile.yml)), GitHub Actions ([ci.yaml](file:///home/nicholas/git/nicholaswilde/recipes/.github/workflows/ci.yaml)), Docker, `uv` / `pip` for Python dependency management, `cwebp` for WebP conversion, `oxipng` for PNG optimization.
-- **Quality Assurance:** `rumdl`, `yamllint-rs`, `mdfm`, `shuck`, `typos`, `lychee`.
+Recipe site built with [Zensical](zensical.toml) (MkDocs). Cooklang (`cook/**/*.cook`) compiles to
+`docs/**/*.md` and deploys to GitHub Pages. Design tokens: [.agents/design.md](.agents/design.md).
+Stack: [Taskfile.yaml](Taskfile.yaml), [ci.yaml](.github/workflows/ci.yaml), Docker, `uv`, `cwebp`,
+`oxipng`, `rumdl`, `yamllint-rs`, `mdfm`, `shuck`, `typos`, `lychee`.
 
 ## Development Commands
 
-### Building & Serving
-
-- **Install Zensical Dependencies:** `task docs:deps` (uses `uv` and `pip`).
-- **Update Zensical:** `task docs:update`.
-- **Start Development Server:** `task serve` (serves site locally at `http://127.0.0.1:8000`).
-- **Start Cooklang Server:** `task server`.
-
-### Helper Tasks
-
-- **Search Emojis:** `task emoji-search` (queries [includes/emoji.yaml](file:///home/nicholas/git/nicholaswilde/recipes/includes/emoji.yaml)).
-- **List Ingredients:** `task list-ingredients` (lists all used ingredients for consistency).
-- **Sync Weights:** `task sync-weights` (regenerates [includes/weights.yaml](file:///home/nicholas/git/nicholaswilde/recipes/includes/weights.yaml) from [docs/reference/measuring.md](file:///home/nicholas/git/nicholaswilde/recipes/docs/reference/measuring.md) for `cook-docs`).
-- **Validate Config:** `task validate` (validates [zensical.toml](file:///home/nicholas/git/nicholaswilde/recipes/zensical.toml) syntax).
-- **Validate Cooklang File:** `task validate-cook FILE="path/to/recipe.cook"` (runs `cook-docs doctor --only syntax,ignored` for syntax and ignored ingredients).
-- **Doctor Diagnostics:** `task doctor` (validates [.cookdocs.toml](file:///home/nicholas/git/nicholaswilde/recipes/.cookdocs.toml), [cook/recipe.md.gotmpl](file:///home/nicholas/git/nicholaswilde/recipes/cook/recipe.md.gotmpl), emojis, weights, ignored ingredients, `zensical.toml`, and recipes; supports `--only` and `--strict`).
-- **Watch & Live Re-render:** `task watch` (runs `cook-docs watch` with non-destructive `--merge` enabled in `.cookdocs.toml`).
-- **Spellcheck File:** `task spellcheck-file FILE=path/to/file` (targeted spellcheck using [dictionary.txt](file:///home/nicholas/git/nicholaswilde/recipes/dictionary.txt)). When importing a recipe, always use this instead of the general `task spellcheck`.
-- **Lint Files:** `task lint` (runs `rumdl`, `yamllint`, `shuck`, and `lint:frontmatter`). Specific linters: `task rumdl`, `task yamllint`, `task lint:frontmatter` (`mdfm check docs/ cook/` and `mdfm fmt --check --files-only docs/ cook/` via `extensions` and per-glob `[[schemas]]` in [.mdfm.toml](file:///home/nicholas/git/nicholaswilde/recipes/.mdfm.toml): [.mdfm-schema.json](file:///home/nicholas/git/nicholaswilde/recipes/.mdfm-schema.json), [.mdfm-reference-schema.json](file:///home/nicholas/git/nicholaswilde/recipes/.mdfm-reference-schema.json), [.mdfm-cook-schema.json](file:///home/nicholas/git/nicholaswilde/recipes/.mdfm-cook-schema.json)).
-- **Query & Edit Frontmatter:** Use `mdfm` (`mdfm get [-l]`, `mdfm set [--diff]`, `mdfm del`, `mdfm mv`, `mdfm fmt`, `mdfm keys`, `mdfm values`, `mdfm check [--syntax-only]`) or Taskfile shortcuts (`task add-comments -- <paths>`, `task add-tag -- <tag> <paths>`, `task remove-tag -- <tag> <paths>`) instead of `yq --front-matter` or ad-hoc YAML scripts.
-- **Compile & Move Recipe:** `FILES=<path/to/cookfile> task move` (runs single-file `cook-docs` with `.cookdocs.toml` for frontmatter, `[category_tags]`, H1 `titleEmoji`, ingredient/cookware emojis, gram weights, ingredient & step cross-links, JPEG-to-WebP conversion, non-destructive merge, and `zensical.toml` nav sync, plus Pillow/PNG post-processing and spell/link checks).
-- **Link Checking Note:** DO NOT run `task linkcheck` project-wide as it is excessively slow. Only use targeted link checks when necessary.
+- **Serve / Deps:** `task docs:deps`, `task docs:update`, `task serve` (`http://127.0.0.1:8000`), `task server`.
+- **Helpers:** `task emoji-search`, `task list-ingredients`, `task sync-weights`
+  (`docs/reference/measuring.md` -> `includes/weights.yaml`), `task validate`,
+  `task validate-cook FILE="path/to/recipe.cook"`, `task doctor`, `task watch`.
+- **Spellcheck:** `task spellcheck-file FILE=path/to/file` (uses `dictionary.txt`; prefer over `task spellcheck`).
+- **Lint:** `task lint` (`rumdl`, `yamllint`, `shuck`, `lint:frontmatter`), `task rumdl`, `task yamllint`,
+  `task lint:frontmatter` (`mdfm` via `.mdfm.toml` + `.mdfm-schema.json`, `.mdfm-reference-schema.json`,
+  `.mdfm-cook-schema.json`).
+- **Frontmatter:** Use `mdfm` (`get|set|del|mv|fmt|keys|values|check`) or `task add-comments -- <paths>`,
+  `task add-tag -- <tag> <paths>`, `task remove-tag -- <tag> <paths>` (never `yq --front-matter`).
+- **Compile & Move:** `FILES=<path/to/cookfile> task move` (single-file `cook-docs` via `.cookdocs.toml` +
+  `cook/recipe.md.gotmpl` -> frontmatter, `[category_tags]`, `titleEmoji`, emojis, gram weights,
+  cross-links, WebP, merge, `zensical.toml` nav sync, Pillow/PNG, spell/link checks).
+- **Linkcheck / CI:** Never run `task linkcheck` project-wide (too slow). Debug CI via `rtk gh ... | cat`.
 
 ## Recipe Content & Formatting Guidelines
 
-- **Prose Style & Tone:** Casual, friendly, encouraging, and unambiguous. Brief anecdotes or personal context in front matter or comments are welcome.
-- **Personal Recipes:** Retain personal or family recipes without URLs (e.g., `Recipe Box`, `Tante Myrna Seccia`). Do not remove or deprecate them during cleanup or duplicate audits. Always consult [.agents/author_whitelist.txt](file:///home/nicholas/git/nicholaswilde/recipes/.agents/author_whitelist.txt).
-- **Visual Identity:** Every recipe should feature a high-quality finished dish photograph (WebP or PNG) with `loading="lazy"`. Placeholders or generated hero images are used when source photos are unavailable.
-- **Titles:** Prefix each recipe title with its corresponding emoji shortcode from [includes/emoji.yaml](file:///home/nicholas/git/nicholaswilde/recipes/includes/emoji.yaml). Always use text shortcodes (e.g. `:bread:`), never paste raw Unicode emoji characters.
-- **Ingredients:** Prefix each ingredient with its corresponding emoji shortcode from `includes/emoji.yaml`. The emoji must precede the measurement (e.g., `:bread: 1/2 cup (60 g) all-purpose flour`).
-- **Cookware:** Prefix each cookware item with its corresponding emoji shortcode from `includes/emoji.yaml`.
-- **Measurements & Gram Conversions:**
-    - Standard unit abbreviations: `Tbsp`, `tsp`, `cup`, `fl oz`, `oz`, `lbs`.
-    - Volumetric to weight conversions: Provide gram conversions in parentheses for major ingredients (e.g., `2 cups (240 g) all-purpose flour`). Reference [docs/reference/measuring.md](file:///home/nicholas/git/nicholaswilde/recipes/docs/reference/measuring.md) or the King Arthur Baking Ingredient Weight Chart.
-    - Exceptions: Omit gram conversions for small amounts (teaspoons/tablespoons) of spices, herbs, and seasonings.
-- **Instructions:** Numbered steps focusing on concise, actionable tasks.
-- **Callouts:** Use `!!! tip` for variations, suggestions, or pro-tips.
-- **Sources:** All recipes must include a `## :link: Source` section at the end of the Markdown file. If a "Pancake Princess" bake-off link is provided in the source issue, include it as an additional reference.
-- **Dietary Restrictions & Selection:** Recipes must be lacto-ovo vegetarian (no meat, poultry, fish, or seafood; dairy and eggs allowed). Rank candidates using a Bayesian average rating formula ([scripts/rank_recipes_bayesian.py](file:///home/nicholas/git/nicholaswilde/recipes/scripts/rank_recipes_bayesian.py)).
-- **Reference Charts:** Use the Grid Cards layout (`<div class="grid cards" markdown>`) with horizontal rules (`---`) separating card titles from content.
-- **Baking & Preparation Schedules:** Use Mermaid diagrams (e.g. ```` ``` mermaid \n timeline \n ... \n ``` ````) for schedules. Do NOT use `::timeline::` syntax (`neoteroi.timeline`); Zensical lacks support. In Mermaid timelines, escape colons in timestamps using `#58;` (e.g. `9#58;00 a.m. : Mix`) to avoid delimiter collision.
-- **Navigation Safety:** Any removal of entries from [zensical.toml](file:///home/nicholas/git/nicholaswilde/recipes/zensical.toml) must be confirmed by the user.
+- **Tone & Personal:** Casual prose. Keep personal/family recipes without URLs (`Recipe Box`, `Tante Myrna Seccia`);
+  check `.agents/author_whitelist.txt`.
+- **Visuals & Emojis:** Finished dish WebP/PNG (`loading="lazy"`) or placeholder/generated hero.
+  Prefix titles, ingredients (`:bread: 1/2 cup (60 g) all-purpose flour`), cookware with shortcodes from
+  [includes/emoji.yaml](includes/emoji.yaml). Always text shortcodes (`:bread:`), never raw Unicode.
+- **Measurements:** Units `Tbsp`, `tsp`, `cup`, `fl oz`, `oz`, `lbs`. Grams in `()` for major ingredients
+  from [docs/reference/measuring.md](docs/reference/measuring.md) or King Arthur chart;
+  omit grams for small spice/herb `tsp`/`Tbsp` amounts.
+- **Structure & Diet:** Numbered steps, `!!! tip` callouts, `## :link: Source` at end
+  (include Pancake Princess bake-off link if in issue). Lacto-ovo vegetarian, scratch-made
+  (avoid commercial mixes/packets/instant pudding). Rank via `scripts/rank_recipes_bayesian.py`.
+- **Substitutions:**
+    - `terasi` (shrimp paste/belacan) -> `[Vegetarian Terasi](../ingredients/vegetarian-terasi.md)`
+      (adjust relative path) in ingredients & instructions; never plain ingredient.
+    - `sambal oelek` / `sambal ulek` -> `[Sambal Oelek](../sauces-and-dressings/gravy-and-savory-sauces/sambal-oelek.md)`
+      (adjust relative path) in ingredients & instructions; never plain ingredient.
+- **Tags (`must-try` vs `favorite`):** Never add `must-try` if `favorite` exists. When asked what to try next,
+  query `must-try` excluding `favorite` (filter by category if requested).
+- **Special Blocks & Nav:** Charts use `<div class="grid cards" markdown>` + `---`. Baking schedules use Mermaid
+  `timeline` (not `::timeline::`), escaping timestamp colons as `#58;` (`9#58;00 a.m. : Mix`).
+  Confirm with user before removing entries from `zensical.toml`.
 
 ## Cooklang Authoring Guidelines
 
-Recipes are authored in `.cook` files following the Cooklang specification and project conventions:
-
-- **Metadata:** Defined at the top with `>> key: value` (`source`, `serves`, `total time`, `image`, `tags`).
-- **Inline Ingredients:** Embedded directly into the instruction steps where first used (`@ingredient{quantity%unit}`). Do NOT list ingredients separately at the top.
-- **Ignored Ingredients:** Check [cook/config/ignored_ingredients.yaml](file:///home/nicholas/git/nicholaswilde/recipes/cook/config/ignored_ingredients.yaml) before tagging an item with `@`. If listed, do not tag it as an ingredient.
-- **Cookware:** Use `#cookware{}` syntax (e.g., `#frying pan{}`).
-- **Timers & Time Ranges:** Use `~{duration%unit}`. For time ranges, place the longest duration inside the timer block and the shortest outside using `to` (e.g., `7 to ~{8%minutes}`, never `~{7-8%minutes}`).
-- **Clean Formatting:** Use standard decimals or fractions (`1.5`, `1/8`); avoid HTML entities like `&amp; 1/2`.
-- **Ounces vs. Fluid Ounces (`%oz` vs. `%fl oz`):** `cook-docs` v0.9.8+ treats `%oz` as avoirdupois weight (converting directly to grams) and `%fl oz` as volume (looking up density in `includes/weights.yaml`). Use `%fl oz` for volume-measured liquids (oils, syrups, vinegars, wine, stock, juices, spirits, coffee, extracts); reserve `%oz` for solids and weight-measured baking liquids.
-- **Validation:** Always validate `.cook` files with `task validate-cook FILE="path/to/recipe.cook"`.
+- **Metadata:** Top `>> key: value` (`source`, `serves`, `total time`, `image`, `tags`) or YAML frontmatter.
+- **Ingredients & Prep:** Inline in steps (`@ingredient{qty%unit}`), never separate list at top.
+  Group prep in name (`@pickling cucumbers sliced 1/4-inch thick{1.5%lbs}`).
+  Check [cook/config/ignored_ingredients.yaml](cook/config/ignored_ingredients.yaml) before `@`-tagging.
+- **Cookware & Timers:** `#cookware{}`; `~{duration%unit}`; ranges put max inside (`7 to ~{8%minutes}`,
+  never `~{7-8%minutes}`). Use decimals/fractions (`1.5`, `1/8`), no HTML entities (`&amp;`).
+- **Ounces:** `%oz` = avoirdupois weight -> grams; `%fl oz` = volume -> `includes/weights.yaml` lookup
+  (`%fl oz` for volume-measured liquids; `%oz` for solids/weight-measured baking liquids).
+- **Validate:** Run `task validate-cook FILE="path/to/recipe.cook"` before compiling/committing manual edits.
 
 ## Markdown & Content Tabs Style Guide
 
-For multi-serving, multi-variation, or batch recipes, use `pymdownx.tabbed` content tabs:
-
-- **Syntax & Indentation:** Use `=== "Tab Label"` syntax. All content within the tab block must be indented with **4 spaces**.
-- **Separation:** A blank line must separate the tab definition from its content, as well as successive tab blocks.
-- **Naming Conventions:** Short, descriptive Title Case labels (e.g., `"9 Inch"`, `"10 Inch"`).
-- **Header Nesting:** If a tab contains subsections, use indented H3 (`###`) or H4 (`####`) headers (indented 4 spaces).
-- **Multi-Section Alignment:** When both ingredients and instructions have variations, use separate tab blocks under `## :salt: Ingredients` and `## :pencil: Instructions` with matching tab labels.
+Use `pymdownx.tabbed` (`=== "Tab Label"`), 4-space indented content, blank line before content and between tab
+blocks, Title Case labels (`"9 Inch"`), indented H3/H4, matching labels in Ingredients & Instructions.
 
 ## Code Style Guides
 
-### General Principles
-
-- **Readability & Consistency:** Simple, readable code that matches existing codebase patterns.
-- **Documentation:** Document *why* something is done, not just *what*. Update [scripts-registry.md](file:///.agents/skills/scripts-registry.md) for any new helper or automation script in `scripts/`.
-
-### Python (Google Style Summary)
-
-- **Line Length & Indentation:** 80 characters maximum line length; 4 spaces indentation (no tabs).
-- **Naming:** `snake_case` for modules, functions, methods, and variables; `PascalCase` for classes; `ALL_CAPS_WITH_UNDERSCORES` for constants.
-- **Docstrings:** `"""triple double quotes"""` with one-line summary and `Args:`, `Returns:`, `Raises:` sections for all public modules, functions, classes, and methods.
-- **Type Annotations:** Encouraged for all public functions/APIs.
-- **Executable Scripts:** Include a `main()` function called within an `if __name__ == '__main__':` block.
-
-### JavaScript (Google Style Summary)
-
-- **Modules & Exports:** ES modules (`import`/`export`) with named exports only (no default exports). Mandatory `.js` extensions in imports.
-- **Formatting:** 2 spaces indentation; semicolons required; 80 character limit; single quotes (`'`) for string literals.
-- **Variables:** Use `const` by default, `let` if reassignment needed; `var` is forbidden.
-- **Equality:** Always use strict equality (`===` / `!==`).
-
-### HTML / CSS (Google Style Summary)
-
-- **General:** HTTPS for embedded resources; 2 spaces indentation; lowercase element names, attributes, and selectors.
-- **Quotes:** Double quotes (`""`) for HTML attribute values; single quotes (`''`) for CSS attribute selectors and properties.
-- **CSS Selectors & Units:** Meaningful kebab-case class names; avoid ID selectors and `!important`; omit units for `0` values (e.g., `margin: 0;`).
+- **General:** Simple code; comment *why*. Update `.agents/skills/scripts-registry/SKILL.md` for new `scripts/`.
+- **Python:** 80-char, 4-space, `snake_case`/`PascalCase`/`ALL_CAPS`, Google docstrings (`Args:`, `Returns:`,
+  `Raises:`), type annotations, `main()` under `if __name__ == '__main__':`.
+- **JS:** ES modules (named exports, `.js` ext), 2-space, `;`, 80-char, `'`, `const`/`let` (no `var`), `===`/`!==`.
+- **HTML / CSS:** HTTPS embeds, 2-space, lowercase, `""` HTML / `''` CSS, kebab-case, no IDs/`!important`, unitless `0`.
 
 ## Recipe Import & Issue Triage Workflow
 
 ### Recipe Import Steps
 
-1. **Find / Scrape:** Find a high-quality lacto-ovo vegetarian source with a high Bayesian rating. For OCR sources (images/PDFs), extract text using `tesseract` or `liteparse`.
-2. **Naming & Duplicates:** Use the base recipe name only. If a recipe with the same name already exists, prompt the user to choose between replacing the existing recipe or appending the author/source to the title.
-3. **Draft Cooklang:** Format as `.cook` with inline ingredients, correct unit abbreviations (`Tbsp`, `tsp`), time ranges, and ignored ingredients verified.
-4. **Hero Image:** Place corresponding image alongside the `.cook` file. Generate custom hero image if requested.
-5. **Compile & Move:** Run `FILES=<path/to/cookfile> task move` (invokes `cook-docs` via [.cookdocs.toml](file:///home/nicholas/git/nicholaswilde/recipes/.cookdocs.toml) and [cook/recipe.md.gotmpl](file:///home/nicholas/git/nicholaswilde/recipes/cook/recipe.md.gotmpl) to emit frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis from `includes/emoji.yaml`, gram weights from `includes/weights.yaml`, ingredient & step cross-links, JPEG-to-WebP conversion, non-destructive merge, and `zensical.toml` nav sync).
-6. **Review Emojis & Conversions:** If new ingredients lack emoji mappings or weights, update `includes/emoji.yaml` (`task emoji-sort`) or `docs/reference/measuring.md` (`task sync-weights`) and re-run `cook-docs <path/to/cookfile>`.
-7. **Verify Build:** Run `task validate` and `zensical build` to ensure error-free compilation.
+1. **Find / Scrape:** Prefer `rtk uv run scripts/import_recipe_workflow.py <URL_or_issue> [category]` or
+   `import_pdf_workflow.py`. For OCR/images/unscrapable sites, run `lit parse` inside `ctx_execute`.
+2. **Naming & Duplicates:** Base recipe name only; if duplicate exists, ask user to replace or append author/source.
+3. **Draft & Validate:** Draft `.cook`; validate with `task validate-cook`.
+4. **Hero Image & Applied Kitchen:**
+    - Issue `Hero Image` checkbox (`- [X]`/`- [x] Generate hero image`): generate custom hero image when checked;
+      skip AI image when unchecked unless requested.
+    - `Applied Kitchen` source: add `applied-kitchen` tag; when imported from issue image, always generate
+      custom hero image instead of reusing issue image.
+5. **Compile & Move:** `FILES=<path/to/cookfile> task move` (or `import_manual_recipe.py` / `import_recipe_workflow.py`).
+6. **Emojis, Weights & Build:** Only on error/warning, update `includes/emoji.yaml` (`check_recipe_emojis.py --fix` /
+   `task emoji-sort`) or `docs/reference/measuring.md` (`task sync-weights`), re-run `cook-docs`,
+   verify `task validate` + `zensical build`.
+7. **Token Discipline:** Never read `zensical.toml`, `includes/emoji.yaml`, `includes/weights.yaml`, or
+   `dictionary.txt` whole into context; let `cook-docs`/`check_recipe_emojis.py` handle or query via
+   `ctx_execute`/`rtk rg`.
 
 ### Issue Triage
 
-- **Duplicate:** Label as `duplicate` with a link to existing `.cook` file.
-- **New Recipe:** Label as `new recipe` when valid.
-- **Enhancement:** Label as `enhancement` for general improvements, charts, or reference guides.
-- **Commit Closing:** GitHub issues only close automatically when commits containing `Fixes #<number>` are pushed to remote repository.
+- Labels: `duplicate` (link existing `.cook`), `new recipe`, `enhancement`.
+  Issues auto-close only when commits with `Fixes #<number>` are pushed to remote.
