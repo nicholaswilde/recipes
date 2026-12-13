@@ -21,6 +21,7 @@ Home = "index.md"
 
 [[project.nav]]
 Beverages = [
+  { "Blueberry Lemonade" = "beverages/blueberry-lemonade.md" },
   { "Champagne Punch" = "beverages/champagne-punch.md" },
   { "Citron Chaud" = "beverages/citron-chaud.md" },
   { "Cooked Eggnog" = "beverages/cooked-eggnog.md" },
