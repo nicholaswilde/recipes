@@ -277,6 +277,51 @@ class TestImportRecipeWorkflow(unittest.TestCase):
         self.assertFalse(any(cmd[0] == "typos" for cmd in cmds))
         mock_exit.assert_not_called()
 
+    @patch("subprocess.run")
+    @patch("sys.exit")
+    def test_image_issue_routes_to_manual_scaffold(self, mock_exit, mock_run):
+        import_recipe_workflow = _load_module()
+
+        def run_side_effect(cmd, *args, **kwargs):
+            res = MagicMock()
+            res.returncode = 0
+            res.stderr = ""
+            if "gh" in cmd:
+                res.stdout = (
+                    '{"title": "[Recipe]: Cream Cheese Spritz Cookies", '
+                    '"body": "![img](https://github.com/user-attachments/'
+                    'assets/abc-123)\\n- [x] Generate hero image", '
+                    '"labels": []}'
+                )
+            else:
+                res.stdout = "Scaffolded draft: cook/cookies-and-bars/test.cook"
+            return res
+
+        mock_run.side_effect = run_side_effect
+
+        test_argv = [
+            "scripts/import_recipe_workflow.py",
+            "1514",
+            "cookies-and-bars",
+        ]
+        with patch.object(sys, "argv", test_argv):
+            import_recipe_workflow.main()
+
+        cmds = [call.args[0] for call in mock_run.call_args_list]
+        self.assertIn(
+            [
+                "uv",
+                "run",
+                "scripts/import_manual_recipe.py",
+                "--from-issue",
+                "1514",
+                "-c",
+                "cookies-and-bars",
+            ],
+            cmds,
+        )
+        mock_exit.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -239,6 +239,84 @@ class TestRecipeImportHelpers(unittest.TestCase):
             [],
         )
 
+    @patch("subprocess.run")
+    def test_fetch_issue_metadata_image_issue_no_false_youtube_id(
+        self, mock_run
+    ):
+        helpers = _load_helpers()
+        payload = {
+            "title": "[Recipe]: Cream Cheese Spritz Cookies",
+            "body": (
+                "### Recipe Name\n\nCream Cheese Spritz Cookies\n\n"
+                "### Recipe Image\n\n"
+                '<img src="https://github.com/user-attachments/assets/'
+                '29f5b5b3-a43e-4de2-b796-e88cce7f6bb3" />\n\n'
+                "Ingredients, All-purpose flour, and tablespoons.\n"
+                "-----------\n"
+                "- [x] Generate hero image\n"
+            ),
+            "labels": [{"name": "new recipe"}],
+        }
+        mock_run.return_value = MagicMock(
+            stdout=json.dumps(payload), returncode=0
+        )
+
+        meta = helpers.fetch_issue_metadata(1514)
+        self.assertIsNone(meta["recipe_url"])
+        self.assertNotIn("body", meta)
+        self.assertEqual(
+            meta["attachments"],
+            [
+                "https://github.com/user-attachments/assets/"
+                "29f5b5b3-a43e-4de2-b796-e88cce7f6bb3"
+            ],
+        )
+        self.assertTrue(meta["hero_image_requested"])
+
+    @patch("subprocess.run")
+    def test_fetch_issue_metadata_include_body_and_extractors(self, mock_run):
+        helpers = _load_helpers()
+        body = (
+            "### Recipe Name\n\nApple / Cider Tart\n\n"
+            "### Source URL (Optional)\n\nOXO Test Kitchen\n\n"
+            "### Transcription / Notes (Optional)\n\n_No response_\n"
+        )
+        payload = {
+            "title": "[Recipe]: Fallback Title",
+            "body": body,
+            "labels": [],
+        }
+        mock_run.return_value = MagicMock(
+            stdout=json.dumps(payload), returncode=0
+        )
+
+        meta = helpers.fetch_issue_metadata(77, include_body=True)
+        self.assertEqual(meta["body"], body)
+        self.assertEqual(
+            helpers.extract_issue_section(
+                body, r"Source URL(?:\s*\(Optional\))?"
+            ),
+            "OXO Test Kitchen",
+        )
+        self.assertEqual(
+            helpers.extract_issue_section(
+                body, r"Transcription / Notes(?:\s*\(Optional\))?"
+            ),
+            "",
+        )
+        self.assertEqual(
+            helpers.extract_recipe_name_from_issue(
+                payload["title"], body, "77"
+            ),
+            "Apple - Cider Tart",
+        )
+        self.assertEqual(
+            helpers.extract_recipe_name_from_issue(
+                "[Recipe]: Lemon Bars?", "", "77"
+            ),
+            "Lemon Bars",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -20,9 +20,16 @@ Import manual, image, PDF, or unscrapable-site recipes (e.g. Serious Eats) via s
 
 ## Protocol
 
-1. **Extract & Draft:**
-    - Image/PDF: extract text via `lit parse` (`liteparse` skill) in `ctx_execute`.
-    - Draft `.cook` file (YAML frontmatter + inline ingredients).
+1. **Extract & Draft (or Scaffold via Taskfile):**
+    - Image issue scaffold (downloads attachments, runs `lit parse`, writes `.cook` draft with frontmatter + notes/OCR):
+
+        ```bash
+        task import-manual -- --from-issue <issue_number> -c <category> [--edit]
+        ```
+
+    - Or manually: extract text via `lit parse` (`liteparse` skill) in `ctx_execute` and draft `.cook` file
+      (YAML frontmatter + inline ingredients).
+
     - Check issue `Hero Image` checkbox (`- [X]` / `- [x] Generate hero image`):
         - **Checked:** Generate hero image via `generate-hero-image` (`generate_image`);
           do NOT reuse issue/source image.
@@ -31,13 +38,15 @@ Import manual, image, PDF, or unscrapable-site recipes (e.g. Serious Eats) via s
 2. **Run Single-Pass Orchestrator:**
 
     ```bash
+    task import-manual -- <cook_file> [-i <image_path>] [-c <category>] [-n <issue_number>] [--commit]
+    # or directly:
     rtk uv run scripts/import_manual_recipe.py <cook_file> [-i <image_path>] [-c <category>] [-n <issue_number>] [--commit]
     ```
 
    *Example:*
 
     ```bash
-    rtk uv run scripts/import_manual_recipe.py "Rolls.cook" -i "rolls.jpg" -c breads --commit
+    task import-manual -- "Rolls.cook" -i "rolls.jpg" -c breads --commit
     ```
 
 3. **Auto Pipeline (No Extra Validation Needed Unless Error):**

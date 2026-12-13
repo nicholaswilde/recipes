@@ -246,6 +246,31 @@ def import_single(
             pancake_princess_url = meta.get("pancake_princess_url")
             is_applied_kitchen = bool(meta.get("is_applied_kitchen"))
         if not extracted_url:
+            attachments = meta.get("attachments") if meta else None
+            if attachments:
+                manual_cmd = [
+                    "uv",
+                    "run",
+                    "scripts/import_manual_recipe.py",
+                    "--from-issue",
+                    issue_num,
+                ]
+                if category:
+                    manual_cmd.extend(["-c", category])
+                if not quiet:
+                    print(
+                        "\n--- Routing image issue to "
+                        "import_manual_recipe.py --from-issue ---"
+                    )
+                res = run_command(manual_cmd, quiet=quiet)
+                if res.returncode != 0:
+                    return (
+                        False,
+                        f"Manual scaffold failed for issue #{issue_num}",
+                    )
+                if not quiet and res.stdout:
+                    print(res.stdout.rstrip())
+                return True, f"scaffolded:issue#{issue_num}"
             msg = (
                 "No external recipe URL or YouTube ID found in "
                 f"issue #{issue_num}"

@@ -45,11 +45,85 @@ _TERASI_MD_RE = re.compile(
 _SAMBAL_MD_RE = re.compile(r"\bsambal\s+(?:oelek|ulek)\b", re.IGNORECASE)
 
 
-def fetch_issue_metadata(issue_number: str | int) -> dict | None:
+_YOUTUBE_ID_RE = re.compile(
+    r"(?<![A-Za-z0-9_-])([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])"
+)
+_NON_YT_TOKEN_RE = re.compile(
+    r"[A-Za-z][a-z]*(?:-[a-z]+)*|[A-Z]+(?:-[A-Z]+)*|[-_\d]+"
+)
+
+
+def _extract_youtube_id(body: str) -> str | None:
+    """Extract a bare 11-char YouTube video ID from issue body text."""
+    stripped = re.sub(r"https?://\S+|<[^>]+>", " ", body)
+    for match in _YOUTUBE_ID_RE.finditer(stripped):
+        token = match.group(1)
+        if _NON_YT_TOKEN_RE.fullmatch(token):
+            continue
+        return token
+    return None
+
+
+def extract_issue_section(body: str, heading_pattern: str) -> str:
+    """Extract content under a Markdown H3 section in a GitHub issue body.
+
+    Args:
+        body: Raw issue body Markdown.
+        heading_pattern: Regex matching the H3 heading text.
+
+    Returns:
+        Trimmed section body, or empty string if missing or '_No response_'.
+    """
+    pat = re.compile(
+        rf"^###\s+{heading_pattern}\s*$\n(.*?)(?=^###\s+|\Z)",
+        re.IGNORECASE | re.MULTILINE | re.DOTALL,
+    )
+    match = pat.search(body or "")
+    if not match:
+        return ""
+    content = match.group(1).strip()
+    if content == "_No response_":
+        return ""
+    return content
+
+
+def extract_recipe_name_from_issue(
+    title: str, body: str, issue_str: str
+) -> str:
+    """Derive a sanitized recipe filename stem from issue body or title.
+
+    Args:
+        title: GitHub issue title.
+        body: GitHub issue body.
+        issue_str: Issue number string used as fallback.
+
+    Returns:
+        Sanitized recipe name suitable for a `.cook` filename.
+    """
+    section = extract_issue_section(body, r"Recipe Name")
+    raw_name = ""
+    for line in section.splitlines():
+        if line.strip():
+            raw_name = line.strip()
+            break
+    if not raw_name:
+        raw_name = re.sub(
+            r"^\[?Recipe\]?\s*:?\s*", "", title or "", flags=re.IGNORECASE
+        ).strip()
+    sanitized = raw_name.replace("/", "-")
+    sanitized = re.sub(r'[:*?"<>|\\]', "", sanitized)
+    sanitized = re.sub(r"\s+", " ", sanitized).strip()
+    return sanitized or f"Issue {issue_str} Recipe"
+
+
+def fetch_issue_metadata(
+    issue_number: str | int, *, include_body: bool = False
+) -> dict | None:
     """Fetch and parse GitHub issue metadata in a single gh CLI call.
 
     Args:
         issue_number: Issue number (with or without leading '#').
+        include_body: Include raw issue body in returned dict when True.
 
     Returns:
         Compact dict with extracted URLs, flags, and labels, or None on error.
@@ -86,9 +160,7 @@ def fetch_issue_metadata(issue_number: str | int) -> dict | None:
     elif pp_urls:
         recipe_url = pp_urls[0]
     else:
-        yt_match = re.search(r"\b([A-Za-z0-9_-]{11})\b", body)
-        if yt_match:
-            recipe_url = yt_match.group(1)
+        recipe_url = _extract_youtube_id(body)
 
     pancake_princess_url = (
         pp_urls[0] if pp_urls and pp_urls[0] != recipe_url else None
@@ -105,7 +177,7 @@ def fetch_issue_metadata(issue_number: str | int) -> dict | None:
         if isinstance(lbl, dict) and lbl.get("name")
     ]
 
-    return {
+    meta = {
         "issue": issue_str,
         "title": title,
         "recipe_url": recipe_url,
@@ -115,6 +187,9 @@ def fetch_issue_metadata(issue_number: str | int) -> dict | None:
         "is_applied_kitchen": is_applied,
         "labels": labels,
     }
+    if include_body:
+        meta["body"] = body
+    return meta
 
 
 def _ensure_yaml_tag(frontmatter: str, tag: str) -> tuple[str, bool]:
