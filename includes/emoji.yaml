@@ -232,6 +232,7 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
+        - ripe banana
         - Honeycrisp or Pink Lady apple, sliced
         - apple cider
         - seedless raspberry jam
@@ -1016,6 +1017,7 @@ emoji:
         - raw unpasteurized honey
         - pancake syrup
     - hot_pepper:
+        - mandarin oranges
         - hot pepper
         - diced green chiles
         - fresh cracked black pepper
@@ -1227,6 +1229,7 @@ emoji:
     - pie:
         - brioche tart
     - pineapple:
+        - fresh pineapple
         - pineapple chunks
         - crushed pineapple
     - pizza:
@@ -1365,6 +1368,7 @@ emoji:
     - taco:
         - chipotle breakfast tacos
     - takeout_box:
+        - citrus honey dressing
         - champagne vinegar
         - ume plum vinegar
         - soy sauce powder
