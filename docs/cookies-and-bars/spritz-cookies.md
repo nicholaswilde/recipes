@@ -3,6 +3,7 @@ comments: true
 tags:
   - cookie
   - dessert
+  - holiday
 hero: assets/images/spritz-cookies.webp
 total time: 18 minutes
 cook time: 8 minutes
