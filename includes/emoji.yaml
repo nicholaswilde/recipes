@@ -102,6 +102,7 @@ emoji:
         - cups
         - goblet
     - gear:
+        - juicer
         - spice grinder or mortar and pestle
         - colander
         - spice grinder
@@ -588,6 +589,7 @@ emoji:
     - canned_food:
         - black beans
     - carrot:
+        - yellow beets
         - vegetable oil, (for frying)
         - salt for veggies
         - carrot
@@ -951,6 +953,7 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - fennel
         - Italian spices
         - whole cloves
         - whole allspice berries
@@ -1224,6 +1227,7 @@ emoji:
     - pie:
         - brioche tart
     - pineapple:
+        - pineapple chunks
         - crushed pineapple
     - pizza:
         - artisan no-knead pizza crust

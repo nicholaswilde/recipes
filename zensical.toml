@@ -34,6 +34,7 @@ Beverages = [
   { "Hot Chocolate" = "beverages/hot-chocolate.md" },
   { "Iced Chai Latte" = "beverages/iced-chai-latte.md" },
   { "Iced Hibiscus Tea" = "beverages/iced-hibiscus-tea.md" },
+  { "Liquid Sunshine Pressed Juice" = "beverages/liquid-sunshine-pressed-juice.md" },
   { "Oat Milk" = "beverages/oat-milk.md" },
   { "Old Irish Coffee" = "beverages/old-irish-coffee.md" },
   { "Olde Tyme Lemonade" = "beverages/olde-tyme-lemonade.md" },
