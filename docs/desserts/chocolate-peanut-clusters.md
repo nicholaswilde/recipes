@@ -3,6 +3,7 @@ comments: true
 tags:
   - dessert
   - holiday
+  - recipe-box
 hero: assets/images/chocolate-peanut-clusters.webp
 ---
 
