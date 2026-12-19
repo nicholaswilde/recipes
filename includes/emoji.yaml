@@ -232,10 +232,6 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
-        - freshly
-        - sliced
-        - Chopped flat-leaf parsley ((for garnish, optional))
-        - dried broad egg noodles ((see notes 2 and 3))
         - ripe banana
         - Honeycrisp or Pink Lady apple, sliced
         - apple cider
@@ -336,7 +332,6 @@ emoji:
         - sliced avocado
         - diced avocado
     - baby_bottle:
-        - extra
         - filtered water
         - rose water
         - ghee or oil for deep frying
@@ -864,7 +859,6 @@ emoji:
         - flour tortillas
         - fat-free flour tortillas
     - flower_playing_cards:
-        - all
         - vanilla extract
         - pure vanilla extract
         - vanilla
@@ -873,7 +867,6 @@ emoji:
     - four_leaf_clover:
         - irish soda bread
     - garlic:
-        - minced
         - garlic salt
         - granulated garlic
         - garlic (minced)
@@ -961,6 +954,7 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - chopped flat-leaf parsley
         - fennel
         - Italian spices
         - whole cloves
@@ -1330,6 +1324,7 @@ emoji:
     - shell:
         - conchas (mexican pan dulce)
     - spaghetti:
+        - dried broad egg noodles
         - pasta
         - dried lasagna noodles (broken into bite-size pieces)
         - "no boil lasagna noodles"
