@@ -16,6 +16,7 @@ import sys
 import re
 import os
 import argparse
+import html as html_lib
 import json
 import shutil
 import subprocess
@@ -50,6 +51,60 @@ COMMON_UNITS = {
     "sprig", "sprigs", "piece", "pieces", "large", "medium", "small", "handful", "handfuls",
     "stick", "sticks"
 }
+
+UNIT_NORMALIZATION = {
+    "tablespoon": "Tbsp",
+    "tablespoons": "Tbsp",
+    "tbsp": "Tbsp",
+    "teaspoon": "tsp",
+    "teaspoons": "tsp",
+    "ounce": "oz",
+    "ounces": "oz",
+    "pound": "lb",
+    "pounds": "lbs",
+}
+
+_COOKLANG_TAG_RE = re.compile(r"@[^{]+\{[^}]*\}|#[^{]+\{[^}]*\}|~\{[^}]*\}")
+
+
+def clean_html_text(text):
+    if not text:
+        return ""
+    cleaned = html_lib.unescape(str(text))
+    cleaned = re.sub(r"</?[a-zA-Z][^>]*>", "", cleaned)
+    cleaned = html_lib.unescape(cleaned)
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
+def _split_trailing_notes(text):
+    text = re.sub(r"\(\(([^()]+)\)\)", r"(\1)", text).strip()
+    notes = []
+    while True:
+        m = re.search(r"\s*\(([^()]+)\)\s*$", text)
+        if not m:
+            break
+        notes.insert(0, m.group(1).strip())
+        text = text[:m.start()].rstrip()
+    return text.rstrip(",").strip(), "; ".join(notes)
+
+
+def _replace_outside_tags(text, pattern, repl, count=0, flags=re.IGNORECASE):
+    protected = [m.span() for m in _COOKLANG_TAG_RE.finditer(text)]
+    parts = []
+    last = 0
+    replaced = 0
+    for m in re.finditer(pattern, text, flags):
+        if count and replaced >= count:
+            break
+        start, end = m.span()
+        if any(start < p_end and end > p_start for p_start, p_end in protected):
+            continue
+        parts.append(text[last:start])
+        parts.append(repl(m) if callable(repl) else repl)
+        last = end
+        replaced += 1
+    parts.append(text[last:])
+    return "".join(parts)
 
 COMMON_COOKWARE_KEYWORDS = [
     "bowl", "mixing bowl", "pan", "baking pan", "baking sheet", "saucepan", "pot",
@@ -134,7 +189,8 @@ def parse_ingredient(ing_line):
     except Exception:
         pass
         
-    ing_line_clean = ing_line.strip()
+    ing_line_clean = clean_html_text(ing_line)
+    ing_line_clean = re.sub(r"\(\(([^()]+)\)\)", r"(\1)", ing_line_clean)
     for ignored in ignored_ingredients:
         if ing_line_clean.lower() == ignored.lower():
             return ing_line_clean
@@ -145,16 +201,23 @@ def parse_ingredient(ing_line):
         unit = m_attached.group(2).lower()
         remaining = ing_line_clean[len(m_attached.group(0)):].strip()
         name = re.sub(r'^(?:of\s+)', '', remaining).strip()
+        name, notes = _split_trailing_notes(name)
         for ignored in ignored_ingredients:
             if name.lower() == ignored.lower():
                 return ing_line_clean
-        return f"@{name}{{{qty}%{unit}}}"
+        notes_part = f" ({notes})" if notes else ""
+        return f"@{name}{{{qty}%{unit}}}{notes_part}"
 
     qty_regex = r'^(\d+\s+\d+/\d+|\d+\s*[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]|\d+/\d+|\d+\.\d+|\d+|[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])'
     qty_match = re.match(qty_regex, ing_line_clean)
     
     if not qty_match:
-        return f"@{ing_line_clean}{{}}"
+        name, notes = _split_trailing_notes(ing_line_clean)
+        for ignored in ignored_ingredients:
+            if name.lower() == ignored.lower():
+                return ing_line_clean
+        notes_part = f" ({notes})" if notes else ""
+        return f"@{name}{{}}{notes_part}"
         
     qty_raw = qty_match.group(1)
     remaining = ing_line_clean[len(qty_raw):].strip()
@@ -168,24 +231,16 @@ def parse_ingredient(ing_line):
     unit = ""
     ing_name_words = words
     if first_word in COMMON_UNITS:
-        unit = first_word
+        unit = UNIT_NORMALIZATION.get(first_word, first_word)
         ing_name_words = words[1:]
         if ing_name_words and re.match(r'^\(\d+(?:g|oz|ml)\)$', ing_name_words[0], re.I):
-            unit = f"{first_word} {ing_name_words[0]}"
+            unit = f"{unit} {ing_name_words[0]}"
             ing_name_words = ing_name_words[1:]
         
     if ing_name_words and ing_name_words[0].lower() == "of":
         ing_name_words = ing_name_words[1:]
         
-    name = " ".join(ing_name_words).strip()
-    
-    notes = ""
-    m_notes = re.search(r'\(([^)]+)\)$', name)
-    if m_notes:
-        notes = m_notes.group(1).strip()
-        name = name[:m_notes.start()].strip()
-        
-    name = name.rstrip(',').strip()
+    name, notes = _split_trailing_notes(" ".join(ing_name_words))
     
     for ignored in ignored_ingredients:
         if name.lower() == ignored.lower():
@@ -198,19 +253,21 @@ def parse_ingredient(ing_line):
 
 def format_time_range(text):
     pattern_range = r'(\d+)\s*(?:-|to)\s*(\d+)\s*(minutes|minute|hours|hour|seconds|second|secs|sec)'
-    m_range = re.search(pattern_range, text, re.IGNORECASE)
-    if m_range:
-        num1, num2, unit = m_range.groups()
-        replacement = f"{num1} to ~{{{num2}%{unit}}}"
-        return re.sub(pattern_range, replacement, text, flags=re.IGNORECASE)
-        
-    pattern_single = r'(about|approx|approximately)\s*(\d+)\s*(minutes|minute|hours|hour|seconds|second|secs|sec)'
-    m_single = re.search(pattern_single, text, re.IGNORECASE)
-    if m_single:
-        prefix, num, unit = m_single.groups()
-        replacement = f"{prefix} ~{{{num}%{unit}}}"
-        return re.sub(pattern_single, replacement, text, flags=re.IGNORECASE)
-        
+    text = re.sub(
+        pattern_range,
+        lambda m: f"{m.group(1)} to ~{{{m.group(2)}%{m.group(3)}}}",
+        text,
+        flags=re.IGNORECASE,
+    )
+
+    pattern_single = r'\b(for|about(?:\s+another)?|approx(?:imately)?)\s+(\d+)\s*(minutes?|hours?|seconds?|secs?)\b'
+    text = _replace_outside_tags(
+        text,
+        pattern_single,
+        lambda m: f"{m.group(1)} ~{{{m.group(2)}%{m.group(3)}}}",
+        flags=re.IGNORECASE,
+    )
+
     return text
 
 def resolve_category(category_name):
@@ -425,7 +482,7 @@ def parse_instructions(instructions_data):
                     steps.append(item.get("text") or item.get("name") or "")
                 elif "text" in item:
                     steps.append(item.get("text") or "")
-    return [s.strip() for s in steps if s.strip()]
+    return [clean_html_text(s) for s in steps if clean_html_text(s)]
 
 def extract_wprm_recipe(html):
     soup = BeautifulSoup(html, "html.parser")
@@ -435,7 +492,7 @@ def extract_wprm_recipe(html):
         
     recipe = {}
     name_el = recipe_container.find(class_="wprm-recipe-name")
-    recipe["name"] = name_el.get_text(strip=True) if name_el else "Unknown Recipe"
+    recipe["name"] = clean_html_text(name_el.get_text(strip=True)) if name_el else "Unknown Recipe"
     
     servings_el = recipe_container.find(class_="wprm-recipe-servings")
     recipe["servings"] = servings_el.get_text(strip=True) if servings_el else ""
@@ -466,9 +523,9 @@ def extract_wprm_recipe(html):
         name = name_el.get_text(strip=True) if name_el else ""
         notes = notes_el.get_text(strip=True) if notes_el else ""
         
-        full_ing = f"{amount} {unit} {name}".replace("  ", " ").strip()
+        full_ing = clean_html_text(f"{amount} {unit} {name}")
         if notes:
-            full_ing += f" ({notes})"
+            full_ing += f" ({clean_html_text(notes)})"
         ingredients.append(full_ing)
     recipe["ingredients"] = ingredients
     
@@ -477,7 +534,9 @@ def extract_wprm_recipe(html):
     for inst in inst_elements:
         text_el = inst.find(class_="wprm-recipe-instruction-text")
         text = text_el.get_text(strip=True) if text_el else inst.get_text(strip=True)
-        instructions.append(text)
+        text = clean_html_text(text)
+        if text:
+            instructions.append(text)
     recipe["instructions"] = instructions
     
     return recipe
@@ -495,7 +554,7 @@ def extract_recipe_scrapers(html, url, supported_only=True):
 
     recipe = {}
     try:
-        recipe["name"] = scraper.title() or "Unknown Recipe"
+        recipe["name"] = clean_html_text(scraper.title()) or "Unknown Recipe"
     except Exception:
         recipe["name"] = "Unknown Recipe"
 
@@ -538,7 +597,9 @@ def extract_recipe_scrapers(html, url, supported_only=True):
         ingredients = scraper.ingredients() or []
         if isinstance(ingredients, str):
             ingredients = [ingredients]
-        recipe["ingredients"] = [i.strip() for i in ingredients if i and i.strip()]
+        recipe["ingredients"] = [
+            clean_html_text(i) for i in ingredients if clean_html_text(i)
+        ]
     except Exception:
         recipe["ingredients"] = []
 
@@ -547,7 +608,9 @@ def extract_recipe_scrapers(html, url, supported_only=True):
         if not instructions and hasattr(scraper, "instructions"):
             raw_inst = scraper.instructions() or ""
             instructions = [s.strip() for s in raw_inst.split("\n") if s.strip()]
-        recipe["instructions"] = [s.strip() for s in instructions if s and s.strip()]
+        recipe["instructions"] = [
+            clean_html_text(s) for s in instructions if clean_html_text(s)
+        ]
     except Exception:
         recipe["instructions"] = []
 
@@ -568,7 +631,7 @@ def parse_json_ld_recipe_data(recipe_json, source_url):
     if not recipe_json:
         return None
     recipe_data = {}
-    recipe_data["name"] = recipe_json.get("name") or "Unknown Recipe"
+    recipe_data["name"] = clean_html_text(recipe_json.get("name")) or "Unknown Recipe"
 
     yield_val = recipe_json.get("recipeYield")
     if isinstance(yield_val, list) and yield_val:
@@ -603,7 +666,11 @@ def parse_json_ld_recipe_data(recipe_json, source_url):
     else:
         recipe_data["image_url"] = ""
 
-    recipe_data["ingredients"] = recipe_json.get("recipeIngredient") or []
+    recipe_data["ingredients"] = [
+        clean_html_text(i)
+        for i in (recipe_json.get("recipeIngredient") or [])
+        if clean_html_text(i)
+    ]
     recipe_data["instructions"] = parse_instructions(recipe_json.get("recipeInstructions"))
 
     category_json = recipe_json.get("recipeCategory")
@@ -661,8 +728,7 @@ def download_image(url, output_path):
 def tag_cookware(step_text):
     keywords = sorted(COMMON_COOKWARE_KEYWORDS, key=len, reverse=True)
     for kw in keywords:
-        pattern = rf'(?<![#@])\b{re.escape(kw)}\b'
-        step_text = re.sub(pattern, f"#{kw}{{}}", step_text, flags=re.IGNORECASE)
+        step_text = _replace_outside_tags(step_text, rf'\b{re.escape(kw)}\b', f"#{kw}{{}}")
     return step_text
 
 def compile_cooklang(recipe_data, source_url):
@@ -690,41 +756,65 @@ def compile_cooklang(recipe_data, source_url):
     lines.append("---")
     lines.append("")
     
+    cleaned_steps = [
+        clean_html_text(s)
+        for s in recipe_data.get("instructions", [])
+        if clean_html_text(s)
+    ]
     # Check if instructions already have inlined ingredients
-    has_inline_ingredients = any("@" in step for step in recipe_data.get("instructions", []))
+    has_inline_ingredients = any("@" in step for step in cleaned_steps)
     if not has_inline_ingredients:
-        parsed_ingredients = []
-        raw_ing_names = []
+        parsed_items = []
         for ing in recipe_data.get("ingredients", []):
             parsed = parse_ingredient(ing)
-            parsed_ingredients.append(parsed)
-            # Extract name from @name{...} format to tag in steps
-            m_name = re.match(r'^@([^{]+)\{', parsed)
-            if m_name:
-                raw_ing_names.append(m_name.group(1))
-                
-        for parsed in parsed_ingredients:
-            lines.append(parsed)
-            
-        lines.append("")
-        
-        # Instruction steps
-        # Sort names by length descending to replace longest names first
-        raw_ing_names = sorted(list(set(raw_ing_names)), key=len, reverse=True)
-        
-        for step in recipe_data.get("instructions", []):
+            m_tag = re.match(r'^(@([^{]+)\{[^}]*\})(?:\s*\((.+)\))?$', parsed)
+            if not m_tag:
+                continue
+            parsed_items.append({
+                "name": m_tag.group(2),
+                "tag": m_tag.group(1),
+                "notes": (m_tag.group(3) or "").strip(),
+                "full": parsed,
+                "used": False,
+            })
+
+        # Sort items by name length descending to match longest names first
+        sorted_items = sorted(parsed_items, key=lambda x: len(x["name"]), reverse=True)
+
+        compiled_steps = []
+        for step in cleaned_steps:
             step_clean = format_time_range(step)
             step_clean = tag_cookware(step_clean)
-            
-            # Tag ingredients in steps
-            for ing_name in raw_ing_names:
-                pattern = rf'(?<![#@])\b{re.escape(ing_name)}\b'
-                step_clean = re.sub(pattern, f"@{ing_name}", step_clean, flags=re.IGNORECASE)
-                
+
+            for item in sorted_items:
+                if item["used"]:
+                    continue
+                notes = item["notes"]
+                if notes and notes.lower() not in step_clean.lower():
+                    replacement = f"{item['tag']} ({notes})"
+                else:
+                    replacement = item["tag"]
+                new_step = _replace_outside_tags(
+                    step_clean,
+                    rf'\b{re.escape(item["name"])}\b',
+                    replacement,
+                    count=1,
+                )
+                if new_step != step_clean:
+                    step_clean = new_step
+                    item["used"] = True
+
+            compiled_steps.append(step_clean)
+
+        unmatched = [item["full"] for item in parsed_items if not item["used"]]
+        if unmatched:
+            compiled_steps.insert(0, f"Gather and measure: {', '.join(unmatched)}.")
+
+        for step_clean in compiled_steps:
             lines.append(step_clean)
             lines.append("")
     else:
-        for step in recipe_data.get("instructions", []):
+        for step in cleaned_steps:
             lines.append(step)
             lines.append("")
         
