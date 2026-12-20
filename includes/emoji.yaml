@@ -151,6 +151,7 @@ emoji:
         - pastry
         - pastry brush
     - shallow_pan_of_food:
+        - cast iron skillet
         - large stockpot
         - large cast-iron skillet
         - serving platter
@@ -885,6 +886,7 @@ emoji:
         - garlic powder
         - garlic clove
     - glass_of_milk:
+        - vegan sour cream
         - unsweetened plant milk
         - half and half
         - unsweetened plain almond milk
@@ -956,6 +958,7 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - chopped chives
         - chopped flat-leaf parsley
         - fennel
         - Italian spices
@@ -1261,6 +1264,7 @@ emoji:
     - rainbow:
         - veggie rainbow wrap
     - ramen:
+        - dry noodles
         - cool & spicy noodle salad
     - red_apple:
         - apple cake
