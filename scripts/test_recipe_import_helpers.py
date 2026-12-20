@@ -317,6 +317,97 @@ class TestRecipeImportHelpers(unittest.TestCase):
             "Lemon Bars",
         )
 
+    def test_normalize_cook_cashew_cream_and_self_skip(self):
+        helpers = _load_helpers()
+        cook_path = os.path.join(self.test_dir, "Tomato Soup.cook")
+        with open(cook_path, "w", encoding="utf-8") as f:
+            f.write("Top with @cashew cream{1/2%cup}.\n")
+
+        changes = helpers.normalize_cook_file(cook_path)
+        self.assertEqual(changes, ["cashew cream->cashew crema"])
+        with open(cook_path, "r", encoding="utf-8") as f:
+            self.assertIn("@cashew crema{1/2%cup}", f.read())
+
+        # Idempotent on second call
+        self.assertEqual(helpers.normalize_cook_file(cook_path), [])
+
+        self_cashew = os.path.join(self.test_dir, "Cashew Crema.cook")
+        with open(self_cashew, "w", encoding="utf-8") as f:
+            f.write("Alias for @cashew cream{1/2%cup}.\n")
+        self.assertEqual(helpers.normalize_cook_file(self_cashew), [])
+
+    def test_postprocess_markdown_cashew_cream_and_inline_skip(self):
+        helpers = _load_helpers()
+        soup_dir = os.path.join(self.test_dir, "docs", "soups-and-stews")
+        main_dir = os.path.join(self.test_dir, "docs", "main")
+        self_dir = os.path.join(
+            self.test_dir,
+            "docs",
+            "sauces-and-dressings",
+            "dips-and-spreads",
+        )
+        os.makedirs(soup_dir, exist_ok=True)
+        os.makedirs(main_dir, exist_ok=True)
+        os.makedirs(self_dir, exist_ok=True)
+
+        soup_md = os.path.join(soup_dir, "soup.md")
+        with open(soup_md, "w", encoding="utf-8") as f:
+            f.write(
+                "---\n"
+                "tags:\n"
+                "  - soup\n"
+                "---\n\n"
+                "# Soup\n\n"
+                "Puree in a blender and top with cashew cream.\n"
+            )
+
+        inline_md = os.path.join(main_dir, "stroganoff.md")
+        with open(inline_md, "w", encoding="utf-8") as f:
+            f.write(
+                "---\n"
+                "tags:\n"
+                "  - main\n"
+                "---\n\n"
+                "# Stroganoff\n\n"
+                "Blend raw cashews in a blender to make cashew cream.\n"
+            )
+
+        self_md = os.path.join(self_dir, "cashew-crema.md")
+        with open(self_md, "w", encoding="utf-8") as f:
+            f.write(
+                "---\n"
+                "tags:\n"
+                "  - dip\n"
+                "---\n\n"
+                "# Cashew Crema\n\n"
+                "If the cashew cream is grainy, strain it.\n"
+            )
+
+        orig_cwd = os.getcwd()
+        try:
+            os.chdir(self.test_dir)
+            rel_soup = os.path.relpath(soup_md, self.test_dir)
+            changes = helpers.postprocess_markdown(rel_soup)
+            self.assertEqual(changes, ["link:cashew-crema"])
+            with open(rel_soup, "r", encoding="utf-8") as f:
+                self.assertIn(
+                    "[Cashew Crema]"
+                    "(../sauces-and-dressings/dips-and-spreads/"
+                    "cashew-crema.md)",
+                    f.read(),
+                )
+            self.assertEqual(helpers.postprocess_markdown(rel_soup), [])
+
+            rel_inline = os.path.relpath(inline_md, self.test_dir)
+            self.assertEqual(helpers.postprocess_markdown(rel_inline), [])
+            with open(rel_inline, "r", encoding="utf-8") as f:
+                self.assertNotIn("cashew-crema.md", f.read())
+
+            rel_self = os.path.relpath(self_md, self.test_dir)
+            self.assertEqual(helpers.postprocess_markdown(rel_self), [])
+        finally:
+            os.chdir(orig_cwd)
+
 
 if __name__ == "__main__":
     unittest.main()

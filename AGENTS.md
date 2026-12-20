@@ -145,6 +145,9 @@ Stack: [Taskfile.yaml](Taskfile.yaml), [ci.yaml](.github/workflows/ci.yaml), Doc
       (adjust relative path) in ingredients & instructions; never plain ingredient.
     - `sambal oelek` / `sambal ulek` -> `[Sambal Oelek](../sauces-and-dressings/gravy-and-savory-sauces/sambal-oelek.md)`
       (adjust relative path) in ingredients & instructions; never plain ingredient.
+    - `cashew cream` (alias for `Cashew Crema`) -> `[Cashew Crema](../sauces-and-dressings/dips-and-spreads/cashew-crema.md)`
+      (adjust relative path) in ingredients & instructions when used as a standalone ingredient/topping
+      (skip when recipe makes cashew cream inline).
 - **Tags (`must-try` vs `favorite`):** Never add `must-try` if `favorite` exists. When asked what to try next,
   query `must-try` excluding `favorite` (filter by category if requested).
 - **Special Blocks & Nav:** Charts use `<div class="grid cards" markdown>` + `---`. Baking schedules use Mermaid

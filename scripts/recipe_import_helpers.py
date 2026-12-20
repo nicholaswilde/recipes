@@ -23,6 +23,9 @@ VEGETARIAN_TERASI_DOC = "docs/ingredients/vegetarian-terasi.md"
 SAMBAL_OELEK_DOC = (
     "docs/sauces-and-dressings/gravy-and-savory-sauces/sambal-oelek.md"
 )
+CASHEW_CREMA_DOC = (
+    "docs/sauces-and-dressings/dips-and-spreads/cashew-crema.md"
+)
 
 _PROTECTED_SPAN_RE = re.compile(
     r"```[\s\S]*?```"
@@ -43,6 +46,12 @@ _TERASI_MD_RE = re.compile(
     re.IGNORECASE,
 )
 _SAMBAL_MD_RE = re.compile(r"\bsambal\s+(?:oelek|ulek)\b", re.IGNORECASE)
+_CASHEW_CREAM_COOK_RE = re.compile(r"@cashew\s+cream\{", re.IGNORECASE)
+_CASHEW_CREAM_MD_RE = re.compile(r"\bcashew\s+cre(?:am|ma)\b", re.IGNORECASE)
+_INLINE_CASHEW_CREAM_NUT_RE = re.compile(r"\bcashews\b", re.IGNORECASE)
+_INLINE_CASHEW_CREAM_TOOL_RE = re.compile(
+    r"\b(?:blender|food\s+processor)\b", re.IGNORECASE
+)
 
 
 _YOUTUBE_ID_RE = re.compile(
@@ -268,6 +277,12 @@ def normalize_cook_file(
             text = updated
             changes.append("sambal ulek->sambal oelek")
 
+    if base != "cashew crema.cook":
+        updated = _CASHEW_CREAM_COOK_RE.sub("@cashew crema{", text)
+        if updated != text:
+            text = updated
+            changes.append("cashew cream->cashew crema")
+
     applied = is_applied_kitchen or bool(
         re.search(
             r"^(?:>>\s*)?source\s*:.*applied\s+kitchen",
@@ -424,6 +439,21 @@ def postprocess_markdown(
         if new_body != body:
             body = new_body
             changes.append("link:sambal-oelek")
+
+    makes_inline_cashew_cream = bool(
+        _INLINE_CASHEW_CREAM_NUT_RE.search(body)
+        and _INLINE_CASHEW_CREAM_TOOL_RE.search(body)
+    )
+    if not norm.endswith("cashew-crema.md") and not makes_inline_cashew_cream:
+        rel_cashew = os.path.relpath(CASHEW_CREMA_DOC, md_dir).replace(
+            os.sep, "/"
+        )
+        new_body = _replace_outside_links(
+            body, _CASHEW_CREAM_MD_RE, f"[Cashew Crema]({rel_cashew})"
+        )
+        if new_body != body:
+            body = new_body
+            changes.append("link:cashew-crema")
 
     if pancake_princess_url and pancake_princess_url not in body:
         body = _inject_pancake_princess_source(body, pancake_princess_url)

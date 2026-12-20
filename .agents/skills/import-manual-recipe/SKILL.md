@@ -15,7 +15,7 @@ Import manual, image, PDF, or unscrapable-site recipes (e.g. Serious Eats) via s
   into context; let `import_manual_recipe.py` / `cook-docs` handle them.
 - Fetch issue metadata in one `ctx_execute` call (`uv run scripts/recipe_import_helpers.py --issue <num>`);
   run `lit parse` inside `ctx_execute` and print only extracted recipe text.
-- `applied-kitchen` tagging, `terasi` / `sambal oelek` link substitutions, and Pancake Princess source links
+- `applied-kitchen` tagging, `terasi` / `sambal oelek` / `cashew cream` link substitutions, and Pancake Princess source links
   are applied automatically by `import_manual_recipe.py`.
 
 ## Protocol

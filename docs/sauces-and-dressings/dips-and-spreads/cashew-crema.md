@@ -1,52 +1,66 @@
 ---
 comments: true
-tags:
-  - sauce
-  - the-gracias-madre-cookbook
+cook time: 15 minutes
 hero: assets/images/cashew-crema.webp
+prep time: 5 minutes
+servings: 1 cup
+source: The Gracias Madre Cookbook
+tags:
+  - dip
+  - sauce
+  - spread
+  - the-gracias-madre-cookbook
+total time: 20 minutes
 ---
 
-# :rice: Cashew Crema
+# :chestnut: Cashew Crema
 
 ![Cashew Crema][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 1 cup | 0 minutes |
+| 1 cup | 20 minutes |
 
 ## :salt: Ingredients
+
+- :chestnut: 1/4 to 1/2 cup (57 g) raw cashews
+- :chestnut: 1/4 tsp (2 g) baking soda
+- :tangerine: 2 tbsp (28 g) lemon juice
+- :salt: 1/2 tsp salt
+- :droplet: 1/2 cup (114 g) water
 
 !!! tip
 
     Use the lesser amount for the texture of light coconut milk and the greater amount to resemble full-fat coconut
     milk
 
-- :chestnut: 0.25 to 0.5 cup (57 g) raw cashews
-- :lemon: 2 Tbsp lemon juice
-- :salt: 0.5 tsp salt
-- :droplet: 0.5 cup (113 g) water
-
 ## :cooking: Cookware
 
-- 1 high-speed blender
+- :shallow_pan_of_food: 1 small saucepan
+- :wastebasket: 1 fine-mesh strainer
+- :gear: 1 food processor
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Soak raw cashews for 2 hours or up to 12 hours.
+Place raw cashews and baking soda in a small saucepan and cover with water by about 2 inches. Bring to a boil over high
+heat, then reduce heat to maintain a gentle boil and cook for 10 to 15 minutes, until the cashews are very tender.
 
 ### Step 2
 
-Drain and rinse the cashews under cold water until the water runs clear.
+Drain the cashews in a fine-mesh strainer and rinse thoroughly under cool water to remove any residual baking soda.
 
 ### Step 3
 
-Transfer the cashews to a high-speed blender and add the lemon juice, salt, and 1/2 cup water.
+Transfer the cashews to a food processor along with the lemon juice and salt (plus 1 to 2 Tbsp of the water if needed to
+get the mixture moving). Process until a thick, completely smooth paste forms, about 1 to 2 minutes, scraping down the
+sides of the bowl as needed.
 
 ### Step 4
 
-Blend until smooth and creamy.
+With the food processor running, slowly pour in the remaining water and process until smooth and creamy, about 1 minute,
+scraping down the sides as needed.
 
 ### Step 5
 

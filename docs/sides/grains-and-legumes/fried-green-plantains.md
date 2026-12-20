@@ -47,7 +47,8 @@ minutes per side. Drain on a paper towel- lined plate.
 
 ### Step 5
 
-Season with salt to taste and serve with refried beans, cashew cream, or chilero hot sauce for dipping.
+Season with salt to taste and serve with refried beans,
+[cashew cream](../../sauces-and-dressings/dips-and-spreads/cashew-crema.md), or chilero hot sauce for dipping.
 
 ## :link: Source
 

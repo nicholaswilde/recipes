@@ -17,7 +17,7 @@ Import recipe from URL or GitHub issue.
 - Fetch GitHub issue metadata in one `ctx_execute` call:
   `uv run scripts/recipe_import_helpers.py --issue <num>` (returns `recipe_url`, `pancake_princess_url`,
   `attachments`, `hero_image_requested`, `is_applied_kitchen`, `labels`).
-- `applied-kitchen` tagging, `terasi` / `sambal oelek` link substitutions, and Pancake Princess source links
+- `applied-kitchen` tagging, `terasi` / `sambal oelek` / `cashew cream` link substitutions, and Pancake Princess source links
   are applied automatically by `import_recipe_workflow.py` and `import_manual_recipe.py`.
 - Run `lit parse` inside `ctx_execute` and print only extracted recipe text.
 - For scrapable URLs/issues/YouTube, prefer single-command `rtk uv run scripts/import_recipe_workflow.py`

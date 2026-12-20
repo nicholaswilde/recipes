@@ -28,7 +28,7 @@ hero: assets/images/carrot-ginger-soup.webp
 - :garlic: 3 cloves garlic
 - 4 cups [Vegetable Broth](../ingredients/vegetable-broth.md)
 - :apple: 1 Tbsp (18 g) apple cider vinegar
-- :chestnut: some cashew cream or sour cream
+- :chestnut: some [cashew cream](../sauces-and-dressings/dips-and-spreads/cashew-crema.md) or sour cream
 - :seedling: some pumpkin seeds
 - :seedling: some hemp seeds
 - :herb: some fresh parsley
@@ -70,8 +70,9 @@ increase speed to create a creamy soup.
 
 ### Step 7
 
-To serve, pour the soup into bowls and garnish with desired toppings: cashew cream or sour cream, pumpkin seeds, hemp
-seeds or fresh parsley (chopped).
+To serve, pour the soup into bowls and garnish with desired toppings:
+[cashew cream](../sauces-and-dressings/dips-and-spreads/cashew-crema.md) or sour cream, pumpkin seeds, hemp seeds or
+fresh parsley (chopped).
 
 ## :link: Source
 
