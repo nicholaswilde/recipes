@@ -446,6 +446,7 @@ emoji:
     - blue_circle:
         - blueberry [ricotta](../ingredients/ricotta.md) breakfast cake
     - bread:
+        - lupini flour
         - rice flour
         - all-purpose flour (maida)
         - whole wheat flour
@@ -884,6 +885,7 @@ emoji:
         - garlic powder
         - garlic clove
     - glass_of_milk:
+        - unsweetened plant milk
         - half and half
         - unsweetened plain almond milk
         - yogurt (curd)
@@ -1113,6 +1115,7 @@ emoji:
     - jack_o_lantern:
         - pumpkin coffee cake
     - leafy_green:
+        - finely chopped fresh spinach
         - fresh okra
         - romaine lettuce
         - marinated artichoke hearts
@@ -1155,6 +1158,7 @@ emoji:
     - monkey_face:
         - gilligan monkey bread
     - mushroom:
+        - finely diced mushrooms
         - cremini mushrooms (trimmed and quartered)
         - dried sliced shiitake mushrooms
         - button mushrooms
@@ -1269,6 +1273,7 @@ emoji:
     - sake:
         - red wine vinaigrette
     - salt:
+        - kala namak
         - smoked sea salt
         - ground white pepper
         - celery salt
