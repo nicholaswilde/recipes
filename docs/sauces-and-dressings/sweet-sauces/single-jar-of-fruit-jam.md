@@ -17,7 +17,7 @@ hero: assets/images/single-jar-of-fruit-jam.webp
 
 ## :salt: Ingredients
 
-- 2 cup (256 g) fruit
+- : strawberry: 2 cup (256 g) fruit
 - :candy: 0.75 cup (117 g) sugar
 - :tangerine: 1 Tbsp (14 g) lemon juice
 
