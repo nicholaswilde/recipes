@@ -4,6 +4,7 @@ tags:
   - bar
   - cookie
   - dessert
+  - favorite
 hero: assets/images/gingerbread-people.webp
 ---
 
