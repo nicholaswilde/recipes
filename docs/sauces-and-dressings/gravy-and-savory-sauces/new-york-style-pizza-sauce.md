@@ -1,62 +1,73 @@
 ---
 comments: true
+cook time: 1 hour 5 minutes
+hero: assets/images/new-york-style-pizza-sauce.webp
+prep time: 5 minutes
+servings: 6
+source: https://stateofdinner.com/new-york-style-pizza-sauce/
 tags:
   - italian
   - sauce
-hero: assets/images/new-york-style-pizza-sauce.webp
+  - vegetarian
+total time: 1 hour 10 minutes
 ---
 
-# :tomato: New York-Style Pizza Sauce
+# :takeout_box: New York-Style Pizza Sauce
 
-![New York-Style Pizza Sauce](../../assets/images/new-york-style-pizza-sauce.webp){ loading=lazy }
+![New York-Style Pizza Sauce][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 1.05 hours |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 6 | 1 hour 10 minutes |
 
 ## :salt: Ingredients
 
-- :glass_of_milk: 1 28-oz can tomatoes
-- :olive: 1 Tbsp (12 g) olive oil
-- :butter: 1 Tbsp butter
+- :olive: 1 tbsp (13 g) olive oil
+- :butter: 1 tbsp (14 g) [butter](../../ingredients/butter/butter.md)
 - :garlic: 2 cloves garlic
-- :herb: 1 tsp oregano
-- :hot_pepper: 1 pinch pepper flakes
-- :salt: 1 large pinch salt
-- :seedling: 1 medium yellow onion
-- :herb: 2 sprigs basil
-- :candy: 1 tsp (3 g) sugar
+- :herb: 1.5 tsp dried oregano
+- :hot_pepper: 1/8 tsp crushed red pepper
+- :salt: 1.5 tsp kosher salt
+- :tomato: 14 oz (397 g) whole peeled tomatoes
+- :tomato: 6 oz (170 g) [tomato paste](../../ingredients/tomato-paste.md)
+- :seedling: 1/4 cup yellow onion
+- :herb: 2 tbsp fresh basil
+- :candy: 1 tsp granulated sugar
 
 ## :cooking: Cookware
 
-- 1 food mill
-- 1 food processor
-- 1 medium saucepan
+- :shallow_pan_of_food: 1 medium saucepan
+- :gear: 1 immersion blender
+- :gear: 1 food processor
+- :package: 1 airtight container
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Process tomatoes and their juice through food mill, pulse in food processor until puréed, or purée with immersion
-blender. Purée should not be completely smooth, but should have no chunks larger than 1/16th of an inch. Set tomatoes
-aside.
+Heat olive oil and [butter](../../ingredients/butter/butter.md) in a medium saucepan over medium-low heat.
 
 ### Step 2
 
-Combine olive oil and butter in medium saucepan and heat over medium-low heat until butter is melted. Add garlic,
-oregano, pepper flakes, and large pinch salt and cook, stirring frequently, until fragrant but not browned, about 3
-minutes.
+Add minced garlic (about 2 tsp), dried oregano, crushed red pepper, and kosher salt. Cook, stirring frequently, until
+fragrant, 2 to 3 minutes.
 
 ### Step 3
 
-Add tomatoes, yellow onion halves, basil sprigs, and sugar.
+Add whole peeled tomatoes, [tomato paste](../../ingredients/tomato-paste.md), finely minced yellow onion, chopped fresh
+basil, and granulated sugar. Purée using an immersion blender (or food processor) until smooth.
 
 ### Step 4
 
-Bring to a simmer, reduce heat to lowest setting (bubbles should barely be breaking the surface), and cook, stirring
-occasionally, until reduced by half, about 1 hour. Discard onions and basil stems. Season to taste with salt. Allow to
-cool and store in covered container in the refrigerator for up to 2 weeks.
+Return the sauce to the stove over medium heat. Once it begins to simmer, reduce the heat to the lowest setting so the
+sauce barely bubbles, and cook for 1 hour until thickened to desired consistency. Taste and adjust salt if needed.
+
+### Step 5
+
+Use immediately, or cool and store refrigerated in an airtight container for up to 2 weeks.
 
 ## :link: Source
 
-- <https://www.seriouseats.com/new-york-style-pizza-sauce>
+- <https://stateofdinner.com/new-york-style-pizza-sauce/>
+
+[1]: <../../assets/images/new-york-style-pizza-sauce.webp>
