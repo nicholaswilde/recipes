@@ -1,80 +1,72 @@
 ---
 comments: true
+cook time: 5 minutes
+hero: assets/images/hollandaise.webp
+prep time: 5 minutes
+servings: 4
+source: https://natashaskitchen.com/hollandaise-sauce/
 tags:
   - french
   - mother-sauce
-hero: assets/images/hollandaise.webp
+  - sauce
+  - vegetarian
+total time: 10 minutes
 ---
 
-# :egg: Hollandaise
+# :takeout_box: Hollandaise
 
-![Hollandaise](../../assets/images/hollandaise.webp){ loading=lazy }
+![Hollandaise][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 15 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 4 | 10 minutes |
 
 ## :salt: Ingredients
 
-- :butter: 0.5 cup butter
-- :egg: 3 large egg yolks
-- :lemon: 1 Tbsp lemon juice
-- :salt: 0.13 tsp salt
-- :hot_pepper: 1 dash cayenne pepper
-- :herb: some parsley
+- :egg: 2 large egg yolks
+- :droplet: 2 tbsp lukewarm water
+- :tangerine: 2 tsp (9 g) fresh lemon juice
+- :seedling: 1/2 tsp [Dijon mustard](../dijon-mustard.md)
+- :butter: 8 tbsp (113 g) [unsalted butter](../../ingredients/butter/butter.md)
+- :salt: 1/4 tsp fine sea salt
+- :hot_pepper: 1/8 tsp cayenne pepper
 
 ## :cooking: Cookware
 
-- 1 medium saucepan
+- :shallow_pan_of_food: 1 small saucepan
+- :bowl_with_spoon: 1 whisk
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Gather the ingredients.
+Add egg yolks, lukewarm water, fresh lemon juice, and [Dijon mustard](../dijon-mustard.md) to a non-reactive small
+saucepan and whisk until well combined.
 
 ### Step 2
 
-Melt the butter in a saucepan until it is hot and foaming, but do not let it brown. Keep it warm.
+Cut [unsalted butter](../../ingredients/butter/butter.md) into small pieces and add to the egg mixture.
 
 ### Step 3
 
-Place a medium saucepan or bottom of a double boiler pan with about an inch of hot water over low heat and bring it to a
-simmer.
+Place the saucepan over low to medium-low heat and whisk constantly. As the butter melts, the mixture becomes slightly
+frothy. If the butter begins to sizzle or the eggs start to clump, lift the pan off the heat and keep whisking. Cook for
+about 3 minutes, until smooth, slightly thickened, and coating the back of a spoon (a line drawn with a finger should
+stay clear).
 
 ### Step 4
 
-In a stainless steel bowl or top pan of a double boiler, vigorously whisk the egg yolks with the lemon juice until the
-mixture is thickened.
+Remove from the heat immediately and whisk in fine sea salt and cayenne pepper, adjusting to taste. Serve right away or
+cover to keep warm.
 
 ### Step 5
 
-Place the bowl or pan over the simmering water and continue whisking.
-
-### Step 6
-
-Drizzle the melted butter into the egg yolk mixture in a slow, steady stream while whisking. Continue whisking until the
-sauce has thickened. Take care not to let the bowl or top pan sit in the simmering water or you'll end up with scrambled
-eggs. And don't let the sauce get too hot or it could break. If it does start to look curdled, try whisking in a small
-amount of boiling water a half-teaspoon at a time.
-
-### Step 7
-
-Remove the sauce from the heat and whisk in the salt and cayenne pepper or hot pepper sauce.
-
-### Step 8
-
-The sauce is best served immediately, but if it must be held, place the bowl in a pan with hot water or put it in the
-top of a double boiler over hot water. Keep it on very low heat. Too long or too hot and the sauce will break.
-
-### Step 9
-
-If the sauce becomes too thick on standing, whisk in a small amount of hot water to thin it.
-
-### Step 10
-
-Top with finely chopped parsley and enjoy.
+Note: Use a non-reactive saucepan (stainless steel, enamel, or nonstick — avoid cast iron or unlined aluminum) so the
+lemon juice does not give the sauce a metallic taste. If the sauce thickens too much on standing, whisk in 1 tsp warm
+water to loosen. Makes about 3/4 cup (4 servings, about 3 Tbsp each).
 
 ## :link: Source
 
-- <https://www.thespruceeats.com/classic-hollandaise-sauce-recipe-4122491>
+- <https://natashaskitchen.com/hollandaise-sauce/>
+
+[1]: <../../assets/images/hollandaise.webp>
