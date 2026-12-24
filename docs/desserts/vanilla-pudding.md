@@ -1,65 +1,69 @@
 ---
+comments: true
+cook time: 10 minutes
+hero: assets/images/vanilla-pudding.webp
+prep time: 25 minutes
+servings: 4
+source: https://celebratingsweets.com/homemade-vanilla-pudding/
 tags:
   - dessert
-comments: true
-hero: assets/images/vanilla-pudding.webp
+total time: 35 minutes
 ---
 
-# :icecream: Vanilla Pudding
+# :custard: Vanilla Pudding
 
-![Vanilla Pudding](../assets/images/vanilla-pudding.webp){ loading=lazy }
+![Vanilla Pudding][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 4.17 hours |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 4 | 35 minutes |
 
 ## :salt: Ingredients
 
-- :candy: 0.5 cup (78 g) sugar
-- :chestnut: 3 Tbsp (21 g) cornstarch
-- :salt: 0.25 tsp salt
-- :glass_of_milk: 2.25 cup (511 g) whole milk
+- :candy: 1/3 cup granulated sugar
+- :chestnut: 3 tbsp (21 g) cornstarch
+- :salt: 1/8 tsp salt
+- :glass_of_milk: 2.25 cups (511 g) whole milk
 - :egg: 2 large egg yolks
-- :butter: 2 Tbsp butter
-- :flower_playing_cards: 1.5 tsp vanilla
-- :apple: some fresh berries (optional)
-- :hot_pepper: some [vanilla wafers][1] (optional)
+- :butter: 1 tbsp (14 g) [unsalted butter](../ingredients/butter/butter.md)
+- :flower_playing_cards: 1.5 tsp (7 g) [vanilla extract](../ingredients/extracts/vanilla-extract.md)
 
 ## :cooking: Cookware
 
-- :shallow_pan_of_food: 1 heavy-bottomed medium saucepan
-- 1 heat-proof container
+- :shallow_pan_of_food: 1 medium saucepan
+- :bowl_with_spoon: 1 large bowl
 - :package: 1 plastic wrap
-- 1 serving bowls (optional)
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Mix the sugar, cornstarch, and salt together in a heavy-bottomed medium saucepan. Whisk in the whole milk and egg yolks.
+In a medium saucepan whisk together granulated sugar, cornstarch, salt, whole milk, and egg yolks. Cook over medium-low
+heat, whisking occasionally (every minute or two), until the mixture is bubbling all throughout, 7 to 8 minutes. Once
+bubbling, continue cooking for 1 to 2 minutes, whisking once or twice, but not too vigorously (this can break down the
+binding properties). At this point the pudding should be thickened but still pourable; it will thicken more as it cools.
+
+!!! tip
+
+    Feel free to swap up to 1/2 cup of the whole milk for half-and-half for a richer pudding.
 
 ### Step 2
 
-Heat over medium, whisking constantly until the mixture thickens and bubbles, which takes about 5 to 8 minutes. Once
-thickened, continue to cook for an additional 1 to 2 minutes all while still whisking constantly.
+Remove from heat and whisk in [unsalted butter](../ingredients/butter/butter.md) and
+[vanilla extract](../ingredients/extracts/vanilla-extract.md).
+
+!!! tip
+
+    To remove any lumps, place a fine-mesh strainer over a large heatproof bowl and pour the mixture through the
+    strainer. Skip this step if the pudding is smooth.
 
 ### Step 3
 
-Remove from the heat and whisk in the butter and vanilla. Pour into a heat-proof container and press a layer of plastic
-wrap to the top of the pudding, making sure the plastic wrap makes contact with all of it in order to prevent a film
-forming as it cools.
-
-### Step 4
-
-Chill in the fridge for 4 hours, or overnight.
-
-### Step 5
-
-Before serving, stir the pudding well. Transfer to serving bowls (optional), if desired. Top with toppings of your
-choice. I always like serving it with fresh berries (optional) and [vanilla wafers][1] (optional)!
+Transfer the pudding into a large bowl or individual serving bowls. Cool until lukewarm, then cover with plastic wrap
+pressed directly onto the surface. Refrigerate for several hours or until chilled.
 
 ## :link: Source
 
-- <https://therecipecritic.com/homemade-vanilla-pudding/>
+- <https://celebratingsweets.com/homemade-vanilla-pudding/>
 
-[1]: <../cookies-and-bars/vanilla-wafers.md>
+[1]: <../assets/images/vanilla-pudding.webp>
