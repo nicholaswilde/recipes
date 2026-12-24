@@ -1,49 +1,63 @@
 ---
 comments: true
+hero: assets/images/oil-free-hummus.webp
+prep time: 10 minutes
+servings: 6
+source: https://www.forksoverknives.com/recipes/vegan-salads-sides/healthy-homemade-hummus/
 tags:
-  - nutrition-studies
+  - dip
+  - forks-over-knives
   - oil-free
   - sauce
-hero: assets/images/oil-free-hummus.webp
+  - spread
+  - vegan
+total time: 10 minutes
 ---
 
-# :falafel: Oil-Free Hummus
+# :olive: Oil-Free Hummus
 
 ![Oil-Free Hummus][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 10 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 6 | 10 minutes |
 
 ## :salt: Ingredients
 
-- :falafel: 3 cups [chickpeas][2]
-- :lemon: 6 Tbsp lemon juice
-- :garlic: 6 tsp garlic
-- :herb: 1 tsp cumin
-- :hotdog: 2.5 tsp Dijon mustard
-- :salt: some salt
-- :salt: some pepper
-- :droplet: some water
+- :beans: 2 15-oz cans [chickpeas](../../ingredients/chickpeas.md)
+- :garlic: 3 cloves garlic
+- :tangerine: 1 lemon lemon juice
+- :chestnut: 2 tsp ground cumin
+- :takeout_box: 2 tsp liquid aminos
+- :stew: 1/4 cup water or vegetable broth
 
 ## :cooking: Cookware
 
-- 1 food processor
+- :gear: 1 food processor
+- :gear: 1 blender
 
 ## :pencil: Instructions
 
 ### Step 1
 
-In a food processor, blend cooked [chickpeas][2], lemon juice, garlic, 3 to 4 tsp chili powder{4%tsp}, cumin, Dijon
-mustard, salt and pepper to taste to a creamy, smooth consistency.
+In a food processor or blender, combine [chickpeas](../../ingredients/chickpeas.md) (rinsed and drained), garlic, lemon
+juice (freshly squeezed), ground cumin, liquid aminos (such as Bragg Liquid Aminos or low-sodium soy sauce), and water
+or vegetable broth.
 
 ### Step 2
 
-Add water if needed.
+Blend until smooth and thick like a paste, scraping down the sides and adding a splash more water or vegetable broth if
+needed to reach desired consistency.
+
+### Step 3
+
+Note: Serves 4 to 6 (about 2 cups total; 1/4 cup per serving). Optional add-ins to blend in: 2 Tbsp toasted sesame
+seeds, 1 seeded and chopped fresh jalapeño, 1 roasted and chopped red bell pepper, 1 cup dark or Kalamata olives, 1
+bunch fresh mint, 1 cup fresh spinach, or 1 cup cooked eggplant.
 
 ## :link: Source
 
-- <https://nutritionstudies.org/recipes/appetizer/oil-free-hummus-spread/>
+- <https://www.forksoverknives.com/recipes/vegan-salads-sides/healthy-homemade-hummus/>
 
 [1]: <../../assets/images/oil-free-hummus.webp>
 [2]: <../../ingredients/chickpeas.md>
