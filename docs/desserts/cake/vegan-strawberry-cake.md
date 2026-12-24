@@ -3,81 +3,111 @@ comments: true
 tags:
   - cake
   - dessert
+  - nora-cooks
+  - strawberry
   - vegan
 hero: assets/images/vegan-strawberry-cake.webp
+cook time: 35 minutes
+prep time: 40 minutes
+total time: 1 hour 15 minutes
+servings: 16
+source: https://www.noracooks.com/vegan-strawberry-cake/
 ---
 
 # :cake: Vegan Strawberry Cake
 
-![Vegan Strawberry Cake](../../assets/images/vegan-strawberry-cake.webp){ loading=lazy }
+![Vegan Strawberry Cake][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 40 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 16 | 1 hour 15 minutes |
 
 ## :salt: Ingredients
 
-- :strawberry: 1 cup (167 g) fresh strawberries
-- :olive: 0.25 cup (50 g) vegetable oil
-- :candy: 0.67 cup (105 g) sugar
-- :flower_playing_cards: 1 tsp vanilla
-- :bread: 1.5 cup (180 g) all-purpose flour
-- :chestnut: 2 tsp baking powder
-- :salt: 0.5 tsp salt
-- :strawberry: some [vegan strawberry frosting][1]
-- some [vanilla frosting][3]
-- some [chocolate ganache][2]
+- :strawberry: 1 lb (454 g) fresh strawberries
+- :glass_of_milk: 1.25 cups soy milk
+- :apple: 2 tsp apple cider vinegar
+- :butter: 1/2 cup vegan butter
+- :droplet: 1/2 cup canola oil
+- :candy: 1.5 cups granulated sugar
+- :flower_playing_cards: 1 tbsp (14 g) [vanilla extract](../../ingredients/extracts/vanilla-extract.md)
+- :art: 1/2 tsp pink food coloring
+- :bread: 3 cups cake flour
+- :chestnut: 1 tbsp (12 g) [baking powder](../../ingredients/baking-powder.md)
+- :salt: 1/2 tsp salt
+- :strawberry: [vegan strawberry frosting](../../ingredients/frosting/vegan-strawberry-frosting.md)
 
 ## :cooking: Cookware
 
-- 1 baking dish
-- 1 parchment paper
-- 1 large mixing bowl
+- :gear: 1 food processor
+- :bowl_with_spoon: 1 small pot
+- :shallow_pan_of_food: 1 8-inch round cake pans
+- :page_facing_up: 1 parchment paper
+- :gear: 1 stand mixer
+- :bowl_with_spoon: 1 medium bowl
+- :wastebasket: 1 cooling rack
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Preheat oven to 350°F (176°C) and line a baking dish with parchment paper. This recipe will make one 8x8-inch square,
-one 9-inch circle, or two 6-inch rounds (adjust if altering batch size).
+Rinse and hull fresh strawberries, then puree in a food processor or blender. Pour into a small pot and simmer for 25 to
+30 minutes, stirring occasionally, until reduced to about 1/2 cup (save any extra for serving). Allow to cool for
+several minutes before adding to the batter.
 
 ### Step 2
 
-Make strawberry purée by blending fresh strawberries (160 g) until smooth.
+Preheat the oven to 350°F. Line the bottoms of two 8-inch round cake pans with parchment paper circles and lightly
+spray with oil.
 
 ### Step 3
 
-To a large mixing bowl, add strawberry purée, vegetable oil, sugar, and vanilla. Whisk to combine.
+Make vegan buttermilk by stirring together soy milk and apple cider vinegar. Set aside.
 
 ### Step 4
 
-Add all-purpose flour, baking powder, and salt to the wet ingredients and mix until fully incorporated with no lumps
-remaining. The texture should be thick, like cornbread batter.
+In a stand mixer fitted with the whisk attachment (or a large bowl with an electric hand mixer), cream softened vegan
+butter, canola oil (or other neutral oil), and granulated sugar until creamy. Mix in
+[vanilla extract](../../ingredients/extracts/vanilla-extract.md) and pink food coloring (optional).
 
 ### Step 5
 
-Pour the batter into your prepared baking dish, spread into an even layer, and bake on the center rack for 25 to 30
-minutes, or until a toothpick inserted in the center comes out clean. The center of the cake should be firm but springy
-when touched and the edges slightly golden brown.
+In a medium bowl, whisk together cake flour (or all-purpose flour), [baking powder](../../ingredients/baking-powder.md),
+and salt.
 
 ### Step 6
 
-Let your cake cool in the pan for 10 minutes before carefully turning it out onto a cooling rack.
+With the mixer on low speed, alternate adding the flour mixture and vegan buttermilk to the butter mixture, mixing just
+until combined after each addition.
 
 ### Step 7
 
-Once your cake is completely cool, you can top it with [vegan strawberry frosting][1], vanilla frosting, or a
-[chocolate ganache][2]!
+Add the cooled reduced strawberry puree and mix on low speed until combined, scraping down the sides and bottom of the
+bowl as needed.
 
 ### Step 8
 
-Best enjoyed the first day but will last, covered, at room temperature up to 3 days. Freeze up to 1 month (then thaw at
-room temperature).
+Divide the batter evenly between the prepared pans and bake for 30 to 35 minutes, until the edges are golden brown, the
+surface looks and feels set, and a toothpick inserted in the center comes out mostly clean with no wet batter.
+
+### Step 9
+
+Allow the cakes to cool in the pans for 15 minutes, then carefully invert onto a cooling rack to cool completely before
+frosting.
+
+### Step 10
+
+Once completely cooled, frost with [vegan strawberry frosting](../../ingredients/frosting/vegan-strawberry-frosting.md)
+and garnish with additional fresh strawberries if desired.
+
+### Step 11
+
+Note: Cake flour gives the fluffiest crumb, though all-purpose or gluten-free all-purpose flour works; any plant-based
+milk may replace soy milk. Can also bake in a 9x13-inch pan for 40 to 45 minutes, or as cupcakes (2/3 full) for 20 to 25
+minutes. Keeps covered at room temperature for up to 4 days, or freezes well.
 
 ## :link: Source
 
-- <https://minimalistbaker.com/vegan-strawberry-cake-gf/>
+- <https://www.noracooks.com/vegan-strawberry-cake/>
 
-[1]: <../../ingredients/frosting/vegan-strawberry-frosting.md>
-[2]: <../../ingredients/frosting/chocolate-ganache-glaze-or-frosting.md>
-[3]: <../../ingredients/frosting/classic-vanilla-buttercream-frosting.md>
+[1]: <../../assets/images/vegan-strawberry-cake.webp>
