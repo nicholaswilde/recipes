@@ -498,6 +498,7 @@ Desserts = [
   { "Oma's Spekkoek" = "desserts/cake/omas-spekkoek.md" },
   { "One-Bowl Buttermilk Birthday Cake with Cream Cheese Frosting" = "desserts/cake/one-bowl-buttermilk-birthday-cake-with-cream-cheese-frosting.md" },
   { "Pampered Chef Cannoli" = "desserts/pampered-chef-cannoli.md" },
+  { "Pastel de Nata" = "desserts/tarts/pastel-de-nata.md" },
   { "Peanut Brittle" = "desserts/peanut-brittle.md" },
   { "Peanut Butter Cream Pie" = "desserts/pie/peanut-butter-cream-pie.md" },
   { "Peanut Butter Cups" = "desserts/peanut-butter-cups.md" },
