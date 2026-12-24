@@ -553,6 +553,7 @@ Desserts = [
   { "Toffee Crackers" = "desserts/toffee-crackers.md" },
   { "Tofu Mousse" = "desserts/tofu-mousse.md" },
   { "Tollhouse Pie" = "desserts/pie/tollhouse-pie.md" },
+  { "Traditional Figgy Pudding (Christmas Pudding)" = "desserts/traditional-figgy-pudding-(christmas-pudding).md" },
   { "Treacle Tart" = "desserts/tarts/treacle-tart.md" },
   { "Tres Leches Cake with Berries" = "desserts/cake/tres-leches-cake-with-berries.md" },
   { "Triple Layer Chocolate Mints" = "desserts/triple-layer-chocolate-mints.md" },
