@@ -1,111 +1,85 @@
 ---
 comments: true
+hero: assets/images/peanut-butter-cups.webp
+prep time: 15 minutes
+servings: 30
+source: https://www.recipetineats.com/homemade-reeses-peanut-butter-cups/
 tags:
-  - cooks-illustrated
+  - candy
   - copycat
   - dessert
-hero: assets/images/peanut-butter-cups.webp
+  - vegetarian
+total time: 55 minutes
 ---
 
-# :peanuts: Peanut Butter Cups
+# :butter: Peanut Butter Cups
 
-![Peanut Butter Cups](../assets/images/peanut-butter-cups.webp){ loading=lazy }
+![Peanut Butter Cups][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 24 mini cups | 40 minutes |
+| 30 | 55 minutes |
 
 ## :salt: Ingredients
 
-- :chocolate_bar: 12 oz (340 g) milk chocolate
-- :peanuts: 0.5 cup (135 g) [creamy peanut butter][1]
-- :candy: 3 Tbsp (34 g) confectioners’ sugar
-- :butter: 1 Tbsp butter
-- :salt: 0.13 tsp salt
+- :peanuts: 1 cup creamy peanut butter
+- :butter: 4 tbsp (57 g) [unsalted butter](../ingredients/butter/butter.md)
+- :candy: 1/4 cup light brown sugar
+- :candy: 1 cup powdered sugar
+- :chocolate_bar: 16 oz (454 g) milk chocolate
 
 ## :cooking: Cookware
 
-- :cookie: 1 24‑cup mini-muffin tin
-- 1 paper liners
-- 1 large zipper-lock plastic bag
-- :wood: 1 rolling pin
+- :cookie: 1 muffin tin
+- :shallow_pan_of_food: 1 small saucepan
 - :bowl_with_spoon: 1 small microwave-safe bowl
-- :spoon: 1 rubber spatula
-- 1 quart-size zipper-lock bag
-- 1 scissors
-- 1 oven mitts
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Line 24‑cup mini-muffin tin with 24 paper liners.
+Line 30 to 36 mini muffin tin cups with paper liners.
 
 ### Step 2
 
-Place milk chocolate in large zipper-lock plastic bag and seal, removing as much air as possible from bag. Use rolling
-pin to gently pound chocolate into small pieces.
+Combine creamy peanut butter, [unsalted butter](../ingredients/butter/butter.md), and light brown sugar in a small
+saucepan over medium heat. Stir constantly until melted and just beginning to bubble gently. Remove from heat and stir
+in powdered sugar, 1/4 cup at a time, mixing vigorously until smooth. Set aside to cool (refrigerate to speed up
+cooling).
 
 ### Step 3
 
-In small microwave-safe bowl, add half of pounded chocolate. Heat in microwave at 50 percent power for 1 minute. Use
-rubber spatula to stir chocolate. Return to microwave and heat at 50 percent power until melted, about 1 minute longer.
-Use oven mitts to remove bowl from microwave. Use rubber spatula to stir chocolate until completely melted and smooth.
+Place half of the milk chocolate (melting/baking chocolate; milk or dark) in a small microwave-safe bowl and melt in the
+microwave in 30-second bursts, stirring between each, until smooth.
 
 ### Step 4
 
-Pour melted chocolate into one quart-size zipper-lock bag. Push chocolate to one corner of bag and twist top. Use
-scissors to snip 1/8 inch off corner of filled bag.
+Spoon 1 1/2 to 2 tsp melted chocolate into the bottom of each lined mini muffin cup.
 
 ### Step 5
 
-Pipe chocolate in spiral in each muffin-tin cup, working from outside in, to cover bottom of liner. Transfer muffin tin
-to freezer and freeze for 15 minutes.
+Scoop a slightly heaped teaspoon of cooled peanut butter filling, roll into a ball, and flatten into a disk slightly
+smaller than the muffin cup diameter so chocolate can coat the sides. Place a disk into the center of each cup, then
+refrigerate for 20 minutes until the chocolate base is set.
 
 ### Step 6
 
-Pipe chocolate in spiral in bottom of each muffin-tin cup, working from outside in, to cover bottom of liner. Take a
-break every six cups and gently tap pan on counter to even out layer of chocolate. Transfer muffin tin to freezer and
-freeze for 15 minutes.
+Melt the remaining chocolate in the microwave in 30-second bursts, stirring between each, until smooth. Spoon 1 1/2 to 2
+tsp melted chocolate over each peanut butter disk to cover completely. Gently tap the muffin tin on the counter to level
+the tops.
 
 ### Step 7
 
-Meanwhile, add creamy peanut butter to second small microwave-safe bowl and heat in microwave until warm, about 1
-minute. Use oven mitts to remove bowl from microwave.
+Refrigerate for 20 minutes until set. Peel off the paper liners and serve.
 
 ### Step 8
 
-Add confectioners’ sugar, butter, and salt to warmed peanut butter and use clean rubber spatula to stir until well
-combined. Fill second quart-size zipper-lock bag with peanut butter mixture. Use scissors to snip 1/8 inch off corner of
-filled bag.
-
-### Step 9
-
-Remove muffin tin from freezer. Pipe peanut butter mixture over chilled chocolate layer in each muffin-tin cup in spiral
-to cover chocolate layer. Take a break every six cups and gently tap pan on counter to even out layer of peanut butter.
-
-### Step 10
-
-Add remaining pounded chocolate to bowl used to melt chocolate. Heat in microwave at 50 percent power for 1 minute. Use
-rubber spatula to stir chocolate. Return to microwave and heat at 50 percent power until melted, about 1 minute longer.
-Use oven mitts to remove bowl from microwave. Use rubber spatula to stir chocolate until completely melted and smooth.
-
-### Step 11
-
-Fill third quart-size zipper-lock bag with melted chocolate. Use scissors to snip 1/8 inch off corner of filled bag.
-
-### Step 12
-
-Pipe melted chocolate on top of peanut butter layer in each muffin-tin cup in spiral to cover peanut butter layer. Take
-a break every six cups and gently tap pan on counter to even out layer of chocolate.
-
-### Step 13
-
-Transfer muffin tin back to freezer and chill for 30 minutes. Remove muffin tin from freezer and remove peanut butter
-cups from pan. Serve. (Peanut butter cups can be refrigerated in airtight storage container for up to 2 weeks).
+Note: Makes 30 to 36 mini peanut butter cups. Use melting/baking chocolate (such as melting wafers or couverture/baking
+bars) rather than standard eating chocolate so the shells melt smoothly and set cleanly. Store in an airtight container
+in the refrigerator.
 
 ## :link: Source
 
-- Cook's Illustrated
+- <https://www.recipetineats.com/homemade-reeses-peanut-butter-cups/>
 
-[1]: <../ingredients/peanut-butter.md>
+[1]: <../assets/images/peanut-butter-cups.webp>
