@@ -1,67 +1,79 @@
 ---
 comments: true
 tags:
-  - jean-pierre
+  - cafe-delites
+  - mushroom
   - side
+  - vegetable
+  - vegetarian
 hero: assets/images/garlic-mushrooms.webp
+servings: 4
+prep time: 5 minutes
+cook time: 10 minutes
+total time: 15 minutes
+source: https://cafedelites.com/garlic-mushrooms/
 ---
 
-# :mushroom: Garlic Mushrooms
+# :garlic: Garlic Mushrooms
 
-![Garlic Mushrooms](../../assets/images/garlic-mushrooms.webp){ loading=lazy }
+![Garlic Mushrooms][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 6 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 4 | 15 minutes |
 
 ## :salt: Ingredients
 
-- :olive: some olive oil
-- :mushroom: 1 lb (454 g) mushrooms
-- :salt: some salt
-- :salt: some pepper
-- :tea: 1 cup (210 g) red onion
-- :herb: 1 Tbsp thyme
-- :herb: 1 Tbsp rosemary
-- :garlic: 1 Tbsp garlic
-- :tangerine: 1 Tbsp (14 g) lemon juice
-- :stew: 2 fl oz (59 ml) white wine or white vermouth or vegetable stock
-- :herb: 2 Tbsp parsley
-- :tangerine: 1 lemon zest
-- :butter: 2 Tbsp butter
+- :butter: 4 tbsp (57 g) [unsalted butter](../../ingredients/butter/butter.md)
+- :olive: 1 tbsp (13 g) olive oil
+- :tea: 1/2 onion
+- :mushroom: 1 lb (454 g) cremini mushrooms
+- :wine_glass: 2 tbsp dry white wine
+- :herb: 1 tsp fresh thyme leaves
+- :herb: 2 tbsp fresh parsley
+- :garlic: 4 cloves garlic
+- :salt: salt
+- :salt: black pepper
 
 ## :cooking: Cookware
 
-- 1 sauté pan
+- :shallow_pan_of_food: 1 large skillet
 
 ## :pencil: Instructions
 
 ### Step 1
 
-In a sauté pan, heat a couple tablespoons olive oil. When hot add the mushrooms, salt and pepper to taste. Cook until
-golden brown.
+Heat [unsalted butter](../../ingredients/butter/butter.md) and olive oil in a large skillet over medium-high heat. Once
+the butter has melted, add chopped onion (optional) and cook for about 3 minutes, stirring occasionally, until softened
+and fragrant.
 
 ### Step 2
 
-Add the red onion and cook for 2 to 3 minutes.
+Add cremini mushrooms (or button mushrooms) and toss to coat them in the butter and oil. Cook for 4 to 5 minutes,
+stirring only occasionally and avoiding overcrowding the pan, until golden brown with lightly crispy edges.
 
 ### Step 3
 
-Add the thyme, rosemary and garlic.
+Pour in dry white wine (optional) and stir well to pick up the browned bits from the bottom of the pan. Cook for about 2
+minutes, until the wine has reduced slightly.
 
 ### Step 4
 
-When the garlic is fragrant, add the lemon juice and the white wine or white vermouth or vegetable stock and let it
-reduce for a 2 to 3 minutes.
+Add chopped fresh thyme leaves, chopped fresh parsley, and minced garlic. Stir and cook for about 30 seconds, just until
+the garlic is fragrant without burning. Season with salt and black pepper to taste.
 
 ### Step 5
 
-Add the parsley and the lemon zest.
+Finish with the remaining chopped fresh parsley and toss through the garlic butter. Taste, adjust seasoning if needed,
+and serve warm.
 
 ### Step 6
 
-Finish with the butter and enjoy it!
+Note: Store covered in the refrigerator for up to 3 days, or freeze in a freezer-safe container for up to 2 months (thaw
+overnight in the fridge). Reheat gently in a skillet over medium-low heat with a small pat of butter if dry.
 
 ## :link: Source
 
-- <https://chefjeanpierre.com/recipes/side-dishes/sauteed-mushrooms/>
+- <https://cafedelites.com/garlic-mushrooms/>
+
+[1]: <../../assets/images/garlic-mushrooms.webp>
