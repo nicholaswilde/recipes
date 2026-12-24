@@ -2,6 +2,8 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - tray
+        - 12x17-inch rimmed baking pan
         - heavy pot
         - bench knife or pizza cutter
         - electric mixer
@@ -138,6 +140,7 @@ emoji:
         - airtight container
         - plastic wrap
     - page_facing_up:
+        - tea towel
         - silicone baking mat
         - kitchen twine
         - baking parchment
@@ -236,6 +239,7 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
+        - sugared cranberries
         - ripe banana
         - Honeycrisp or Pink Lady apple, sliced
         - apple cider
@@ -971,6 +975,7 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - sugared rosemary
         - chopped chives
         - chopped flat-leaf parsley
         - fennel
