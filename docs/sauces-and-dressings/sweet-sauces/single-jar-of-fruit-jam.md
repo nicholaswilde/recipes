@@ -15,9 +15,19 @@ hero: assets/images/single-jar-of-fruit-jam.webp
 |:----------------------------------:|:-----------------------: |
 | 1 8-oz jar | 20 minutes |
 
+## :scales: Ratios
+
+By weight (:candy: sugar to :strawberry: fruit):
+
+| Style       | :candy: Sugar | :strawberry: Fruit | Ratio |
+| :---------- | :-----------: | :----------------: | :---: |
+| Traditional | 1 part        | 1 part             | 1:1   |
+| Most Common | 3 parts       | 4 parts            | 3:4   |
+| Low Sugar   | 1 part        | 2 parts            | 1:2   |
+
 ## :salt: Ingredients
 
-- : strawberry: 2 cup (256 g) fruit
+- :strawberry: 2 cup (256 g) fruit
 - :candy: 0.75 cup (117 g) sugar
 - :tangerine: 1 Tbsp (14 g) lemon juice
 
@@ -48,6 +58,11 @@ saucepan. Gently mash with a wooden spoon until the fruit is juicy and most of t
 
 Cook until jammy. Cook over a medium heat, continuing to mashing down on the fruit with a wooden spoon. Bring to a
 rolling boil and continue to cook, stirring frequently, until the jam is thick and darkened in color, about 20 minutes.
+
+!!! tip
+
+    Without added [pectin](../../ingredients/pectin.md), cook until the mixture hits 105°C (220°F) or passes the
+    chilled-plate wrinkle test.
 
 ### Step 4
 
