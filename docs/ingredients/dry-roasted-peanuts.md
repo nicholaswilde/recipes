@@ -1,41 +1,52 @@
 ---
 comments: true
+cook time: 10 minutes
+hero: assets/images/dry-roasted-peanuts.webp
+servings: 3 cups
+source: https://www.alphafoodie.com/homemade-two-ingredient-peanut-butter/
 tags:
   - ingredient
-hero: assets/images/dry-roasted-peanuts.webp
+  - vegan
+total time: 15 minutes
 ---
 
 # :peanuts: Dry Roasted Peanuts
 
-![Dry Roasted Peanuts](../assets/images/dry-roasted-peanuts.webp){ loading=lazy }
+![Dry Roasted Peanuts][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 22 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 3 cups | 15 minutes |
 
 ## :salt: Ingredients
 
-- :peanuts: 4 cups raw or preroasted peanuts
+- :chestnut: 3 cups (426 g) raw unsalted peanuts
 
 ## :cooking: Cookware
 
-- :cookie: 1 rimmed baking sheet
+- :cookie: 1 baking sheet
+- :page_facing_up: 1 kitchen towel
 
 ## :pencil: Instructions
 
-!!! note
-
-    You can use raw or preroasted peanuts here, but do not use salted peanuts. Roasting the nuts before grinding them not
-    only boosts their flavor but also warms their oils, allowing for faster breakdown during processing. (We also warm
-    preroasted nuts for this reason.)
-
 ### Step 1
 
-Adjust oven rack to middle position and heat oven to 375°F. Spread raw or preroasted peanuts in single layer on rimmed
-baking sheet and roast until fragrant and slightly darkened, 10 to 12 minutes, rotating sheet halfway through roasting.
-(If using preroasted peanuts, place in oven for 5 minutes to warm.) Transfer sheet to wire rack and let peanuts cool
-slightly, about 10 minutes.
+Preheat the oven to 325 °F (165°C). Place raw unsalted peanuts (peeled or with skins) in a single layer on a baking
+sheet and roast for 7 to 10 minutes. The longer you roast them, the deeper the flavor and color. Let them cool down
+before peeling or using.
+
+### Step 2
+
+If using skin-on peanuts and you want them peeled (optional — skins can be left on), as soon as the peanuts are cool
+enough to handle, rub them between your hands or inside a kitchen towel so the skins flake off easily.
+
+### Step 3
+
+Note: This yields 3 cups (about 14 oz / 426 g) of unsalted dry-roasted peanuts ready for snacking, cooking, or making
+[Peanut Butter](peanut-butter.md).
 
 ## :link: Source
 
-- <https://www.cooksillustrated.com/recipes/11339-homemade-peanut-butter>
+- <https://www.alphafoodie.com/homemade-two-ingredient-peanut-butter/>
+
+[1]: <../assets/images/dry-roasted-peanuts.webp>
