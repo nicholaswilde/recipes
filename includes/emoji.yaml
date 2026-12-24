@@ -2,6 +2,8 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - heavy pot
+        - bench knife or pizza cutter
         - electric mixer
         - cheesecloth
         - salad spinner
@@ -218,6 +220,7 @@ emoji:
     - waffle:
         - waffle iron
     - wastebasket:
+        - spider skimmer
         - spider strainer
         - fine strainer
         - fine-mesh sieve
