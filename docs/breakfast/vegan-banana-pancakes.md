@@ -4,6 +4,7 @@ tags:
   - breakfast
   - pancake
   - vegan
+  - favorite
 hero: assets/images/vegan-banana-pancakes.webp
 ---
 
