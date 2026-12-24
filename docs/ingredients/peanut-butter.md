@@ -1,53 +1,59 @@
 ---
 comments: true
-tags:
-  - cooks-illustrated
-  - ingredient
 hero: assets/images/peanut-butter.webp
+prep time: 5 minutes
+servings: 1 3/4 cups
+source: https://www.texanerin.com/how-to-make-peanut-butter/
+tags:
+  - ingredient
+  - vegan
+total time: 5 minutes
 ---
 
 # :peanuts: Peanut Butter
 
-![Peanut Butter](../assets/images/peanut-butter.webp){ loading=lazy }
+![Peanut Butter][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 16 | 50 minutes |
+| 1 3/4 cups | 5 minutes |
 
 ## :salt: Ingredients
 
-- :chestnut: 4 cups (568 g) raw or preroasted peanuts
-- :honey_pot: 1 tsp honey
-- :salt: 0.75 tsp salt
+- :chestnut: 3 cups (426 g) peanuts
+- :salt: salt
 
 ## :cooking: Cookware
 
-- :cookie: 1 rimmed baking sheet
 - :gear: 1 food processor
 
 ## :pencil: Instructions
 
-!!! note
-    You can use raw or preroasted peanuts here, but do not use salted peanuts. Roasting the nuts before grinding them not
-    only boosts their flavor but also warms their oils, allowing for faster breakdown during processing. (We also warm
-    preroasted nuts for this reason.) You can customize your peanut butter by adding 1/4 to 1/2 teaspoon of ground cinnamon,
-    nutmeg, or ginger or 1/8 teaspoon of cayenne pepper to the peanuts before processing in step 2.
-
 ### Step 1
 
-[Dry roast the raw or preroasted peanuts][1].
+Dump roasted or dry-roasted peanuts into a food processor fitted with an S-blade and process on high until creamy, about
+4 minutes (up to 8 minutes in an older food processor). First there will be ground peanuts, then the mixture will clump
+together, and finally the clump will break down. Continue processing a little more until smooth and creamy.
 
 ### Step 2
 
-Process peanuts in food processor until oil is released and paste begins to form, scraping down sides of bowl often. Add
-honey and salt and continue to process to desired smoothness, 3 to 4 minutes longer. Season with extra honey and salt to
-taste. If butter is thicker than desired, thin by adding vegetable oil, 1 teaspoon at a time, pulsing 3 times after each
-addition, until desired consistency is reached. If butter is thinner than desired, thicken by adding water, 1 teaspoon
-at a time, pulsing 3 times after each addition, until desired consistency is reached. Transfer to jar with tight-fitting
-lid. Butter can be stored at room temperature or refrigerated for up to 2 months.
+If you used unsalted peanuts, taste and add salt to taste. You may need more than expected, as store-bought salted
+peanuts are quite salty.
+
+### Step 3
+
+Transfer to an airtight jar and store in the refrigerator for up to 3 months.
+
+!!! note
+
+    You need to use enough peanuts to go over your food processor blade by about 1 to 2 inches. This recipe yields about
+    1 3/4 cups (14 two-tablespoon servings). If starting with raw peanuts, [dry roast them first](dry-roasted-peanuts.md).
+
+    Using a Blendtec — add 1 1/2 cups peanuts to the Twister Jar and process on high while turning the blade
+    counterclockwise for about 40 seconds, taking breaks if your blender starts to get too warm.
 
 ## :link: Source
 
-- <https://www.cooksillustrated.com/recipes/11339-homemade-peanut-butter>
+- <https://www.texanerin.com/how-to-make-peanut-butter/>
 
-[1]: <./dry-roasted-peanuts.md>
+[1]: <../assets/images/peanut-butter.webp>
