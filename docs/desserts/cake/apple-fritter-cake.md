@@ -1,128 +1,104 @@
 ---
 comments: true
+cook time: 1 hour 10 minutes
+hero: assets/images/apple-fritter-cake.webp
+prep time: 10 minutes
+servings: 8
+source: https://iambaker.net/apple-fritter-bread/
 tags:
+  - apple
   - cake
   - dessert
-  - king-arthur
-hero: assets/images/apple-fritter-cake.webp
+  - i-am-baker
+  - vegetarian
+total time: 1 hour 20 minutes
 ---
 
-# :green_apple: Apple Fritter Cake
+# :cake: Apple Fritter Cake
 
-![Apple Fritter Cake](../../assets/images/apple-fritter-cake.webp){ loading=lazy }
+![Apple Fritter Cake][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 1.77 hours |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 8 | 1 hour 20 minutes |
 
 ## :salt: Ingredients
 
-=== "Filling & Topping"
-
-    - :candy: 107 g light brown sugar
-    - :chestnut: 1.5 tsp (6 g) cinnamon
-    - :bread: 1 tsp (2 g) all-purpose flour
-    - :apple: 396 g diced apples
-
-=== "Cake"
-
-    - :bread: 270 g all-purpose flour
-    - :chestnut: 2.5 tsp baking powder
-    - :candy: 149 g granulated sugar
-    - :salt: 1 tsp salt
-    - :apple: 0.25 tsp nutmeg or allspice
-    - :butter: 170 g unsalted butter
-    - :egg: 3 large eggs
-    - :flower_playing_cards: 2 tsp vanilla
-    - :glass_of_milk: 170 g milk
-
-=== "Glaze"
-
-    - :candy: 85 g confectioners' sugar
-    - :glass_of_milk: 3 Tbsp (43 g) milk
-    - :flower_playing_cards: 0.5 tsp vanilla
+- :apple: 3 Granny Smith apples
+- :candy: 1/2 cup light brown sugar
+- :chestnut: 1 tbsp ground cinnamon
+- :candy: 2/3 cup granulated sugar
+- :butter: 1/2 cup (113 g) [unsalted butter](../../ingredients/butter/butter.md)
+- :egg: 2 large eggs
+- :flower_playing_cards: 2 tsp (9 g) [vanilla extract](../../ingredients/extracts/vanilla-extract.md)
+- :glass_of_milk: 11/16 cup (156 g) whole milk
+- :bread: 1.5 cups (180 g) all-purpose flour
+- :chestnut: 2 tsp (8 g) [baking powder](../../ingredients/baking-powder.md)
+- :salt: 1/2 tsp kosher salt
+- :candy: 1 cup (113 g) confectioners' sugar
 
 ## :cooking: Cookware
 
-- 1 12” x 4” x 2 1/2" tea loaf pan or 8" square pan
-- 1 parchment
-- 1 medium bowl
-- 1 whisk
-- 1 large bowl
-- 1 mixer
+- :bowl_with_spoon: 1 9x5-inch loaf pan
+- :bowl_with_spoon: 1 medium bowl
+- :gear: 1 stand mixer
+- :wastebasket: 1 wire rack
+- :bowl_with_spoon: 1 small bowl
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Preheat the oven to 350°F. Grease a 12” x 4” x 2 1/2" tea loaf pan or 8" square pan and line with parchment. (See
-"tips," below for more pan options.)
-
-## :pencil: Instructions - Filling & Topping
+Preheat oven to 350°F. Spray a 9x5-inch loaf pan with nonstick cooking spray and set aside.
 
 ### Step 2
 
-In a medium bowl, whisk together the light brown sugar, cinnamon, and all-purpose flour. Add the diced apples and stir
-to coat; set aside.
-
-## :pencil: Instructions - Cake
+In a medium bowl, mix Granny Smith apples (small, peeled, cored, and diced small - about 2 cups), packed light brown
+sugar, and ground cinnamon until the apples are evenly coated. Set aside.
 
 ### Step 3
 
-In a large bowl (or the bowl of a stand mixer), combine the all-purpose flour, baking powder, granulated sugar, salt,
-and nutmeg or allspice. Add the unsalted butter and mix until the mixture is sandy looking.
+In the bowl of a stand mixer, beat granulated sugar and room-temperature
+[unsalted butter](../../ingredients/butter/butter.md) until light and fluffy, 2 to 3 minutes.
 
 ### Step 4
 
-Beat in the eggs one at a time, scraping the bowl between additions as needed.
+Add room-temperature large eggs, [vanilla extract](../../ingredients/extracts/vanilla-extract.md), and room-temperature
+whole milk, mixing on medium speed until fully incorporated.
 
 ### Step 5
 
-With the mixer running at low speed, add the vanilla and milk. Once the milk is absorbed, scrape the bowl and mix at
-medium-high speed for 1 minute.
-
-## :pencil: Instructions - Assembly
+Add all-purpose flour, [baking powder](../../ingredients/baking-powder.md), and kosher salt, mixing just until
+incorporated and scraping the sides of the bowl as needed.
 
 ### Step 6
 
-Spread half the batter (about 465 g) in the prepared pan. Spoon half the apple mixture (about 285
-g) over the batter and press in lightly. Spread the remaining batter over the apples and spoon the remaining apples on
-top.
+Remove the bowl from the stand mixer and fold in 3/4 of the spiced apples, reserving about 1/2 cup for the top.
 
 ### Step 7
 
-Bake the cake for 65 to 75 minutes for a tea loaf pan, or 60 to 65 minutes for an 8" square pan. The cake is done when
-a paring knife inserted in the center comes out clean. Remove it from the oven and cool for 30 minutes before gently
-tipping it out of the pan onto a rack to cool completely.
+Pour the batter into the prepared loaf pan and top evenly with the remaining apples.
 
 ### Step 8
 
-To make the glaze: Combine confectioners' sugar, 1.5 to 3 Tbsp milk, and vanilla stirring until smooth. Drizzle over the
-cooled cake.
-
-!!! note
-
-    Use more milk to create a thin, almost transparent glaze that's characteristic fritters. Use less milk if you want
-    to drizzle the glaze.
+Bake for 65 to 70 minutes, until the internal temperature reaches 200 °F and a toothpick inserted in the center comes
+out with crumbs and no wet batter.
 
 ### Step 9
 
-Storage information: Store cake, covered, at room temperature for several days. For longer storage, wrap airtight and
-freeze.
+Carefully remove from the pan and transfer to a wire rack to cool.
 
-!!! note
+### Step 10
 
-    There are a LOT of apples in this cake, by design. Some types of apples may not cook down as much as others,
-    causing the batter to overflow a 9" x 5" pan. The filling has been updated to reduce the amount of apples from 4 to 3
-    1/2 cups, leaving the remaining ingredients the same. If you want a cake that's packed with apples, use the full 4 cups
-    (452g) and put your pan on a parchment-lined baking sheet to catch any potential spills as the cake bakes.
+In a small bowl, whisk confectioners' sugar with whole milk (2 to 3 Tbsp, added 1 Tbsp at a time) until it reaches the
+desired drizzling consistency.
 
-!!! note
+### Step 11
 
-    This cake can also be baked in a 9" x 5" loaf pan or a 9" x 4" x 4" loaf pan; bake the cake for the full 65 to 75
-    minutes or a paring knife inserted into the center comes out clean. Be sure to place a baking sheet below the loaf pan
-    as it bakes in case the apples don't cook down as much as expected and some juice overflows.
+Drizzle the glaze over the cake and serve.
 
 ## :link: Source
 
-- <https://www.kingarthurbaking.com/recipes/apple-fritter-cake-recipe>
+- <https://iambaker.net/apple-fritter-bread/>
+
+[1]: <../../assets/images/apple-fritter-cake.webp>
