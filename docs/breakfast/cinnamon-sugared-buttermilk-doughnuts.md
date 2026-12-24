@@ -1,95 +1,116 @@
 ---
 comments: true
+cook time: 20 minutes
+hero: assets/images/cinnamon-sugared-buttermilk-doughnuts.webp
+prep time: 10 minutes
+servings: 12
+source: https://sugargeekshow.com/cake-donut-recipe/
 tags:
   - breakfast
+  - doughnuts
   - must-try
-hero: assets/images/cinnamon-sugared-buttermilk-doughnuts.webp
+  - sugar-geek-show
+  - vegetarian
+total time: 30 minutes
 ---
 
-# :doughnut: Cinnamon-Sugared [buttermilk](../ingredients/buttermilk.md) Doughnuts
+# :baby_bottle: Cinnamon-Sugared Buttermilk Doughnuts
 
-![Cinnamon-Sugared Buttermilk Doughnuts](../assets/images/cinnamon-sugared-buttermilk-doughnuts.webp){ loading=lazy }
+![Cinnamon-Sugared Buttermilk Doughnuts][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 15-17 | 50 minutes |
+| 12 | 30 minutes |
 
 ## :salt: Ingredients
 
-- :bread: 3.5 cups (420 g) all-purpose flour
-- :candy: 2 cups (312 g) sugar
-- :chestnut: 2 tsp baking powder
-- :chestnut: 0.5 tsp baking soda
-- :apple: 1.5 tsp nutmeg
-- :salt: 1 tsp salt
-- :icecream: 0.75 cup [buttermilk](../ingredients/buttermilk.md)
-- :butter: 4 Tbsp butter
-- :egg: 2 eggs
-- :egg: 1 egg yolk
-- :butter: 6 cups (1104 g) vegetable shortening
-- :chestnut: 1.5 Tbsp (19 g) cinnamon
+- :butter: 4 oz (113 g) [unsalted butter](../ingredients/butter/butter.md)
+- :candy: 12 oz (340 g) granulated sugar
+- :egg: 2 large eggs
+- :baby_bottle: 6 oz (170 g) [buttermilk](../ingredients/buttermilk.md)
+- :flower_playing_cards: 2 tsp (9 g) [vanilla extract](../ingredients/extracts/vanilla-extract.md)
+- :bread: 15 oz (425 g) all-purpose flour
+- :salt: 1/2 tsp salt
+- :chestnut: 2 tsp (8 g) [baking powder](../ingredients/baking-powder.md)
+- :chestnut: 1 tsp (6 g) baking soda
+- :peanuts: 1/2 tsp nutmeg
+- :olive: 4 cups (792 g) vegetable oil
+- :chestnut: 2 tbsp ground cinnamon
 
 ## :cooking: Cookware
 
 - :gear: 1 stand mixer
-- 1 2-cup liquid measuring cup
-- :spoon: 1 wooden spoon or rubber spatula
-- 1 large Dutch oven
-- :cookie: 1 rimmed baking sheet
-- :page_facing_up: 1 parchment paper
 - :wood: 1 rolling pin
-- 1 doughnut cutter
-- :wastebasket: 1 wire rack
-- 1 paper towels
-- 1 spider skimmer
+- :shallow_pan_of_food: 1 large pot
+- :spoon: 1 candy thermometer
+- :wastebasket: 1 cooling rack
+- :bowl_with_spoon: 1 sheet pan
+- :cookie: 1 doughnut cutter
+- :bowl_with_spoon: 1 slotted spoon
 - :bowl_with_spoon: 1 small bowl
 
 ## :pencil: Instructions
 
-!!! note
-
-    For a bit more flavor, add two ounces of lard to every cup of shortening. You can also add one-quarter cup of flour
-    to the recipe, which will produce a chewier doughnut with a less crispy exterior. Regardless, these doughnuts are
-    best eaten very warm, as soon out of the pot as possible. The dough can be made by hand, using a large bowl with a
-    wooden spoon, or in a mixer as directed. If you don’t have a doughnut cutter, you can use a 3-inch and 1-inch round
-    cutter to cut out the dough. Like cookies, doughnuts rolled from scraps will be a little drier and less crisp than
-    those cut from the first roll.
-
 ### Step 1
 
-Stir 1 cup all-purpose flour, 1 cup sugar, baking powder, baking soda, nutmeg, and salt together in bowl of stand mixer.
-Whisk [buttermilk](../ingredients/buttermilk.md), butter, eggs, and egg yolk together in 2-cup liquid measuring cup.
+Bring the eggs, buttermilk, and butter to room temperature. In the bowl of a stand mixer fitted with the paddle or whisk
+attachment, cream softened [unsalted butter](../ingredients/butter/butter.md) and granulated sugar on medium-high speed
+until light in color and fluffy.
 
 ### Step 2
 
-Fit stand mixer with paddle attachment, add wet ingredients to dry and mix on medium speed until smooth, about 30
-seconds. Decrease speed to low, add remaining 2.5 cups flour and mix until just combined, about 30 seconds. Stir batter
-once or twice with wooden spoon or rubber spatula to ensure that all liquid is incorporated. (The dough will be moist
-and tacky, a cross between cake batter and cookie dough.)
+On low speed, add large eggs one at a time, then mix on medium speed until smooth and combined.
 
 ### Step 3
 
-Heat vegetable shortening in large Dutch oven over medium-low heat to 375°F. While oil is heating, line rimmed baking
-sheet with parchment paper and lightly dust with flour. Turn dough onto well-floured work surface. Roll with heavily
-floured rolling pin to 1/2-inch thick. Stamp out dough rings with heavily floured doughnut cutter, reflouring between
-cuts. Transfer dough rounds and holes to prepared baking sheet. Gather scraps and gently press into disk; repeat rolling
-and stamping process until all dough is used. (Cut doughnuts can be covered with plastic wrap and stored at room
-temperature up to 2 hours.)
+Add room-temperature [buttermilk](../ingredients/buttermilk.md) and
+[vanilla extract](../ingredients/extracts/vanilla-extract.md), mixing until combined.
 
 ### Step 4
 
-Set wire rack in second rimmed baking sheet and line with triple layer of paper towels. Using your hands, carefully
-place dough rings into hot fat four or five at a time, depending on kettle size, adjusting burner as necessary to
-maintain oil temperature between 360 to 365°F. Using spider skimmer, turn doughnuts as they rise to surface. Fry
-doughnuts until golden brown, 50 to 60 seconds per side. Drain on prepared baking sheet. Return oil to 375°F and repeat
-with remaining doughnuts. For doughnut holes, transfer all to hot oil and stir gently and constantly until golden brown,
-about 2 minutes.
+On low speed, add all-purpose flour, salt, [baking powder](../ingredients/baking-powder.md), baking soda, and nutmeg,
+mixing just until combined. Do not overmix; the dough will be sticky.
 
 ### Step 5
 
-Mix remaining 1 cup sugar with cinnamon in small bowl. Cool doughnuts about 1 minute and toss with cinnamon sugar to
-coat.
+Transfer the sticky dough to a lightly floured work surface. Press down lightly to about 1 inch thick, then fold the
+dough over onto itself 3 to 4 times until smooth.
+
+### Step 6
+
+Pat or roll with a rolling pin to about 1/2 inch thick and let rest for 5 to 10 minutes while the oil heats up.
+
+### Step 7
+
+Heat vegetable oil (or other neutral frying oil) in a large pot fitted with a candy thermometer to 360 to 375°F. Set a
+cooling rack over a sheet pan to catch excess oil.
+
+### Step 8
+
+Cut out doughnuts and holes using a doughnut cutter (press scraps together gently to recut without overworking).
+
+### Step 9
+
+Lower the doughnuts gently into the hot oil with a slotted spoon and fry for 2 minutes, then flip and fry for 1 minute
+more until golden brown. Fry the doughnut holes for about 1 minute, stirring and turning until golden brown.
+
+### Step 10
+
+Transfer the doughnuts to the cooling rack over the sheet pan to drain briefly so the exterior stays crisp.
+
+### Step 11
+
+In a small bowl, mix granulated sugar (1 cup) and ground cinnamon. Toss the warm doughnuts and holes in the cinnamon
+sugar to coat.
+
+### Step 12
+
+Note: Best eaten fresh; store in a paper bag at room temperature for up to 2 days (do not refrigerate). For glazed
+variations instead of cinnamon sugar, whisk 5 oz confectioners' sugar with 2 Tbsp milk for vanilla glaze, or melt 4 oz
+chocolate chips with 2 Tbsp butter, 1 Tbsp corn syrup, and 2 Tbsp heavy cream for chocolate glaze.
 
 ## :link: Source
 
-- <https://www.cooksillustrated.com/recipes/1194-cinnamon-sugared-buttermilk-doughnuts?pac=mWqkH2daP1%2B/nBz33sh7IoL82IfIJ3UVJu36JnPKzwM%3D%0A&extcode=NSYTI16YT>
+- <https://sugargeekshow.com/cake-donut-recipe/>
+
+[1]: <../assets/images/cinnamon-sugared-buttermilk-doughnuts.webp>
