@@ -20,7 +20,7 @@ hero: assets/images/star-bread.webp
 === "Dough"
 
     - :glass_of_milk: 1 cup (227 g) warm whole milk
-    - :tea: 1 pkg (.25 oz) instant yeast
+    - :tea: 2.25 tsp (7 g) instant yeast
     - :butter: 5 Tbsp (71 g) unsalted butter
     - :candy: 50 g granulated sugar
     - :egg: 1 large egg
