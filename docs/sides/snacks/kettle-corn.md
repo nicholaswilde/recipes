@@ -3,70 +3,67 @@ comments: true
 tags:
   - popcorn
   - side
-hero: assets/images/kettle-corn.png
+  - snack
+  - vegetarian
+hero: assets/images/kettle-corn.webp
+cook time: 5 minutes
+source: https://bakingmischief.com/easy-homemade-kettle-corn/
+total time: 7 minutes
+prep time: 2 minutes
+servings: 2
 ---
 
 # :corn: Kettle Corn
 
-![Kettle Corn](../../assets/images/kettle-corn.png){ loading=lazy }
+![Kettle Corn][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 4 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 2 | 7 minutes |
 
 ## :salt: Ingredients
 
-- :olive: 0.25 cup (50 g) vegetable oil
-- :corn: 0.25 cup kernels
-- :candy: 2 Tbsp (20 g) sugar
-- :salt: 0.5 tsp salt
-
-!!! note
-
-    To double the recipe for 12 to 14 cups of popcorn, use the same amount of oil, 1/2 cup of corn kernels, 1/4 cup of
-    granulated sugar, and 3/4 to 1 teaspoon of salt.
+- :olive: 2 tbsp (25 g) vegetable oil
+- :corn: 1/4 cup popcorn kernels
+- :salt: 1/4 tsp salt
+- :candy: 2 tbsp granulated sugar
 
 ## :cooking: Cookware
 
-- 1 large (6-quart) soup pot
-- 1 wooden spoon
+- :bowl_with_spoon: 1 large bowl
+- :shallow_pan_of_food: 1 large heavy-bottomed pot
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Gather the ingredients.
+Set a large bowl on the counter so it is ready as soon as the kettle corn finishes popping.
 
 ### Step 2
 
-Put the vegetable oil and 3 kernels of popcorn in a large (6-quart) soup pot, cover, and set over medium heat until you
-hear the kernels pop, about 1 minute.
+Add vegetable oil (or cooking oil of your choice) and 3 popcorn kernels (from the measured 1/4 cup) to a large
+heavy-bottomed pot with a tight-fitting lid. Cover and heat over medium-high heat (or medium if your stove runs hot)
+until all 3 test kernels pop.
 
 ### Step 3
 
-As soon as you hear the kernels pop, add the remaining popcorn kernels and sugar. Stir once or twice with a wooden
-spoon.
+Remove the 3 popped kernels from the pot. Add the remaining popcorn kernels and salt, and shake the pot for a few
+seconds to coat the kernels evenly. Sprinkle granulated sugar directly over the kernels.
 
 ### Step 4
 
-Cover the pot. Slip on oven mitts and cook, swirling the pan constantly, until the popping slows to about 2 seconds
-apart, about 1.5 minutes. Slide the pot off of the heat and let it stand, covered, until the popping stops, about 5
-seconds.
+Cover the pot (leaving a slight crack for steam to escape if needed). Shake the pot every few seconds until the popcorn
+starts popping actively, then shake mostly continuously, pausing briefly to listen, until popping slows to a 1 to 2
+seconds pause between pops.
 
 ### Step 5
 
-Sprinkle the popcorn with salt, cover, and shake the pot to combine everything evenly. Pour the kettle corn out into a
-large, wide bowl immediately. Let the popcorn cool for 2 minutes so it crisps up before serving.
-
-## :zap: Variations
-
-- Substitute light brown sugar for white sugar for a more caramelized flavor.
-- Substitute truffle salt, smoked salt, Old Bay seasoning, or garlic salt for the regular salt for a sweet and savory
-  flavor.
-- Add a dash of chili powder to the kettle corn along with the salt.
-- For a warm spice flavor, add 1/4 to 1/2 teaspoon of ground cinnamon or pumpkin pie spice to the kettle corn along
-  with the salt.
+Immediately remove the pot from the heat and pour the kettle corn into the prepared bowl, shaking the pot as you pour so
+the residual heat does not burn the sugar. Let cool for 2 minutes before serving, as the melted sugar coating is very
+hot.
 
 ## :link: Source
 
-- <https://www.thespruceeats.com/easy-kettle-corn-recipe-6833421>
+- <https://bakingmischief.com/easy-homemade-kettle-corn/>
+
+[1]: <../../assets/images/kettle-corn.webp>
