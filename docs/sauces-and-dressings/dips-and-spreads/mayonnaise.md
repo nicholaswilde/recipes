@@ -1,54 +1,76 @@
 ---
 comments: true
-tags:
-  - cooks-illustrated
-  - sauce
+cook time: 12 minutes
 hero: assets/images/mayonnaise.webp
+prep time: 5 minutes
+servings: 4
+source: https://www.joinyourlife4u.com/oil-free-high-protein-mayo/
+tags:
+  - dip
+  - sauce
+  - spread
+  - vegetarian
+total time: 17 minutes
 ---
 
-# :egg: Mayonnaise
+# :baby_bottle: Mayonnaise
 
-![Mayonnaise](../../assets/images/mayonnaise.webp){ loading=lazy }
+![Mayonnaise][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 24 | 10 minutes |
+| 4 | 17 minutes |
 
 ## :salt: Ingredients
 
-- :egg: 1 large egg
-- :wine_glass: 4 tsp (12 g) white wine vinegar
-- 0.5 tsp [Dijon mustard][2]
-- :salt: 0.75 tsp salt
-- :candy: 0.25 tsp (1 g) sugar
-- :olive: 1.5 cups (297 g) vegetable oil
+- :egg: 4 large eggs
+- :seedling: 2 tbsp spicy brown mustard
+- :apple: 1 tsp apple cider vinegar
+- :salt: 1 pinch salt
+- :droplet: 3 tbsp (43 g) water
 
 ## :cooking: Cookware
 
-- 1 food processor
-- 1 rubber spatula
-- 1 airtight container
+- :shallow_pan_of_food: 1 saucepan
+- :gear: 1 blender
+- :package: 1 airtight container
 
 ## :pencil: Instructions
 
 !!! note
 
-    See [Tofu Mayonnaise for a vegan alternative][1]
+    See [Tofu Mayonnaise][2] for a vegan alternative.
 
 !!! note
 
-    Do not substitute olive oil for the vegetable oil; the mayonnaise will turn out bitter.
+    Made with hard-boiled eggs—no raw eggs, oil, or dairy.
 
 ### Step 1
 
-Process egg, white wine vinegar, Dijon mustard, salt, and sugar in food processor until combined, about 5 seconds. With
-processor running, slowly drizzle in vegetable oil until emulsified and mixture is thick, about 2 minutes. Scrape down
-sides of bowl with rubber spatula and continue to process 5 seconds longer. Transfer to airtight container and
-refrigerate until ready to use. (Mayonnaise can be refrigerated for up to 1 week.)
+Place eggs in a saucepan and cover with cold water. Bring to a boil, then simmer for 10 to 12 minutes. Transfer to ice
+water until cool, then peel.
+
+### Step 2
+
+Add the peeled eggs, spicy brown mustard (or any other mustard you prefer), apple cider vinegar, salt, and water to a
+blender.
+
+### Step 3
+
+Blend for 30 to 60 seconds until smooth, scraping down the sides once if the eggs stick.
+
+### Step 4
+
+Add additional water 1 tsp at a time (up to 1/3 cup total) and blend again until it reaches the desired texture. Taste
+and add more mustard or vinegar if you like it tangier.
+
+### Step 5
+
+Transfer to an airtight container and chill for 1 hour before using, as it thickens as it cools.
 
 ## :link: Source
 
-- <https://www.cookscountry.com/recipes/11467-easy-homemade-mayonnaise>
+- <https://www.joinyourlife4u.com/oil-free-high-protein-mayo/>
 
-[1]: <../../sauces-and-dressings/dips-and-spreads/tofu-mayonnaise.md>
-[2]: <../dijon-mustard.md>
+[1]: <../../assets/images/mayonnaise.webp>
+[2]: <tofu-mayonnaise.md>
