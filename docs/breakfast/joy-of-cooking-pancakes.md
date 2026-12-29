@@ -2,9 +2,9 @@
 comments: true
 tags:
   - breakfast
+  - favorite
   - joy-of-cooking
   - pancake
-  - favorite
 hero: assets/images/joy-of-cooking-pancakes.webp
 ---
 

@@ -2,9 +2,9 @@
 comments: true
 tags:
   - breakfast
+  - favorite
   - pancake
   - vegan
-  - favorite
 hero: assets/images/vegan-banana-pancakes.webp
 ---
 

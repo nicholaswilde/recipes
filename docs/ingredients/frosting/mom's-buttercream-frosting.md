@@ -1,9 +1,9 @@
 ---
 comments: true
 tags:
+  - favorite
   - frosting
   - ingredient
-  - favorite
 hero: assets/images/mom's-buttercream-frosting.webp
 ---
 
