@@ -1173,6 +1173,7 @@ Mediterranean = [
 ]
 [[project.nav]]
 Sides = [
+  { "Air Fryer Mozzarella Sticks" = "sides/snacks/air-fryer-mozzarella-sticks.md" },
   { "America's Test Kitchen Best Baked Potatoes" = "sides/potatoes/america's-test-kitchen-best-baked-potatoes.md" },
   { "America's Test Kitchen Best Baked Sweet Potatoes" = "sides/potatoes/america's-test-kitchen-best-baked-sweet-potatoes.md" },
   { "Amish Potato Salad" = "sides/potatoes/amish-potato-salad.md" },

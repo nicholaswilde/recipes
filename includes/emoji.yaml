@@ -483,6 +483,8 @@ emoji:
     - blue_circle:
         - blueberry [ricotta](../ingredients/ricotta.md) breakfast cake
     - bread:
+        - Panko bread crumbs
+        - seasoned bread crumbs
         - bread cut into 1-inch cubes
         - puff pastry
         - lupini flour
@@ -685,6 +687,7 @@ emoji:
         - reduced-fat cheddar cheese
         - Muenster cheese
     - cheese_wedge:
+        - mozzarella cheese strings
         - mozzarella cheese sticks
         - Gruyere cheese
         - vegan parmesan cheese
