@@ -36,7 +36,20 @@ Search online for recipe candidates, enforce lacto-ovo vegetarian and from-scrat
    rtk uv run python3 scripts/rank_recipe_urls.py <URL1> <URL2> ... --min-votes 10 --prior-rating 3.5
    ```
 
-   For URLs that return HTTP 403 or lack parsed schema in `urllib`, fetch JSON-LD `aggregateRating` (`ratingValue`, `ratingCount`/`reviewCount`) using `curl -sL` with a browser User-Agent or look up the exact site rating and vote count via web search. Never invent or estimate ratings or vote counts.
+   If URLs return HTTP 403, anti-bot challenges, or lack parsed schema, ensure local Browserless Chromium is
+   running on `:3000`:
+
+   ```bash
+   curl -sf --max-time 2 http://localhost:3000/json/version >/dev/null || \
+     docker start browserless 2>/dev/null || \
+     docker run -d --name browserless -p 3000:3000 \
+       -e CONCURRENT=5 -e DEFAULT_BLOCK_ADS=true ghcr.io/browserless/chromium
+   ```
+
+   Wait until `http://localhost:3000/json/version` responds, re-run `scripts/rank_recipe_urls.py` (`fetch_html()`
+   auto-uses `BROWSERLESS_URL=http://localhost:3000`), and run `docker stop browserless` after scraping finishes.
+   Only after Browserless still fails should you fall back to `curl -sL` with a browser User-Agent or verified
+   web search ratings. Never invent or estimate ratings or vote counts.
 
 5. **Rank with Bayesian Average**:
 

@@ -184,7 +184,12 @@ blocks, Title Case labels (`"9 Inch"`), indented H3/H4, matching labels in Ingre
 ### Recipe Import Steps
 
 1. **Find / Scrape:** Prefer `rtk uv run scripts/import_recipe_workflow.py <URL_or_issue> [category]` or
-   `import_pdf_workflow.py`. For OCR/images/unscrapable sites, run `lit parse` inside `ctx_execute`.
+   `import_pdf_workflow.py`. On HTTP 403, anti-bot challenge, or empty JSON-LD during scraping/ranking, start
+   or spin up local Browserless Chromium on `:3000`:
+   `curl -sf --max-time 2 http://localhost:3000/json/version >/dev/null || docker start browserless 2>/dev/null || docker run -d --name browserless -p 3000:3000 -e CONCURRENT=5 -e DEFAULT_BLOCK_ADS=true ghcr.io/browserless/chromium`
+   Wait for `/json/version`, retry (`scrape_to_cook.py`, `rank_recipe_urls.py`, `import_recipe_workflow.py`
+   auto-use `BROWSERLESS_URL=http://localhost:3000`), then run `docker stop browserless` when scraping finishes.
+   For OCR/images/truly unscrapable sites, run `lit parse` inside `ctx_execute`.
 2. **Naming & Duplicates:** Base recipe name only; if duplicate exists, ask user to replace or append author/source.
 3. **Draft & Validate:** Draft `.cook`; validate with `task validate-cook`.
 4. **Hero Image & Applied Kitchen:**

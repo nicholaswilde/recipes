@@ -38,6 +38,18 @@ Import recipe from URL or GitHub issue.
     - Scrapes (via local Browserless Chromium at `http://localhost:3000` for Cloudflare/anti-bot sites),
       parses YouTube (`scripts/youtube_recipe.py` + captions), routes `.pdf` URLs to `import_pdf_workflow.py`,
       runs `check_recipe_emojis.py --fix`, compiles via `scripts/move.sh`, spellchecks, and commits (`--commit`).
+      If scraping hits HTTP 403, an anti-bot challenge, or missing JSON-LD, ensure Browserless is running
+      before retrying or falling back to manual OCR:
+
+      ```bash
+      curl -sf --max-time 2 http://localhost:3000/json/version >/dev/null || \
+        docker start browserless 2>/dev/null || \
+        docker run -d --name browserless -p 3000:3000 \
+          -e CONCURRENT=5 -e DEFAULT_BLOCK_ADS=true ghcr.io/browserless/chromium
+      ```
+
+      Wait until `http://localhost:3000/json/version` responds, retry, then run
+      `docker stop browserless` after scraping finishes.
     - **GitHub Actions Zero-AI Import:** Apply the `auto-import` label to a scrapable recipe issue (or run the
       `Auto Import Recipe` workflow manually) to import and open a PR automatically with 0 AI tokens.
 

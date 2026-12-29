@@ -32,6 +32,19 @@ Or pipe a list of URLs directly (one URL per line) into the script:
 cat urls.txt | uv run python3 scripts/rank_recipe_urls.py
 ```
 
+If any URL fails with HTTP 403, an anti-bot challenge, or missing JSON-LD, ensure local Browserless Chromium is
+running on `:3000`:
+
+```bash
+curl -sf --max-time 2 http://localhost:3000/json/version >/dev/null || \
+  docker start browserless 2>/dev/null || \
+  docker run -d --name browserless -p 3000:3000 \
+    -e CONCURRENT=5 -e DEFAULT_BLOCK_ADS=true ghcr.io/browserless/chromium
+```
+
+Wait until `http://localhost:3000/json/version` responds, re-run the script (`fetch_html()` auto-uses
+`BROWSERLESS_URL=http://localhost:3000`), and run `docker stop browserless` after scraping finishes.
+
 ### 3. Review and Select the Best Recipe
 
 The script will print a ranked table showing:

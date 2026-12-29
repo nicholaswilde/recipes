@@ -57,7 +57,20 @@ Evaluate a recipe proposed in a GitHub issue against online alternatives using B
      --min-votes 10 --prior-rating 3.5
    ```
 
-   - For URLs returning HTTP 403 or lacking parsed JSON-LD in `urllib`, fetch JSON-LD `aggregateRating` (`ratingValue`, `ratingCount`/`reviewCount`) using `curl -sL -A "Mozilla/5.0"` or verified site search results.
+   - For URLs returning HTTP 403, anti-bot challenges, or lacking parsed JSON-LD, first ensure local Browserless
+     Chromium is running on `:3000`:
+
+     ```bash
+     curl -sf --max-time 2 http://localhost:3000/json/version >/dev/null || \
+       docker start browserless 2>/dev/null || \
+       docker run -d --name browserless -p 3000:3000 \
+         -e CONCURRENT=5 -e DEFAULT_BLOCK_ADS=true ghcr.io/browserless/chromium
+     ```
+
+     Wait until `http://localhost:3000/json/version` responds, re-run `scripts/rank_recipe_urls.py` (`fetch_html()`
+     auto-uses `BROWSERLESS_URL=http://localhost:3000`), and run `docker stop browserless` after scraping
+     finishes. Fall back to `curl -sL -A "Mozilla/5.0"` or verified site search results only if Browserless
+     still cannot extract the rating.
    - If any scores were collected manually, pipe all verified candidates (including the issue source) into `scripts/rank_recipes_bayesian.py` (`m=10.0`, `C=3.5`; $W = \frac{v \cdot R + m \cdot C}{v + m}$).
    - Never invent or estimate ratings or vote counts.
 
