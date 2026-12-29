@@ -1,85 +1,89 @@
 ---
 comments: true
+cook time: 15 minutes
+hero: assets/images/crispy-baked-tofu-nuggets.webp
+prep time: 30 minutes
+servings: 35
+source: https://jessicainthekitchen.com/vegan-tofu-nuggets-crispy-crunchy/
 tags:
   - ingredient
   - tofu
-hero: assets/images/crispy-baked-tofu-nuggets.webp
+total time: 45 minutes
 ---
 
-# :butter: Crispy Baked Tofu Nuggets
+# :takeout_box: Crispy Baked Tofu Nuggets
 
-![Crispy Baked Tofu Nuggets](../../assets/images/crispy-baked-tofu-nuggets.webp){ loading=lazy }
+![Crispy Baked Tofu Nuggets][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 50 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 35 | 45 minutes |
 
 ## :salt: Ingredients
 
-- :olive: some avocado oil
-- :cheese_wedge: 1 14-oz pkg extra-firm tofu
-- :chestnut: 0.75 cup (85 g) cashews
-- :chestnut: 1.5 Tbsp (10 g) cornstarch
-- :cheese_wedge: 2 Tbsp (8 g) nutritional yeast
-- :salt: 0.75 tsp salt
-- :salt: 0.75 tsp pepper
-- :hot_pepper: 1 tsp smoked paprika
-- :garlic: 0.5 tsp garlic powder
-- :glass_of_milk: 0.5 cup (142 g) unsweetened dairy-free milk
-- :tangerine: 2 tsp (9 g) lemon juice
-- :chestnut: 0.5 cup (56 g) cornstarch
+- :cheese: 1 lb (454 g) extra-firm tofu
+- :takeout_box: 5 tbsp light soy sauce
+- :droplet: 0.5 cup (114 g) water
+- :garlic: 2 tsp garlic powder
+- :onion: 2 tsp onion powder
+- :hot_pepper: 4 tsp smoked paprika
+- :cheese: 2 tbsp (8 g) nutritional yeast
+- :glass_of_milk: 0.75 cup unsweetened almond milk
+- :apple: 1.5 tsp apple cider vinegar
+- :bread: 1 cup (120 g) all-purpose flour
+- :bread: 1.25 cup [panko breadcrumbs](../panko-breadcrumbs.md)
+- :herb: 1 tsp [Italian seasoning](../seasonings/italian-seasoning.md)
+- :salt: 1 tsp sea salt
+- :olive: cooking oil spray
+- :avocado: 0.25 cup neutral oil
 
 ## :cooking: Cookware
 
-- 1 baking sheet
-- 1 tofu press
-- 1 food processor
-- 1 shallow bowl or dish
+- :bowl_with_spoon: 1 bowl
+- :cookie: 1 baking sheet
+- :shallow_pan_of_food: 1 skillet
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Preheat oven to 400°F (204°C) and prepare a baking sheet by spraying it with avocado oil (for the crispiest nuggets)
-or lining with parchment paper.
+Slice the pressed extra-firm tofu in half lengthwise into two large slabs, then tear by hand into rough 1-inch pieces
+(about 35 nuggets).
 
 ### Step 2
 
-If you haven’t already pressed your extra-firm tofu, do so at this time by using a tofu press, or wrap in a clean,
-absorbent towel and set something heavy — like a cast iron skillet or books — on top to press out the moisture.
-Press for about 15 to 20 minutes.
+In a bowl or lidded container, stir together the light soy sauce (or tamari or liquid aminos), water, garlic powder,
+onion powder, smoked paprika, and nutritional yeast. Taste and adjust with more soy sauce or water if desired. Add the
+tofu, toss to coat, and marinate for at least 15 minutes (up to overnight).
 
 ### Step 3
 
-While your tofu drains, prepare the cashew coating. In the bowl of a food processor, combine the cashews, cornstarch,
-nutritional yeast, salt and pepper, smoked paprika, and garlic powder. Pulse a few times to break down the cashews
-slightly, then turn the processor on until you achieve a fine meal (see photo), about 30 to 45 seconds. Transfer the
-cashew coating to a shallow bowl or dish.
+While the tofu marinates, set up three shallow bowls side by side. In the first bowl, whisk together the unsweetened
+almond milk (or any plant milk) and apple cider vinegar and let sit for 2 minutes to make vegan buttermilk. Add the
+all-purpose flour (or gluten-free all-purpose flour blend) to the second bowl. In the third bowl, mix the
+[panko breadcrumbs](../panko-breadcrumbs.md) (or gluten-free breadcrumbs), smoked paprika, nutritional yeast, garlic
+powder, onion powder, [Italian seasoning](../seasonings/italian-seasoning.md), and sea salt. Line a baking sheet beside
+the bowls.
 
 ### Step 4
 
-Next, make the vegan [buttermilk](../buttermilk.md) in a separate shallow bowl or dish by combining the unsweetened dairy-free milk and
-lemon juice. Mix and set aside to curdle. Then add 1/2 cup cornstarch (56 g) to another shallow bowl and set aside
-(adjust the amount of cornstarch if altering the default number of servings).
+Dip each marinated tofu piece into the flour, shaking off any excess, then into the buttermilk, back into the flour, and
+back into the buttermilk again, shaking off excess each time. Roll in the seasoned breadcrumb mixture and place on the
+prepared baking sheet.
 
 ### Step 5
 
-Cut your pressed tofu into 1-inch (2.5 cm) cubes, and start the assembly line! Using clean hands, start by coating your
-tofu in cornstarch and gently tapping on the side of the bowl to shake off any excess. Next, dip in the vegan [buttermilk](../buttermilk.md)
-and evenly coat, then place in the cashew coating and turn the tofu a few times to evenly coat all sides. Place your
-breaded nugget on the prepared baking sheet and repeat with the remaining tofu.
+**Baking method:** Preheat the oven to 400 °F (200°C). Spray both sides of the breaded tofu pieces lightly with
+cooking oil spray and bake for 25 minutes, flipping halfway through, until golden brown and crisp.
 
 ### Step 6
 
-Bake for 30 minutes, flipping halfway through, until the tofu nuggets are slightly golden, dry, and bouncy to the touch.
-Let cool slightly before serving with your favorite sauce — we love them with tartar sauce, ketchup, "honey" mustard,
-ranch, or BBQ sauce. If serving to kids, it’s best to slice the nuggets in half to help the insides cool off.
-
-### Step 7
-
-Leftovers keep in the refrigerator for 2-3 days or in the freezer for up to 1 month. For best texture, reheat in a
-400°F (204°C) oven for 5-10 minutes or until warmed through.
+**Pan-frying method:** Heat neutral oil in a skillet over medium-high heat. Test with one piece first, then fry in
+batches without overcrowding for about 1.5 minutes per side until golden brown. Transfer to a paper towel-lined plate to
+drain excess oil. Cool slightly and serve immediately on their own, with dipping sauce, or in wraps and sandwiches.
 
 ## :link: Source
 
-- <https://minimalistbaker.com/crispy-baked-tofu-nuggets/>
+- <https://jessicainthekitchen.com/vegan-tofu-nuggets-crispy-crunchy/>
+
+[1]: <../../assets/images/crispy-baked-tofu-nuggets.webp>

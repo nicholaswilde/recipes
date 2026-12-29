@@ -2,6 +2,9 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - soup pot
+        - saute pan
+        - Instant Pot
         - glass mason jars
         - ramekins
         - serving glasses
@@ -365,6 +368,7 @@ emoji:
         - sliced avocado
         - diced avocado
     - baby_bottle:
+        - vital wheat gluten
         - filtered water
         - rose water
         - ghee or oil for deep frying
@@ -932,6 +936,7 @@ emoji:
         - garlic powder
         - garlic clove
     - glass_of_milk:
+        - unsweetened almond milk
         - soy milk
         - vegan sour cream
         - unsweetened plant milk
@@ -1226,6 +1231,7 @@ emoji:
         - portobello mushrooms
         - white mushrooms
     - olive:
+        - cooking oil spray
         - light olive oil
         - extra virgin olive oil
         - olive oil
@@ -1359,6 +1365,7 @@ emoji:
     - sandwich:
         - applied grilled cheese
     - seedling:
+        - yellow mustard
         - spicy brown mustard
         - whole grain mustard
         - stone-ground mustard
@@ -1436,6 +1443,7 @@ emoji:
     - taco:
         - chipotle breakfast tacos
     - takeout_box:
+        - light soy sauce
         - liquid aminos
         - citrus honey dressing
         - champagne vinegar
@@ -1506,6 +1514,7 @@ emoji:
         - dill pickle juice
         - grated orange rind
     - tea:
+        - granulated onion
         - dried yeast
         - red or yellow onion, thinly sliced
         - onion
