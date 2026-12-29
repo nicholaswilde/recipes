@@ -2,6 +2,7 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - heatproof bowl
         - soup pot
         - saute pan
         - Instant Pot
@@ -141,6 +142,7 @@ emoji:
         - microwave
         - blender or food processor
     - knife:
+        - long knife
         - vegetable peeler
         - mandoline
         - cake leveler
@@ -228,6 +230,7 @@ emoji:
         - freezer
         - fridge
     - spoon:
+        - rubber gloves
         - large wooden spatula
         - soup spoon
         - fish spatula
@@ -860,6 +863,8 @@ emoji:
     - doughnut:
         - apple cider doughnuts
     - droplet:
+        - vegetarian liquid rennet
+        - cool water
         - boiling water
         - ice water
         - lukewarm water
@@ -1342,6 +1347,7 @@ emoji:
     - sake:
         - red wine vinaigrette
     - salt:
+        - cheese salt
         - kala namak
         - smoked sea salt
         - ground white pepper
@@ -1449,6 +1455,7 @@ emoji:
     - taco:
         - chipotle breakfast tacos
     - takeout_box:
+        - calcium chloride
         - light soy sauce
         - liquid aminos
         - citrus honey dressing
