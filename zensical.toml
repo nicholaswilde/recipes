@@ -371,6 +371,7 @@ Desserts = [
   { "Banana Cream Pie" = "desserts/pie/banana-cream-pie.md" },
   { "Banana Pudding" = "desserts/banana-pudding.md" },
   { "Banoffee Pie" = "desserts/pie/banoffee-pie.md" },
+  { "Basque Cheesecake (Tarta de Queso)" = "desserts/basque-cheesecake-(tarta-de-queso).md" },
   { "Beatty's Chocolate Cake" = "desserts/beatty's-chocolate-cake.md" },
   { "Beccherie Tiramisù" = "desserts/cake/beccherie-tiramisù.md" },
   { "Biscoff Cake" = "desserts/cake/biscoff-cake.md" },
