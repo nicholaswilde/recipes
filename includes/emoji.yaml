@@ -178,6 +178,7 @@ emoji:
         - pastry
         - pastry brush
     - shallow_pan_of_food:
+        - small pot
         - large heavy-bottomed pot
         - roasting pan
         - cast iron skillet
@@ -486,6 +487,7 @@ emoji:
     - blue_circle:
         - blueberry [ricotta](../ingredients/ricotta.md) breakfast cake
     - bread:
+        - tapioca starch
         - Panko bread crumbs
         - seasoned bread crumbs
         - bread cut into 1-inch cubes
