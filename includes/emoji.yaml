@@ -2,6 +2,7 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - baking dish
         - instant-read thermometer
         - 9x5-inch loaf pan
         - 9-inch springform pan
@@ -669,6 +670,7 @@ emoji:
         - reduced-fat cheddar cheese
         - Muenster cheese
     - cheese_wedge:
+        - Gruyere cheese
         - vegan parmesan cheese
         - Parmesan-Romano cheese blend
         - feta cheese
@@ -1371,6 +1373,7 @@ emoji:
     - shell:
         - conchas (mexican pan dulce)
     - spaghetti:
+        - elbow macaroni
         - dried broad egg noodles
         - pasta
         - dried lasagna noodles (broken into bite-size pieces)
