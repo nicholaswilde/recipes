@@ -96,6 +96,11 @@ together. Repeat all around the circle. You should have an 8-pointed star. Remov
 parchment paper onto a rimmed baking sheet. Loosely cover with plastic wrap or tea towel and let rise until noticeably
 puffed, 20 to 30 minutes.
 
+!!! tip
+
+    Use a lighter-colored rimmed baking sheet rather than a dark pan to prevent the melted butter from burning as it
+    bakes.
+
 ### Step 7
 
 Meanwhile, preheat the oven to 375°F.
@@ -110,8 +115,44 @@ together again. Brush the egg wash all over the puffed star.
 Bake for 25 minutes or until golden brown, covering with foil after 15 minutes if it’s browning too quickly. Let cool
 on the pan for 10 minutes. Lightly dust with confectioners' sugar before serving warm.
 
+## :twisted_rightwards_arrows: Savory Variations
+
+To turn this dough savory, reduce the dough sugar from 50 g to 1 Tbsp (12 g) and omit the cinnamon-sugar filling and
+confectioners' sugar topping (or use the dedicated [Savory Star Bread](savory-star-bread.md) dough). Choose fillings
+that are neither too fluid (which ooze while twisting) nor too chunky (which make twisting difficult), and leave a
+1/2-inch to 1-inch border bare around the outside edge of each layer.
+
+- **Pesto**: Spread a thin layer of thick [pesto](../sauces-and-dressings/gravy-and-savory-sauces/pesto/basic-pesto.md)
+  between each layer; optionally sprinkle with grated Parmesan cheese or chopped toasted pine nuts.
+- **Pizza**: Brush each layer lightly with melted butter, spread a thin layer of tomato paste, and top with chopped
+  sun-dried tomatoes, dried oregano, dried basil, red pepper flakes, and shredded mozzarella and Asiago cheese.
+- **Simple Herbed Butter**: Brush melted butter over the dough and top with fresh or dried herbs (such as thyme and
+  rosemary) and flaky sea salt.
+- **Calzone**: Spread soft ricotta cheese over the dough and top with chopped spinach and shredded provolone.
+- **Lasagna**: Mix tomato paste and ricotta cheese, spread over the dough, and top with grated mozzarella and Parmesan
+  cheese.
+- **Garlic Bread**: Brush melted butter over the dough and top with minced garlic, chopped fresh parsley, and optional
+  grated Parmesan cheese.
+- **French Onion Soup**: Brush melted butter over the dough and top with shredded Gruyère cheese, a thin layer of
+  [caramelized onions](../ingredients/caramelized-onions.md), and optional toasted bread crumbs for extra texture.
+- **Cacio e Pepe**: Brush beaten egg over the dough and top with finely grated pecorino cheese and plenty of freshly
+  ground black pepper.
+- **Nachos**: Spread a thin layer of sour cream over the dough and top with shredded cheddar cheese,
+  [taco seasoning](../ingredients/seasonings/taco-seasoning.md), and crushed tortilla chips (or a thin layer of
+  guacamole or black beans).
+- **Japanese Vegetable Pancake (Okonomiyaki-Style)**: Blend ketchup,
+  [Vegetarian Worcestershire Sauce](../sauces-and-dressings/gravy-and-savory-sauces/vegetarian-worcestershire-sauce.md),
+  soy sauce, [Dijon mustard](../sauces-and-dressings/dijon-mustard.md), minced fresh ginger, and rice wine vinegar
+  (optionally mixed with Kewpie-style [mayonnaise](../sauces-and-dressings/dips-and-spreads/mayonnaise.md)); spread
+  over the dough and top with finely shredded cabbage or kale, toasted sesame seeds, and sliced scallions.
+- **Loaded Baked Potato**: Spread a thin layer of sour cream over the dough and top with sliced scallions and shredded
+  cheddar cheese (plus optional plant-based bacon bits).
+- **Baked Brie**: Spread a very thin layer of fig or apricot jam over the dough and dot with small pieces of Brie
+  cheese.
+
 ## :link: Source
 
 - <https://preppykitchen.com/star-bread/>
+- <https://www.kingarthurbaking.com/blog/2017/12/01/savory-star-bread-filling-ideas>
 
 [1]: <../assets/images/star-bread.webp>
