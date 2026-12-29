@@ -2,147 +2,90 @@
 comments: true
 tags:
   - bread
-  - king-arthur
+  - french
+  - side
+  - vegetarian
 hero: assets/images/french-bread.webp
+prep time: 1 hour 10 minutes
+total time: 1 hour 30 minutes
+source: https://www.iheartnaptime.net/homemade-french-bread/
+cook time: 20 minutes
+servings: 2 loaves
 ---
 
-# :baguette_bread: French Bread
+# :bread: French Bread
 
 ![French Bread][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 2 loaves | 19.88 hours |
+| 2 loaves | 1 hour 30 minutes |
 
 ## :salt: Ingredients
 
-=== "Preferment"
-
-    - :bread: 222 g all-purpose flour
-    - :tea: 0.25 generous tsp instant yeast
-    - :droplet: 222 g cool water
-
-=== "Dough"
-
-    - :droplet: 319 g warm water
-    - :bread: 519 g all-purpose flour
-    - :salt: 15 g salt
-    - :tea: 0.5 scant tsp instant yeast
+- :droplet: 2 cups (454 g) warm water
+- :tea: 1 tbsp active dry yeast
+- :candy: 2.5 tsp granulated sugar
+- :bread: 5 cups (600 g) all-purpose flour
+- :salt: 2.5 tsp salt
+- :olive: 1 tsp (4 g) olive oil
+- :butter: [salted butter](../ingredients/butter/butter.md)
 
 ## :cooking: Cookware
 
-- :bowl_with_spoon: 1 medium bowl
-- 1 bowl scraper
-- 1 round or oval proofing baskets (brotforms)
-- 1 cast iron skillet
-- :page_facing_up: 1 parchment
-- 1 baker’s lame or razor blade
+- :bowl_with_spoon: 1 small bowl
+- :gear: 1 stand mixer
+- :bowl_with_spoon: 1 large mixing bowl
+- :cookie: 1 baking sheet
+- :page_facing_up: 1 silicone mat
+- :page_facing_up: 1 parchment paper
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess.
+In a small bowl, combine warm water (about 105°F), active dry yeast, and granulated sugar. Let sit for 5 minutes, or
+until it begins to foam.
 
 ### Step 2
 
-The evening before you want to bake, make the poolish preferment. In a medium bowl, combine the all-purpose flour,
-instant yeast, and cool water. Mix until no dry patches of flour remain. Cover and let it rest overnight at room
-temperature, 12 to 16 hours.
+In a stand mixer fitted with a paddle attachment or in a large mixing bowl, stir together 2 cups of the all-purpose
+flour (or bread flour) and salt (table salt or fine sea salt). Stir in the yeast mixture on medium-low speed or by hand.
+Knead in the remaining flour 1/2 cup at a time until the dough is smooth and no longer sticky, adding more flour as
+needed depending on climate.
 
 ### Step 3
 
-Add the warm water to the preferment, then squeeze the preferment through your fingers to break it up. Next, holding
-your hand in a claw-like position, vigorously mix the preferment into the water until well combined. The mixture will
-look like foamy milk with some small pieces of preferment still visible.
+Rub olive oil around the dough ball, cover the bowl with a clean towel, and let rest 15 to 30 minutes (or let rise up to
+1 hour if you have more time).
 
 ### Step 4
 
-Add the all-purpose flour, salt, and instant yeast, mixing well until no dry spots remain. Using a wet hand and a light
-touch, quickly work the dough against the side of the bowl until it begins to smooth out and is tacky.
+Turn the dough onto a well-floured surface and divide it in half. Set one half aside. Roll the other half into a
+rectangle about 15 inches long. Starting from the long side, roll the dough into a cylinder.
 
 ### Step 5
 
-Once you’ve mixed your dough, let it rest, covered, for 20 minutes.
+Turn both ends in and pinch the seams closed. Round the edges and place onto a baking sheet lined with a silicone mat or
+parchment paper. Repeat with the second half of the dough. Make three diagonal cuts across the top of each loaf. Cover
+loaves lightly with a towel and let rise 30 to 60 minutes (the longer the better).
 
 ### Step 6
 
-To fold the dough. Using a wet hand or bowl scraper, reach down between the side of the bowl and the dough, as though
-you were going to lift the dough out. Instead of lifting, stretch the bottom of the dough up and over its top. Repeat 8
-to 12 more times, working your way around the bowl. This process of stretching the dough, which takes the place of
-kneading, is called a bowl fold.
+Preheat the oven to 400°F. Bake for 17 to 23 minutes, or until the tops are golden brown and the loaves sound hollow
+when tapped. If browning too fast, lightly cover with foil and lower the temperature to 375°F.
 
 ### Step 7
 
-Cover and let the dough rest for another 20 minutes, then perform another bowl fold.
-
-### Step 8
-
-Let the dough rest for 20 minutes, then perform a coil fold. With wet hands, reach under the dough and stretch the
-middle upward until the dough releases from the dish. Roll it forward off your hands, allowing it to fold over (or
-“coil”) on itself. Rotate the bowl 90° (a quarter turn) and repeat 2 to 3 more times, until the dough resists
-stretching.
-
-### Step 9
-
-Cover and let the dough rest at room temperature for 1 hour, or until it feels very puffy and marshmallowy.
-
-### Step 10
-
-Use a bowl scraper to gently ease the dough out of the bowl and onto a work surface lightly dusted with flour, then
-divide the dough into 2 even pieces (650 g each).
-
-### Step 11
-
-Gently preshape each piece of dough into a round.
-
-### Step 12
-
-Cover the preshaped dough and let it rest on a lightly floured surface for 15 minutes.
-
-### Step 13
-
-Generously dust two 9" x 3" round or oval proofing baskets (brotforms) with flour. Shape each piece of dough into a
-boule or bâtard, then place them seam-side up in the prepared baskets.
-
-### Step 14
-
-Cover the baskets and let the dough rise until it looks and feels marshmallowy and a small indentation remains when
-pressed with a floured finger, 45 minutes to 1 hour. Meanwhile, preheat the oven to 475°F with a baking steel or stone
-on the middle rack and an empty cast iron skillet or a cake pan filled with lava rocks on the rack below. If possible,
-adjust the stone and pan so that the skillet isn't directly under the stone, making it easier for steam to reach the
-baking bread.
-
-### Step 15
-
-When ready to bake, gently invert the loaves side by side onto a sheet of parchment. Use a baker’s lame or razor blade
-to score the tops of the loaves.
-
-### Step 16
-
-Load the loaves (still on the parchment) into the oven, placing them on the stone, and carefully pour about 1 cup
-(roughly 227 g) warm water into the skillet.
-
-### Step 17
-
-Bake the loaves for 32 to 38 minutes, until the crust is firm and medium golden brown. Let the loaves cool completely
-before slicing. French bread is best eaten the day it's baked. Freeze for longer storage.
+Brush the tops with melted [salted butter](../ingredients/butter/butter.md) (optional), if desired. Slice and serve
+while warm.
 
 !!! tip
+    For a crispier, shinier crust, brush the loaves with 1 whisked egg white mixed with 1 tsp water before baking, and
+    toss a few ice cubes into the bottom of the oven to create steam (adding a few extra minutes to the bake time).
 
-    If you’d like, you can replace the generous 1/4 teaspoon instant yeast in the preferment with 1 tablespoon (14 g)
-    sourdough culture for more flavor.
+## :link: Source
 
-!!! tip
-
-    You can substitute up to 25% whole wheat in place of some of the all-purpose flour in the final dough without
-    making any significant changes to hydration. To do this, make the preferment as written, then use 3 1/4 cups
-    (390 g) all-purpose flour and 1 cup plus 2 1/2 tablespoons (130g) whole wheat flour in the dough. All other
-    instructions remain the same.
-
-## :link: Sources
-
-- <https://www.kingarthurbaking.com/recipes/everyday-french-loaf-recipe>
-- <https://www.youtube.com/watch?v=A-QvjTmSJyY>
+- <https://www.iheartnaptime.net/homemade-french-bread/>
 
 [1]: <../assets/images/french-bread.webp>
