@@ -2,6 +2,8 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - ramekins
+        - serving glasses
         - 10-inch tube pan
         - large metal spoon
         - large metal bowl
@@ -256,6 +258,7 @@ emoji:
         - patterned rolling pin
   ingredients:
     - apple:
+        - chocolate shavings
         - raspberry jam
         - sugared cranberries
         - ripe banana
@@ -689,6 +692,7 @@ emoji:
         - unsweetened cherry juice
         - canned dark sweet cherries in light syrup
     - chestnut:
+        - bittersweet chocolate
         - hazelnuts
         - freshly grated nutmeg
         - walnut pieces
