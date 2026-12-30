@@ -1,72 +1,71 @@
 ---
 comments: true
-tags:
-  - jean-pierre
-  - side
+cook time: 10 minutes
 hero: assets/images/creamed-spinach.webp
+prep time: 5 minutes
+servings: 4
+source: https://www.wholesomeyum.com/easy-low-carb-keto-creamed-spinach-recipe/
+tags:
+  - side
+  - spinach
+  - vegetable
+  - vegetarian
+total time: 15 minutes
 ---
 
-# :leafy_green: Creamed Spinach
+# :green_salad: Creamed Spinach
 
-![Creamed Spinach](../../assets/images/creamed-spinach.webp){ loading=lazy }
+![Creamed Spinach][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 14 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 4 | 15 minutes |
 
 ## :salt: Ingredients
 
-- :leafy_green: 1 lb (454 g) spinach
-- :butter: 4 oz (113 g) unsalted butter
-- :tea: 1 cup (142 g) red onion, diced
-- :bread: 2 oz (57 g) all-purpose flour
-- :glass_of_milk: 4 cups (908 g) milk
-- :salt: some salt
-- :salt: some pepper
-- :garlic: 2 Tbsp garlic
-- :droplet: 1 dash hot sauce
-- :tangerine: 1 Tbsp (14 g) lemon juice
-- :cheese_wedge: 4 oz (113 g) English cheddar
-- 4 oz (113 g) Gruyere
-- :tangerine: 1 lemon zest
-- :cheese_wedge: 2 Tbsp (12 g) Parmesan cheese
-- :herb: 2 Tbsp parsley
+- :butter: 3 tbsp (42 g) [unsalted butter](../../ingredients/butter/butter.md)
+- :garlic: 4 cloves garlic
+- :leafy_green: 10 oz (283 g) baby spinach
+- :glass_of_milk: 1/2 cup (114 g) heavy cream
+- :cheese: 4 oz (113 g) [cream cheese](../../ingredients/cream-cheese.md)
+- :herb: 1 tsp [Italian seasoning](../../ingredients/seasonings/italian-seasoning.md)
+- :salt: 1/4 tsp sea salt
+- :salt: 1/4 tsp black pepper
+- :cheese: Parmesan cheese
 
 ## :cooking: Cookware
 
-- 1 potato ricer
-- 1 kitchen towel
-- 1 saucepan
-- 1 buttered lasagna pan
+- :shallow_pan_of_food: 1 large skillet
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Preheat oven to 275°F.
+Melt [unsalted butter](../../ingredients/butter/butter.md) in a large skillet with tall sides over medium heat. Add
+minced garlic and sauté for about 1 minute, until fragrant.
 
 ### Step 2
 
-Remove the stems of the spinach leaves and steam in salty boiling water for about 1.5 minutes. Plunge them in ice water
-to stop the cooking process, and squeeze as much water as possible using a potato ricer or your hands, or a kitchen
-towel.
+Add baby spinach and sauté for 2 to 4 minutes, until just barely wilted. If the pan is too full to stir, add what fits
+and cover for 1 to 2 minutes to wilt the bottom layer, then fold and add the remaining spinach as needed.
 
 ### Step 3
 
-In a saucepan, heat the unsalted butter, add the red onion, diced and cook for a couple of minutes. Add the all-purpose
-flour and cook for a couple more minutes. Add the milk and cook for 5 to 7 minutes at low heat and season to taste with
-salt and pepper. Add the spinach and mix very well. Add garlic, hot sauce and lemon juice. Cook for a few more minutes
-again and add the English cheddar, Gruyere (save a little to top the dish) and cook for another 5 minutes at low heat.
-Add chopped parsley and lemon zest.
+Add heavy cream, [cream cheese](../../ingredients/cream-cheese.md) (cut into small pieces),
+[Italian seasoning](../../ingredients/seasonings/italian-seasoning.md), sea salt, and black pepper. Stir constantly
+until the cream cheese melts, then simmer for 2 to 3 minutes until thickened.
 
 ### Step 4
 
-Pour the cooked mixture into a buttered lasagna pan and top the spinach with Parmesan cheese and parsley.
+Serve warm, topped with grated Parmesan cheese if desired.
 
-### Step 5
+!!! tip
 
-Bake in the preheated oven until golden brown.
+    You can substitute 6 oz frozen spinach (thawed and drained well) for the fresh baby spinach. The sauce will
+    continue to thicken as it cools from hot to warm.
 
 ## :link: Source
 
-- <https://chefjeanpierre.com/recipes/side-dishes/creamed-spinach/>
+- <https://www.wholesomeyum.com/easy-low-carb-keto-creamed-spinach-recipe/>
+
+[1]: <../../assets/images/creamed-spinach.webp>
