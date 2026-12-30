@@ -116,6 +116,10 @@ emoji:
         - muffin tin
         - 8-inch square metal baking pan
         - 8x8-inch baking pan
+        - 8x8-inch square baking dish
+        - 8x8 baking dish
+        - 8x8 square pan
+        - 9x5 bread pan
         - baking pan
         - 8-inch baking dish
         - cookie molds
@@ -198,6 +202,7 @@ emoji:
         - oven
         - wide skillet
         - medium saucepan
+        - small/medium saucepans
         - saucepan
         - large saucepan
         - large stainless steel saucepan
@@ -595,6 +600,7 @@ emoji:
         - yellow cake mix
         - devil's food cake mix
     - candy:
+        - crushed candy canes
         - pearl sugar
         - sweetener of choice
         - cane sugar
@@ -1415,6 +1421,7 @@ emoji:
         - tahini
     - shamrock:
         - mint extract
+        - peppermint extract
     - shell:
         - conchas (mexican pan dulce)
     - spaghetti:
