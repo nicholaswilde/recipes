@@ -6,6 +6,7 @@ output_dir = "docs"
 assets_dir = "docs/assets/images"
 convert_images = "webp"
 image_quality = 80
+optimize_png = true
 emoji_file = "includes/emoji.yaml"
 weights_file = "includes/weights.yaml"
 link_dirs = ["ingredients", "sauces-and-dressings", "breads"]

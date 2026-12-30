@@ -41,7 +41,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends webp
       - name: Install cook-docs
         env:
-          COOK_DOCS_VERSION: "0.9.8"
+          COOK_DOCS_VERSION: "0.10.0"
         run: |
           mkdir -p "${HOME}/.local/bin"
           pkg="cook-docs_${COOK_DOCS_VERSION}_Linux_x86_64"
@@ -51,7 +51,9 @@ jobs:
           "${HOME}/.local/bin/cook-docs" --version
       - name: Validate cook-docs config and templates
         run: cook-docs doctor --strict
-      - name: Validate Cooklang syntax and ignored ingredients
-        run: |
-          cook-docs doctor --only syntax,ignored
-          cook-docs doctor --only ignored --strict
+      - name: Validate Cooklang syntax, ignored ingredients, and navigation
+        run: >-
+          cook-docs doctor
+          --only syntax,ignored,nav
+          --ignore-rule deprecated_metadata_syntax
+          --strict-only ignored

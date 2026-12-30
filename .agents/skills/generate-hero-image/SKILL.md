@@ -29,13 +29,13 @@ This skill automates the creation of a hero image for a recipe using the `genera
    ```
 
 4. **Update Recipe Documentation:**
-   Compile the recipe with `cook-docs` (`.cookdocs.toml` sets `convert_images = "webp"`, `assets_dir = "docs/assets/images"`, and `merge = true`). This converts the `.jpg` to `.webp` via `cwebp`, writes it to `docs/assets/images/`, and updates the Markdown `hero:` frontmatter and body embed without clobbering manual edits:
+   Compile the recipe with `cook-docs` (`.cookdocs.toml` sets `convert_images = "webp"`, `optimize_png = true`, `assets_dir = "docs/assets/images"`, and `merge = true`). This converts `.jpg` to `.webp` via `cwebp`, optimizes `.png` via `oxipng`, writes to `docs/assets/images/`, and updates the Markdown `hero:` frontmatter and body embed without clobbering manual edits:
 
    ```bash
    cook-docs "cook/<category>/<Recipe Name>.cook"
    ```
 
-   *(Use `bash scripts/move.sh "cook/<category>/<Recipe Name>.cook"` instead only if you need Pillow fallback for a truncated JPEG, `oxipng` PNG optimization, or full spell/link checks.)*
+   *(Use `bash scripts/move.sh "cook/<category>/<Recipe Name>.cook"` instead only if you need Pillow fallback for a truncated JPEG or full spell/link checks.)*
 
 5. **Commit the Changes:**
    Add and commit the new `.jpg` source image, the compiled `.md` markdown file, and the `.webp` image to version control.

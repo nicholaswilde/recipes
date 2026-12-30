@@ -8,12 +8,13 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 
 | Script / Command | Taskfile Shortcut | Purpose |
 | :--- | :--- | :--- |
-| `scripts/move.sh` | `task move FILES="<path>"` | Compiles a single `.cook` recipe directly into `docs/` via `cook-docs` (`.cookdocs.toml` + `cook/recipe.md.gotmpl` for frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis, gram weights, ingredient & step cross-links, JPEG-to-WebP conversion, non-destructive merge, and `zensical.toml` nav sync), runs Pillow/PNG post-processing, formats with `rumdl` and `mdfm fmt`, validates frontmatter via `mdfm check`, and checks spelling/links. |
+| `scripts/move.sh` | `task move FILES="<path>"` | Compiles a single `.cook` recipe directly into `docs/` via `cook-docs` (`.cookdocs.toml` + `cook/recipe.md.gotmpl` for frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis, gram weights, ingredient & step cross-links, JPEG-to-WebP conversion, PNG optimization via `optimize_png`, non-destructive merge, and `zensical.toml` nav sync), runs Pillow fallback on truncated JPEGs, formats with `rumdl` and `mdfm fmt`, validates frontmatter via `mdfm check`, and checks spelling/links. |
 | `scripts/commit.sh` | `task commit FILES="<path>"` | Automates staging files, prompts for issue number, and commits with standard conventional message. |
 | `scripts/spellcheck.sh` | `task spellcheck` | Re-generates `_typos.toml` and spellchecks the repository. |
 | `scripts/linkcheck.sh` | `task linkcheck` | Runs the `lychee` link checker. |
-| `cook-docs --jsonify \| jq` | `task list-ingredients` | Lists all unique ingredients across all `.cook` recipes. |
-| `scripts/lint_changed.py` | `task lint-changed` | Lints only modified/changed files with `rumdl`, `mdfm check`, `mdfm fmt --check` (`docs/` and `cook/`), `cook-docs doctor --only syntax,ignored` (`cook/`), and `yamllint-rs` (saves tokens). |
+| `cook-docs --jsonify --json-array \| jq` | `task list-ingredients` | Lists all unique ingredients across all `.cook` recipes. |
+| `cook-docs doctor --only nav` | `task doctor:nav` | Audits `zensical.toml` navigation for broken, duplicate, and missing recipe entries. |
+| `scripts/lint_changed.py` | `task lint-changed` | Lints only modified/changed files with `rumdl`, `mdfm check`, `mdfm fmt --check` (`docs/` and `cook/`), `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored` (`cook/`), `cook-docs doctor --only nav` (`zensical.toml`), and `yamllint-rs` (saves tokens). |
 | `scripts/git_summary.py` | `task git-summary` | Displays a token-efficient summary of the git workspace status and changes. |
 | `scripts/hyperlink_ingredient.py` | `task hyperlink-ingredient TARGET="<path>" INGREDIENT="<name>"` | Hyperlinks occurrences of an ingredient to its recipe/file. |
 | `scripts/hyperlink_ingredient_global.py` | `task hyperlink-ingredient-global INGREDIENT="<name>"` | Globally hyperlinks occurrences of an ingredient across all recipes. |
@@ -37,13 +38,14 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 #### [move.sh](move.sh)
 
 * **Usage**: `./scripts/move.sh [-f|--force] <recipe.cook>`
-* **Description**: Validates `.cook` syntax and ignored ingredients with `cook-docs doctor --only syntax,ignored`,
+* **Description**: Validates `.cook` syntax and ignored ingredients with
+  `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
   compiles the single recipe directly into `docs/` via `cook-docs` using `.cookdocs.toml` and `cook/recipe.md.gotmpl`
   (handling frontmatter, `[category_tags]`, H1 `titleEmoji`, ingredient/cookware emojis from `includes/emoji.yaml`,
-  gram weights from `includes/weights.yaml`, ingredient & step cross-links, JPEG-to-WebP conversion, non-destructive
-  merging unless `-f`/`--force` is passed, and `zensical.toml` navigation sync), runs Pillow fallback / `oxipng`
-  post-processing when needed, formats with `rumdl` and `mdfm fmt`, validates frontmatter via `mdfm check`, and
-  runs spell/link checks.
+  gram weights from `includes/weights.yaml`, ingredient & step cross-links, JPEG-to-WebP conversion, PNG optimization
+  via `optimize_png`, non-destructive merging unless `-f`/`--force` is passed, and `zensical.toml` navigation sync),
+  runs Pillow fallback when `cwebp` fails on a truncated JPEG, formats with `rumdl` and `mdfm fmt`, validates
+  frontmatter via `mdfm check`, and runs spell/link checks.
 
 #### [commit.sh](commit.sh)
 
@@ -141,10 +143,11 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 #### [check_recipe_emojis.py](check_recipe_emojis.py)
 
 * **Usage**: `uv run scripts/check_recipe_emojis.py [--fix] <recipe.cook>`
-* **Description**: Uses `cook-docs doctor --only emojis --json` to detect unmapped ingredients (`@`)
-  and cookware (`#`) against [includes/emoji.yaml](../includes/emoji.yaml) (plus gemoji shortcode
-  validation), exiting non-zero when mappings are missing or invalid. The optional `--fix` flag
-  automatically maps missing items using heuristics, similarity matching, or fallback groups.
+* **Description**: Uses `cook-docs doctor --only emojis --json` structured `details`
+  (`unmapped_ingredients`, `unmapped_cookware`) to detect unmapped ingredients (`@`) and cookware (`#`)
+  against [includes/emoji.yaml](../includes/emoji.yaml) (plus gemoji shortcode validation), exiting
+  non-zero when mappings are missing or invalid. The optional `--fix` flag automatically maps missing
+  items using heuristics, similarity matching, or fallback groups.
 
 #### [generate_typos_config.py](generate_typos_config.py)
 
@@ -208,7 +211,9 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 * **Usage**: `uv run python3 scripts/lint_changed.py` or `task lint-changed`
 * **Description**: A specialized linter wrapper that detects modified, staged, or untracked Markdown,
   Cooklang, and YAML files in the git workspace, running `rumdl`, `mdfm check`, `mdfm fmt --check`
-  (on `docs/**/*.md` and `cook/**/*.cook`), `cook-docs doctor --only syntax,ignored` (on `cook/**/*.cook`),
+  (on `docs/**/*.md` and `cook/**/*.cook`),
+  `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`
+  (on `cook/**/*.cook`), `cook-docs doctor --only nav` (when `zensical.toml` changes),
   and `yamllint-rs` only on those files to save context tokens.
 
 #### [git_summary.py](git_summary.py)

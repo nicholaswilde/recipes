@@ -20,8 +20,8 @@ jobs:
           jules_api_key: ${{ secrets.JULES_API_KEY }}
           prompt: |
             1. Optimize oversized images in the repository that are larger than 500KB (note: `cook-docs` handles
-               JPEG-to-WebP conversion automatically for `.cook`-backed recipes; focus on resizing oversized
-               assets and optimizing PNGs).
+               JPEG-to-WebP conversion and PNG optimization (`optimize_png = true` via `oxipng`) automatically for
+               `.cook`-backed recipes; focus on resizing oversized assets and optimizing legacy/Markdown-only assets).
             2. Resize oversized images to a maximum width of 1920px maintaining aspect ratio.
             3. If any remaining legacy image extensions change (e.g. to .webp), update references in .md files.
             4. Validate all image links in Markdown files and flag broken ones.

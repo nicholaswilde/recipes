@@ -32,12 +32,13 @@ When a new `.cook` recipe file is compiled, relocate it to its final destination
   ```
 
 * **Under the Hood**: Invokes [scripts/move.sh](file:///home/nicholas/git/nicholaswilde/recipes/scripts/move.sh),
-  which validates syntax and ignored ingredients via `cook-docs doctor --only syntax,ignored`, compiles directly into
-  `docs/` via `cook-docs` (configured in `.cookdocs.toml` + `cook/recipe.md.gotmpl` for frontmatter, `[category_tags]`,
-  H1 `titleEmoji`, emojis from `includes/emoji.yaml`, gram weights from `includes/weights.yaml`, ingredient & step
-  cross-links, JPEG-to-WebP image conversion, non-destructive `--merge` unless `-f`/`--force`, and `zensical.toml`
-  navigation sync), runs Pillow fallback / `oxipng` PNG optimization when needed, formats with `rumdl`, and runs
-  spell/link validation.
+  which validates syntax and ignored ingredients via
+  `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
+  compiles directly into `docs/` via `cook-docs` (configured in `.cookdocs.toml` + `cook/recipe.md.gotmpl` for
+  frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis from `includes/emoji.yaml`, gram weights from
+  `includes/weights.yaml`, ingredient & step cross-links, JPEG-to-WebP image conversion, PNG optimization via
+  `optimize_png`, non-destructive `--merge` unless `-f`/`--force`, and `zensical.toml` navigation sync), runs
+  Pillow fallback on truncated JPEGs, formats with `rumdl`, and runs spell/link validation.
 
 #### Commit Recipe Changes
 
@@ -148,6 +149,10 @@ When `docs/reference/measuring.md` is updated, regenerate `includes/weights.yaml
 
   # Validate config, templates, syntax, images, and emojis
   task doctor
+
+  # Audit zensical.toml navigation (broken, duplicate, missing) and preview pruning
+  task doctor:nav
+  cook-docs --prune-nav --dry-run
   ```
 
 #### Auto-Fix Broken Relative Links
@@ -244,7 +249,7 @@ To automatically map and fix missing emojis in `includes/emoji.yaml` using simil
   uv run scripts/check_recipe_emojis.py --fix cook/category/recipe.cook
   ```
 
-* **Under the Hood**: Delegates unmapped emoji detection to `cook-docs doctor --only emojis --json` (keeping exact parity with `cook-docs` rendering) plus gemoji shortcode validation. With `--fix`, maps missing terms using keyword heuristics (e.g. `cheese` -> `cheese_wedge`, `chili`/`pepper` -> `hot_pepper`, `onion`/`scallion` -> `tea`, `tomato`/`salsa` -> `tomato`, `cream`/`milk`/`butter` -> `glass_of_milk`, cookware containing `pan`/`skillet`/`pot`/`spoon`/`whisk` -> `bowl_with_spoon`), word-overlap, and SequenceMatcher similarity, falling back to `takeout_box` / `bowl_with_spoon` and running `task emoji-sort`.
+* **Under the Hood**: Delegates unmapped emoji detection to `cook-docs doctor --only emojis --json` structured `details` (`unmapped_ingredients`, `unmapped_cookware`, keeping exact parity with `cook-docs` rendering) plus gemoji shortcode validation. With `--fix`, maps missing terms using keyword heuristics (e.g. `cheese` -> `cheese_wedge`, `chili`/`pepper` -> `hot_pepper`, `onion`/`scallion` -> `tea`, `tomato`/`salsa` -> `tomato`, `cream`/`milk`/`butter` -> `glass_of_milk`, cookware containing `pan`/`skillet`/`pot`/`spoon`/`whisk` -> `bowl_with_spoon`), word-overlap, and SequenceMatcher similarity, falling back to `takeout_box` / `bowl_with_spoon` and running `task emoji-sort`.
 
 #### Check and Fix Recipe Header Emojis
 

@@ -48,49 +48,17 @@ def get_valid_gemoji():
         return None
 
 
-def _split_doctor_items(raw_list, known_names):
-    """Split a comma-separated doctor item list while preserving commas inside names."""
-    remaining = raw_list.strip()
-    if not remaining:
-        return []
-    candidates = sorted(
-        {name.strip() for name in known_names if name and name.strip()},
-        key=len,
-        reverse=True,
-    )
-    parsed = []
-    while remaining:
-        matched = None
-        rem_lower = remaining.lower()
-        for name in candidates:
-            name_lower = name.lower()
-            if rem_lower == name_lower or rem_lower.startswith(name_lower + ", "):
-                matched = remaining[: len(name)]
-                remaining = remaining[len(name) :].lstrip()
-                if remaining.startswith(","):
-                    remaining = remaining[1:].lstrip()
-                break
-        if matched is not None:
-            parsed.append(matched)
-        else:
-            head, sep, tail = remaining.partition(", ")
-            parsed.append(head.strip())
-            remaining = tail.strip() if sep else ""
-    return parsed
-
-
 def extract_recipe_items(cook_path):
-    """Extract ingredients and cookware via cook-docs --jsonify (Cooklang AST)."""
+    """Extract ingredients and cookware via cook-docs --jsonify --json-array (Cooklang AST)."""
     parent = str(Path(cook_path).resolve().parent)
     res = subprocess.run(
-        ["cook-docs", "-c", parent, "--jsonify", cook_path],
+        ["cook-docs", "-c", parent, "--jsonify", "--json-array", cook_path],
         capture_output=True,
         text=True,
         check=True,
     )
     parsed = json.loads(res.stdout)
-    if isinstance(parsed, list):
-        parsed = parsed[0] if parsed else {}
+    parsed = parsed[0] if isinstance(parsed, list) and parsed else {}
     ingredients = {
         item["Name"].strip()
         for item in parsed.get("Ingredients", [])
@@ -104,8 +72,8 @@ def extract_recipe_items(cook_path):
     return ingredients, cookware
 
 
-def find_unmapped_with_doctor(cook_path, emoji_path, known_ingredients, known_cookware):
-    """Query cook-docs doctor --only emojis --json for unmapped items."""
+def find_unmapped_with_doctor(cook_path, emoji_path):
+    """Query cook-docs doctor --only emojis --json for structured unmapped items."""
     parent = str(Path(cook_path).resolve().parent)
     res = subprocess.run(
         [
@@ -131,19 +99,9 @@ def find_unmapped_with_doctor(cook_path, emoji_path, known_ingredients, known_co
     for check in report.get("checks", []):
         if check.get("category") != "recipe_emojis" or check.get("severity") == "ok":
             continue
-        msg = check.get("message", "")
-        m = re.search(r"'\s+\((.+)\)\s*$", msg)
-        if not m:
-            continue
-        for part in m.group(1).split("; "):
-            if part.startswith("ingredients: "):
-                missing_ingredients.extend(
-                    _split_doctor_items(part[len("ingredients: ") :], known_ingredients)
-                )
-            elif part.startswith("cookware: "):
-                missing_cookware.extend(
-                    _split_doctor_items(part[len("cookware: ") :], known_cookware)
-                )
+        details = check.get("details") or {}
+        missing_ingredients.extend(details.get("unmapped_ingredients") or [])
+        missing_cookware.extend(details.get("unmapped_cookware") or [])
     return missing_ingredients, missing_cookware
 
 
@@ -289,7 +247,7 @@ def main():
 
     ingredients, cookware = extract_recipe_items(cook_path)
     missing_ingredients, missing_cookware = find_unmapped_with_doctor(
-        cook_path, emoji_path, ingredients, cookware
+        cook_path, emoji_path
     )
 
     with open(emoji_path, "r", encoding="utf-8") as f:

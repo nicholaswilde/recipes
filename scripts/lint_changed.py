@@ -61,6 +61,7 @@ def main():
     cook_files = []
     frontmatter_files = []
     yaml_files = []
+    nav_changed = False
     ignored_docs = {
         "docs/README.md",
         "docs/index.md",
@@ -71,6 +72,8 @@ def main():
         if not os.path.exists(path):
             continue
         norm_path = path.replace("\\", "/")
+        if norm_path == "zensical.toml":
+            nav_changed = True
         if path.endswith(".md"):
             md_files.append(path)
             if norm_path.startswith("docs/") and norm_path not in ignored_docs:
@@ -124,13 +127,35 @@ def main():
                 " with cook-docs doctor..."
             )
             result = subprocess.run(
-                ["cook-docs", "doctor", "--only", "syntax,ignored"] + cook_files
+                [
+                    "cook-docs",
+                    "doctor",
+                    "--only",
+                    "syntax,ignored",
+                    "--ignore-rule",
+                    "deprecated_metadata_syntax",
+                    "--strict-only",
+                    "ignored",
+                ]
+                + cook_files
             )
             if result.returncode != 0:
                 has_errors = True
         else:
             print(
                 "\nWarning: 'cook-docs' not found; skipping Cooklang validation."
+            )
+
+    # Audit zensical.toml navigation when modified
+    if nav_changed:
+        if shutil.which("cook-docs"):
+            print("\nAuditing zensical.toml navigation with cook-docs doctor...")
+            result = subprocess.run(["cook-docs", "doctor", "--only", "nav"])
+            if result.returncode != 0:
+                has_errors = True
+        else:
+            print(
+                "\nWarning: 'cook-docs' not found; skipping nav audit."
             )
 
     # Lint YAML files

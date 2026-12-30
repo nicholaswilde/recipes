@@ -88,29 +88,18 @@ function postprocess_image() {
   src_ext="${src_ext,,}"
 
   if [[ "${src_ext}" == "jpg" || "${src_ext}" == "jpeg" ]]; then
-    # cook-docs converts jpg/jpeg to webp via cwebp; salvage via Pillow only on fallback
+    # cook-docs converts jpg/jpeg to webp via cwebp before rendering; on fallback it copies
+    # the raw file and renders referencing the original extension.
     local webp_path="${IMAGES_PATH}/${slug}.webp"
     local raw_path="${IMAGES_PATH}/${slug}.${src_ext}"
     if [ ! -f "${webp_path}" ] && [ -f "${raw_path}" ]; then
       if uv run python3 -c "import sys; from PIL import Image, ImageFile; ImageFile.LOAD_TRUNCATED_IMAGES = True; Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2], 'WEBP', quality=80)" "${raw_path}" "${webp_path}" &>/dev/null; then
         lb_infoln "Converted image to WebP (Pillow fallback)"
         rm -f "${raw_path}"
+        local escaped_webp="${slug//&/\\&}.webp"
+        sed -i "s|assets/images/${slug}\.${src_ext}|assets/images/${escaped_webp}|g" "${md_path}"
       else
         lb_infoln "Warning: Failed to convert image to WebP; keeping ${slug}.${src_ext}"
-        local escaped_name="${slug//&/\\&}.${src_ext}"
-        sed -i "s|assets/images/${slug}\.webp|assets/images/${escaped_name}|g" "${md_path}"
-      fi
-    fi
-  elif [[ "${src_ext}" == "png" ]]; then
-    local png_path="${IMAGES_PATH}/${slug}.png"
-    if [ -f "${png_path}" ]; then
-      if command_exists oxipng; then
-        lb_infoln "Optimizing PNG image"
-        if ! oxipng -o 4 --strip safe "${png_path}" &>/dev/null; then
-          lb_infoln "Warning: Failed to optimize PNG image using oxipng"
-        fi
-      else
-        lb_infoln "Warning: oxipng not found, skipping PNG optimization"
       fi
     fi
   fi
@@ -136,7 +125,8 @@ function move_files(){
   cd "${ROOT_DIR}"
 
   # Single-pass compile: frontmatter, category tags, H1 titleEmoji, emojis, gram weights,
-  # ingredient & step cross-links, WebP asset conversion, merge, and zensical.toml nav sync
+  # ingredient & step cross-links, WebP conversion, PNG optimization (optimize_png), merge,
+  # and zensical.toml nav sync
   cook-docs "${cook_docs_args[@]}" "${recipe_path}"
   test -f "${new_markdown_path}" || { printf "File does not exist, %s\n" "${new_markdown_path}"; exit 1; }
 

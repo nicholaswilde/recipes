@@ -11,6 +11,7 @@
 ################################################################################
 
 import importlib.util
+import json
 import shutil
 import subprocess
 import sys
@@ -56,8 +57,7 @@ class TestCookDocsCompilePipeline(unittest.TestCase):
             str(self.docs_root),
             "--assets-dir",
             str(self.assets_dir),
-            "--nav-file",
-            str(nav_file),
+            *(["--nav-file", str(nav_file)] if nav_file else ["--no-nav-sync"]),
             *extra_args,
         ]
         res = subprocess.run(cmd, capture_output=True, text=True)
@@ -146,8 +146,8 @@ Mix @baking powder{1%tsp}, @basil pesto{2%Tbsp}, @fresh basil{2%Tbsp}, @cinnamon
         self.assertIn("- :apple: 0.25 to 0.5 cup agave", out)
         self.assertIn("- :salt: salt (pinch)", out)
         self.assertIn("- :avocado: neutral oil", out)
-        self.assertIn("- :shallow_pan_of_food: 1 saucepan", out)
-        self.assertIn("- :bowl_with_spoon: 1 large bowl", out)
+        self.assertIn("- :shallow_pan_of_food: saucepan", out)
+        self.assertIn("- :bowl_with_spoon: large bowl", out)
         # link_in_steps cross-links inside Step directions
         self.assertIn("[rice flour](../ingredients/rice-flour.md), agave", out)
 
@@ -384,6 +384,217 @@ Bake pie.
         self.assertIn('=== "9 Inch"', merged)
         self.assertIn('=== "10 Inch"', merged)
         self.assertIn("Bake apples thoroughly.", merged)
+
+    def test_cooklang_sections_notes_prep_notes_and_timer_ranges(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Section Note Test.cook"
+        recipe.write_text(
+            """---
+serves: 4
+source: https://example.com/sections
+---
+
+> Make ahead and chill overnight.
+
+== Batter ==
+
+Cream @unsalted butter{1%cup}(softened) and bake for ~{3-5%minutes}.
+
+== Glaze ==
+
+Brush with @honey{2%Tbsp}.
+""",
+            encoding="utf-8",
+        )
+
+        self._run_cook_docs(str(recipe))
+        out = (self.docs_root / "main" / "section-note-test.md").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("### Batter", out)
+        self.assertIn("#### Step 1", out)
+        self.assertIn("### Glaze", out)
+        self.assertIn("softened", out)
+        self.assertIn("3-5 minutes", out)
+        self.assertIn("## :memo: Notes", out)
+        self.assertIn("Make ahead and chill overnight.", out)
+
+    def test_doctor_emojis_json_structured_details(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Emoji Details Test.cook"
+        recipe.write_text(
+            """---
+source: https://example.com
+---
+
+Stir @mystery spice (optional){1%tsp} in a #magic vessel{}.
+""",
+            encoding="utf-8",
+        )
+        res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "doctor",
+                "--only",
+                "emojis",
+                "--json",
+                str(recipe),
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        report = json.loads(res.stdout)
+        emoji_checks = [
+            c for c in report["checks"] if c["category"] == "recipe_emojis"
+        ]
+        self.assertEqual(len(emoji_checks), 1)
+        details = emoji_checks[0]["details"]
+        self.assertIn("mystery spice (optional)", details["unmapped_ingredients"])
+        self.assertIn("magic vessel", details["unmapped_cookware"])
+
+    def test_doctor_ignore_deprecated_and_strict_only_ignored(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        legacy = main_dir / "Legacy Meta.cook"
+        legacy.write_text(
+            ">> source: https://example.com\n>> serves: 2\n\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        ok_res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "doctor",
+                "--only",
+                "syntax,ignored",
+                "--ignore-rule",
+                "deprecated_metadata_syntax",
+                "--strict-only",
+                "ignored",
+                str(legacy),
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(ok_res.returncode, 0, ok_res.stdout + ok_res.stderr)
+
+        bad = main_dir / "Legacy Spray.cook"
+        bad.write_text(
+            ">> source: https://example.com\n\nCoat with @nonstick baking spray{}.\n",
+            encoding="utf-8",
+        )
+        bad_res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "doctor",
+                "--only",
+                "syntax,ignored",
+                "--ignore-rule",
+                "deprecated_metadata_syntax",
+                "--strict-only",
+                "ignored",
+                str(bad),
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertNotEqual(bad_res.returncode, 0)
+        self.assertIn("nonstick baking spray", bad_res.stdout + bad_res.stderr)
+
+    def test_doctor_nav_broken_and_prune_nav(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Good Dish.cook"
+        recipe.write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        nav_path = self.docs_root.parent / "zensical.toml"
+        nav_path.write_text(
+            '[project]\ndocs_dir = "docs"\n\n'
+            '[[project.nav]]\nMain = [\n'
+            '  { "Ghost Dish" = "main/ghost-dish.md" },\n'
+            ']\n',
+            encoding="utf-8",
+        )
+
+        self._run_cook_docs(str(recipe), nav_file=nav_path)
+
+        audit = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "doctor",
+                "--only",
+                "nav",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        report = json.loads(audit.stdout)
+        broken = [
+            c
+            for c in report["checks"]
+            if c.get("category") == "nav"
+            and (c.get("details") or {}).get("kind") == "broken"
+        ]
+        self.assertEqual(len(broken), 1)
+        self.assertEqual(broken[0]["details"]["rel_path"], "main/ghost-dish.md")
+
+        self._run_cook_docs("--prune-nav", str(recipe), nav_file=nav_path)
+        nav_after = nav_path.read_text(encoding="utf-8")
+        self.assertNotIn("main/ghost-dish.md", nav_after)
+        self.assertIn("main/good-dish.md", nav_after)
+
+    def test_jsonify_json_array_single_recipe(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Array Test.cook"
+        recipe.write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "--jsonify",
+                "--json-array",
+                str(recipe),
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        data = json.loads(res.stdout)
+        self.assertIsInstance(data, list)
+        self.assertEqual(len(data), 1)
+        self.assertEqual(data[0]["Ingredients"][0]["Name"], "salt")
 
 
 if __name__ == "__main__":

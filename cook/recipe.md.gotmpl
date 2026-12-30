@@ -30,6 +30,8 @@ hero: {{ toYaml .Frontmatter.hero }}
 
 {{ template "cook.stepsSection" . -}}
 
+{{ template "cook.notesSection" . -}}
+
 {{ template "cook.sourceSection" . }}
 {{- if .Info.ImageSlug }}
 

@@ -113,9 +113,10 @@ Stack: [Taskfile.yaml](Taskfile.yaml), [ci.yaml](.github/workflows/ci.yaml), Doc
 ## Development Commands
 
 - **Serve / Deps:** `task docs:deps`, `task docs:update`, `task serve` (`http://127.0.0.1:8000`), `task server`.
-- **Helpers:** `task emoji-search`, `task list-ingredients`, `task sync-weights`
+- **Helpers:** `task emoji-search`, `task list-ingredients` (`--json-array`), `task sync-weights`
   (`docs/reference/measuring.md` -> `includes/weights.yaml`), `task validate`,
-  `task validate-cook FILE="path/to/recipe.cook"`, `task doctor`, `task watch`.
+  `task validate-cook FILE="path/to/recipe.cook"` (`--ignore-rule deprecated_metadata_syntax --strict-only ignored`),
+  `task doctor`, `task doctor:nav` (`cook-docs doctor --only nav`), `task watch` (images, enrichment, config reload).
 - **Spellcheck:** `task spellcheck-file FILE=path/to/file` (uses `dictionary.txt`; prefer over `task spellcheck`).
 - **Lint:** `task lint` (`rumdl`, `yamllint`, `shuck`, `lint:frontmatter`), `task rumdl`, `task yamllint`,
   `task lint:frontmatter` (`mdfm` via `.mdfm.toml` + `.mdfm-schema.json`, `.mdfm-reference-schema.json`,
@@ -124,7 +125,8 @@ Stack: [Taskfile.yaml](Taskfile.yaml), [ci.yaml](.github/workflows/ci.yaml), Doc
   `task add-tag -- <tag> <paths>`, `task remove-tag -- <tag> <paths>` (never `yq --front-matter`).
 - **Compile & Move:** `FILES=<path/to/cookfile> task move` (single-file `cook-docs` via `.cookdocs.toml` +
   `cook/recipe.md.gotmpl` -> frontmatter, `[category_tags]`, `titleEmoji`, emojis, gram weights,
-  cross-links, WebP, merge, `zensical.toml` nav sync, Pillow/PNG, spell/link checks).
+  cross-links, WebP, PNG optimization via `optimize_png`, merge, `zensical.toml` nav sync, Pillow fallback,
+  spell/link checks).
 - **Linkcheck / CI:** Never run `task linkcheck` project-wide (too slow). Debug CI via `rtk gh ... | cat`.
 
 ## Recipe Content & Formatting Guidelines
@@ -160,8 +162,10 @@ Stack: [Taskfile.yaml](Taskfile.yaml), [ci.yaml](.github/workflows/ci.yaml), Doc
 - **Ingredients & Prep:** Inline in steps (`@ingredient{qty%unit}`), never separate list at top.
   Group prep in name (`@pickling cucumbers sliced 1/4-inch thick{1.5%lbs}`).
   Check [cook/config/ignored_ingredients.yaml](cook/config/ignored_ingredients.yaml) before `@`-tagging.
-- **Cookware & Timers:** `#cookware{}`; `~{duration%unit}`; ranges put max inside (`7 to ~{8%minutes}`,
-  never `~{7-8%minutes}`). Use decimals/fractions (`1.5`, `1/8`), no HTML entities (`&amp;`).
+- **Cookware & Timers:** `#cookware{}`; `~{duration%unit}`; `~{7-8%minutes}` ranges supported natively by
+  `cook-docs` v0.10.0 (keep explicit `total time:` metadata since `sumTimers` currently uses the low bound).
+  Sections (`== Section ==`), standalone notes (`> note`, rendered via `cook.notesSection`), and prep notes
+  (`@ingredient{qty%unit}(prep note)`) supported. Use decimals/fractions (`1.5`, `1/8`), no HTML entities (`&amp;`).
 - **Ounces:** `%oz` = avoirdupois weight -> grams; `%fl oz` = volume -> `includes/weights.yaml` lookup
   (`%fl oz` for volume-measured liquids; `%oz` for solids/weight-measured baking liquids).
 - **Validate:** Run `task validate-cook FILE="path/to/recipe.cook"` before compiling/committing manual edits.

@@ -54,9 +54,10 @@ Import recipe from URL or GitHub issue.
 
 4. **Validation:**
    - Prefer file-specific spellcheck: `task spellcheck-file FILE="docs/{category}/{recipe-name}.md"`
-   - Validate CookLang syntax and ignored ingredients: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"`
+   - Validate CookLang syntax and ignored ingredients: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"` (`--ignore-rule deprecated_metadata_syntax --strict-only ignored`)
    - Check companion image and emoji coverage via `cook-docs doctor`:
      `cook-docs doctor --only images,emojis "cook/{category}/{Recipe Name}.cook"` (or `task doctor -- "cook/{category}/{Recipe Name}.cook"`)
+   - Audit navigation entries: `task doctor:nav` (`cook-docs doctor --only nav`)
    - Auto-map missing ingredient/cookware emojis if flagged by `cook-docs doctor --only emojis`:
      `uv run scripts/check_recipe_emojis.py --fix "cook/{category}/{Recipe Name}.cook"` (then re-run `cook-docs "cook/{category}/{Recipe Name}.cook"` to merge updated emojis; H1 title emojis are populated automatically by `cook-docs` `titleEmoji`)
 

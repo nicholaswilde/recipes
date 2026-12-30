@@ -35,6 +35,6 @@ Guide for importing recipes from manual sources, images, PDFs, or unscrapable we
 3. **Pipeline Steps (Auto):**
    - Copies `.cook` and image to `cook/<category>/`.
    - Runs `check_recipe_emojis.py --fix` so `includes/emoji.yaml` is updated before compiling.
-   - Runs `move.sh` (`cook-docs doctor --only syntax,ignored`, single-file `cook-docs` compile with `[category_tags]`, H1 `titleEmoji`, emojis, weights, ingredient & step cross-links, WebP conversion, merge, and `zensical.toml` nav sync, plus Pillow/PNG post-processing and `rumdl fmt`).
+   - Runs `move.sh` (`cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`, single-file `cook-docs` compile with `[category_tags]`, H1 `titleEmoji`, emojis, weights, ingredient & step cross-links, WebP conversion, PNG optimization via `optimize_png`, merge, and `zensical.toml` nav sync, plus Pillow fallback and `rumdl fmt`).
    - Spellchecks via `generate_typos_config.py` and `typos`.
    - Commits via `gh` CLI.

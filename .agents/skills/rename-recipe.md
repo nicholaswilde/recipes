@@ -54,13 +54,14 @@ This skill safely and completely renames a recipe along with all of its associat
        cook-docs "cook/{category}/{New Name}.cook"
        ```
 
-       This automatically updates `hero:`, H1 title/emoji, image alt/reference links, and inserts the new entry alphabetically into `zensical.toml` while preserving manual sections and `=== "..."` tabs.
+       This automatically updates `hero:`, H1 title/emoji, image alt/reference links, inserts the new entry alphabetically into `zensical.toml`, and cleans up stale cross-section entries on moves while preserving manual sections and `=== "..."` tabs.
    - **Markdown-Only Recipes (no `.cook` file):**
      - Update frontmatter `hero:` path via `mdfm set hero=assets/images/{new-slug}.{jpg|png|webp} docs/{category}/{new-slug}.md`.
      - Update the title (`# :emoji: New Recipe Name`), image alt text (`![New Recipe Name][1]`), and bottom reference path (`[1]: <../../assets/images/{new-slug}.{jpg|png|webp}>`).
      - Add the new entry in alphabetical order in `zensical.toml`.
-   - **Remove Old `zensical.toml` Entry:**
-     - Confirm with the user before removing the old `<old_name>` entry from `zensical.toml`.
+   - **Audit & Remove Old `zensical.toml` Entry:**
+     - Run `task doctor:nav` (`cook-docs doctor --only nav`) to audit broken/duplicate/missing nav entries.
+     - Preview stale-entry cleanup with `cook-docs --prune-nav --dry-run` before confirming with the user and removing the old `<old_name>` entry from `zensical.toml`.
 
 5. **Update Cross-References:**
    - Search the `docs/` folder for any other files containing links or references to the old recipe path (`docs/{category}/{old-slug}.md`).

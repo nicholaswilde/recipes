@@ -615,7 +615,17 @@ def validate_cook_file(cook_path):
     if not shutil.which("cook-docs"):
         return True, "cook-docs CLI not installed; skipped syntax validation"
     result = subprocess.run(
-        ["cook-docs", "doctor", "--only", "syntax,ignored", cook_path],
+        [
+            "cook-docs",
+            "doctor",
+            "--only",
+            "syntax,ignored",
+            "--ignore-rule",
+            "deprecated_metadata_syntax",
+            "--strict-only",
+            "ignored",
+            cook_path,
+        ],
         capture_output=True,
         text=True,
     )
