@@ -1,59 +1,95 @@
 ---
 comments: true
+cook time: 12 minutes
+hero: assets/images/creamy-mushroom-pasta.webp
+prep time: 8 minutes
+servings: 2
+source: https://www.recipetineats.com/creamy-mushroom-pasta/
 tags:
   - italian
-  - jean-pierre
+  - main
+  - mushroom
   - pasta
-hero: assets/images/creamy-mushroom-pasta.webp
+  - vegetarian
+total time: 20 minutes
 ---
 
 # :spaghetti: Creamy Mushroom Pasta
 
-![Creamy Mushroom Pasta](../assets/images/creamy-mushroom-pasta.webp){ loading=lazy }
+![Creamy Mushroom Pasta][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 2 | 15 minutes |
+| 2 | 20 minutes |
 
 ## :salt: Ingredients
 
-- :butter: 2 oz (57 g) unsalted butter
-- :tea: 0.5 cup (105 g) red onion
-- :mushroom: 6 oz (170 g) mushrooms
-- :salt: some salt
-- :salt: some pepper
-- :garlic: 1 Tbsp garlic
-- :apple: 1 Tbsp (11 g) fresh tarragon or sage or thyme or rosemary
-- :leafy_green: 2 cups spinach
-- :stew: 3 fl oz (89 ml) vegetable stock
-- :glass_of_milk: 8 fl oz (227 g) heavy cream
-- :cheese_wedge: 1 cup (100 g) Parmesan
+- :bread: 6 oz (170 g) fettuccine
+- :butter: 2 tbsp (28 g) [unsalted butter](../ingredients/butter/butter.md)
+- :olive: 1/2 tbsp (6 g) olive oil
+- :mushroom: 10 oz (283 g) mushrooms
+- :garlic: 2 cloves garlic
+- :wine_glass: 1/2 cup dry white wine
+- :stew: 1/2 cup [vegetable broth](../ingredients/vegetable-broth.md)
+- :glass_of_milk: 3/4 cup (170 g) heavy cream
+- :cheese: 1/3 cup Parmesan
+- :salt: 1/2 tsp salt
+- :salt: 1/2 tsp black pepper
+- :herb: fresh parsley
 
 ## :cooking: Cookware
 
-- 1 sauté pan
+- :shallow_pan_of_food: 1 large pot
+- :shallow_pan_of_food: 1 large skillet
 
 ## :pencil: Instructions
 
 ### Step 1
 
-In a sauté pan, heat the unsalted butter, and when melted, add the finely diced red onion and cook for about 5 minutes
-at medium heat. Add the mushrooms, salt, and pepper and sauté until they have released ALL their water.
+Bring salted water to a boil in a large pot and cook fettuccine (or linguine) for 1 minute less than package directions
+(start this midway through cooking the mushrooms). Just before draining, reserve 1 cup of pasta cooking water, then
+drain.
 
 ### Step 2
 
-Add the garlic and the fresh tarragon or sage or thyme or rosemary incorporate and add the spinach and cook until it is
-wilted.
+Melt [unsalted butter](../ingredients/butter/butter.md) and heat olive oil in a large skillet over high heat.
 
 ### Step 3
 
-Add the vegetable stock and let it reduce for a minute. Add the heavy cream and let it reduce to the right thickness.
-Make sure to cook until you have the perfect texture, which is to coat the pasta.
+Add mushrooms (white or cremini, sliced 1/8-inch thick) and cook, stirring regularly. When they start to sweat, season
+with a pinch of salt and pepper.
 
 ### Step 4
 
-Add the grated Parmesan and adjust the seasoning with freshly ground black pepper.
+When mostly golden, about 4 to 5 minutes, add finely chopped garlic and cook until both the garlic and mushrooms are
+golden.
+
+### Step 5
+
+Stand back and pour in dry white wine, stirring and scraping up the browned bits from the bottom of the skillet. Simmer
+rapidly until the wine is mostly evaporated and the winey aroma is gone.
+
+### Step 6
+
+Add low-sodium [vegetable broth](../ingredients/vegetable-broth.md), heavy cream, finely grated Parmesan, salt, and
+black pepper. Stir to dissolve the Parmesan and simmer for 2 minutes, stirring regularly.
+
+### Step 7
+
+Transfer the drained pasta into the sauce and toss for 1 to 2 minutes until the sauce thickens and coats the pasta. Add
+a splash of reserved pasta cooking water if the sauce becomes too thick.
+
+### Step 8
+
+Garnish with roughly chopped fresh parsley (optional) and serve immediately with extra grated Parmesan.
+
+!!! tip
+
+    Dry white wine can be substituted with extra vegetable broth (plus a small splash of lemon juice) for an
+    alcohol-free version. Saving starchy pasta cooking water helps keep the sauce glossy and slick.
 
 ## :link: Source
 
-- <https://chefjeanpierre.com/recipes/pasta/creamy-mushroom-pasta/>
+- <https://www.recipetineats.com/creamy-mushroom-pasta/>
+
+[1]: <../assets/images/creamy-mushroom-pasta.webp>
