@@ -1,95 +1,88 @@
 ---
 comments: true
 tags:
+  - bar
   - cookie
   - dessert
-  - ina-garten
+  - vegetarian
 hero: assets/images/shortbread.webp
+source: https://preppykitchen.com/shortbread-cookies-recipe/
+servings: 16
+total time: 1 hour 25 minutes
+cook time: 10 minutes
+prep time: 15 minutes
 ---
 
-# :flatbread: Shortbread
+# :cookie: Shortbread
 
 ![Shortbread][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 20 cookies | 55 minutes |
-
-## :scales: Ratios
-
-By weight:
-
-| :ear_of_rice: flour | :butter: fat | :candy: sugar |
-|:-------------------:|:------------:|:-------------:|
-|        3 parts      |   2 parts    |    1 part     |
+| 16 | 1 hour 25 minutes |
 
 ## :salt: Ingredients
 
-- :butter: 0.75 lb (340 g) unsalted butter
-- :candy: 1 cup (198 g) granulated sugar
-- :flower_playing_cards: 1 tsp vanilla
-- :bread: 3.5 cup (420 g) all-purpose flour
-- :salt: 0.25 tsp salt
-- :chestnut: 7 oz (198 g) semi-sweet chocolate
+- :butter: 10 tbsp (141 g) [unsalted butter](../ingredients/butter/butter.md)
+- :flower_playing_cards: 1/2 tsp (2 g) [vanilla extract](../ingredients/extracts/vanilla-extract.md)
+- :candy: 1/2 cup (57 g) confectioners' sugar
+- :salt: 1/2 tsp kosher salt
+- :bread: 1.5 cup (180 g) all-purpose flour
 
 ## :cooking: Cookware
 
-- 1 electric mixer
-- :bowl_with_spoon: 1 medium bowl
-- :cookie: 1 ungreased baking sheet
+- :gear: 1 stand mixer
+- :knife: 1 sharp knife
+- :cookie: 1 baking sheet
+- :page_facing_up: 1 silicone mat
 - :page_facing_up: 1 parchment paper
-- :spoon: 1 wooden spoon
-- 1 glass bowl
+- :knife: 1 fork
+- :bowl_with_spoon: 1 skewer
+- :wastebasket: 1 wire rack
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Preheat the oven to 350°F.
+In a stand mixer fitted with a paddle attachment, beat room-temperature
+[unsalted butter](../ingredients/butter/butter.md) and [vanilla extract](../ingredients/extracts/vanilla-extract.md)
+until creamed.
 
 ### Step 2
 
-In the bowl of an electric mixer fitted with a paddle attachment, mix together the unsalted butter and 1 cup of
-granulated sugar until they are just combined. Add the vanilla. In a medium bowl, sift together the all-purpose flour
-and salt, then add them to the butter-and-sugar mixture. Mix on low speed until the dough starts to come together. Dump
-onto a surface dusted with flour and shape into a flat disk.
+Add confectioners' sugar and kosher salt (optional) and mix until combined.
 
 ### Step 3
 
-Wrap in plastic and chill for 30 minutes.
-
-!!! tip
-
-    The cookie dough can be saved in the freezer for later.
+Scrape the bowl down and add all-purpose flour while beating on low speed. Scrape the bowl once more and mix just until
+combined.
 
 ### Step 4
 
-Roll the dough 1/2-inch thick and cut with a 3 by 1 inch finger shaped cutter. Place the cookies on an ungreased baking
-sheet and sprinkle with sugar.
-
-!!! tip
-
-    Dock the shortbread with a fork to preserve the short texture.
+Shape the dough into a rectangular log, wrap in plastic wrap, and chill until firm, at least 1 hour.
 
 ### Step 5
 
-Bake for 20 to 25 minutes, until the edges begin to brown. Allow to cool to room temperature.
+Preheat the oven to 350 °F (177°C). Use a sharp knife to cut 1/2-inch thick slices.
 
 ### Step 6
 
-When the cookies are cool, place them on a baking sheet lined with parchment paper. Put 3 ounces of the chocolate in a
-glass bowl and microwave on high power for 30 seconds. (Don't trust your microwave timer; time it with your watch.) Stir
-with a wooden spoon. Continue to heat and stir in 30 second increments until the chocolate is just melted. Add the
-remaining chocolate and allow it to sit at room temperature, stirring often, until it's completely smooth. Stir
-vigorously until the chocolate is smooth and slightly cooled; stirring makes it glossier.
+Place the slices spaced at least 1 inch apart on a baking sheet lined with a silicone mat or parchment paper.
 
 ### Step 7
 
-Drizzle 1/2 of each cookie with just enough chocolate to coat it.
+Use a fork or skewer to indent a pattern onto the top of each cookie.
 
-## :link: Sources
+### Step 8
 
-- <https://www.foodnetwork.com/recipes/ina-garten/shortbread-cookies-recipe-1945855>
-- <https://www.thekitchn.com/shortbread-cookie-recipe-showdown-23480965>
+Bake for about 10 minutes, rotating the baking sheet halfway through, until the edges are just barely golden.
+
+### Step 9
+
+Transfer the cookies to a wire rack to cool completely.
+
+## :link: Source
+
+- <https://preppykitchen.com/shortbread-cookies-recipe/>
 
 [1]: <../assets/images/shortbread.webp>
