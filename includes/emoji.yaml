@@ -177,6 +177,7 @@ emoji:
         - baking parchment
         - aluminum foil
         - paper towels
+        - clean dish towel
         - clean kitchen towel
         - kitchen towel
         - parchment paper
@@ -1280,6 +1281,7 @@ emoji:
         - coconut oil spray
     - onion:
         - large onions
+        - yellow onion, very finely grated
         - white onion
         - scallions (trimmed, light green and white parts thinly sliced)
         - finely chopped onion
@@ -1336,6 +1338,7 @@ emoji:
         - doritos popcorn
     - potato:
         - potato bread
+        - starchy potatoes, peeled and very finely grated
         - potato flour
         # yamllint disable-line rule:truthy
         - russet potatoes, peeled and sliced 1/8-inch thick on a mandoline
