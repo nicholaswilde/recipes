@@ -1,22 +1,22 @@
 ---
 comments: true
+cook time: 15 minutes
+hero: assets/images/mini-prinsesstårta.webp
+prep time: 55 minutes
+servings: 2
+source: https://en.cooking-tree.com/swedish-princess-cake-recipe/
 tags:
   - cake
   - cooking-tree
   - dessert
   - swedish
   - vegetarian
-hero: assets/images/prinsesstårta.webp
-prep time: 55 minutes
-servings: 2
-source: https://en.cooking-tree.com/swedish-princess-cake-recipe/
 total time: 1 hour 10 minutes
-cook time: 15 minutes
 ---
 
-# :cake: Prinsesstårta (Swedish Princess Cake)
+# :cake: Mini Prinsesstårta (Swedish Princess Cakes)
 
-![Prinsesstårta][1]{ loading=lazy }
+![Mini Prinsesstårta][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
@@ -123,4 +123,4 @@ Tip: For a classic green Prinsesstårta look, tint the main marzipan with green 
 
 - <https://en.cooking-tree.com/swedish-princess-cake-recipe/>
 
-[1]: <../../assets/images/prinsesstårta.webp>
+[1]: <../../assets/images/mini-prinsesstårta.webp>
