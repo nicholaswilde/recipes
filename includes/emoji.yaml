@@ -2,6 +2,7 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - baking stone
         - skewer
         - sauté pan
         - heatproof bowl
@@ -1038,6 +1039,7 @@ emoji:
     - hamburger:
         - black bean burgers
     - herb:
+        - fresh herbs
         - sugared rosemary
         - chopped chives
         - chopped flat-leaf parsley
