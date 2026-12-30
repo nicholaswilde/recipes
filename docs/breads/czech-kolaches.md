@@ -2,197 +2,106 @@
 comments: true
 tags:
   - bread
+  - breakfast
+  - czech
+  - vegetarian
 hero: assets/images/czech-kolaches.webp
+total time: 4 hours 45 minutes
+cook time: 30 minutes
+source: https://mytxkitchen.com/cream-cheese-kolaches/
+prep time: 45 minutes
+servings: 12
 ---
 
-# :glass_of_milk: Czech Kolaches
+# :bread: Czech Kolaches
 
 ![Czech Kolaches][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 30 | 3.17 hours |
+| 12 | 4 hours 45 minutes |
 
 ## :salt: Ingredients
 
-- :baby_bottle: 1.25 cups (390 g) milk, lukewarm, divided
-- :candy: 2.5 teaspoons (8 g) instant yeast or active dry yeast
-- :candy: 1 tablespoon (12 g) granulated sugar
-- :bread: 3.25 cups (507 g) King Arthur Unbleached All-Purpose Flour
-- :baby_bottle: 6 tablespoons (85 g) unsalted butter, softened
-- :egg: 1 large egg
-- :tangerine: 1 teaspoon (3 g) lemon zest or 1/8 teaspoon lemon oil
-- :baby_bottle: 3 /4 teaspoon table salt
-- :candy: 1 /3 cup granulated sugar
-- :bread: 1 /4 cup King Arthur Unbleached All-Purpose Flour
-- :baby_bottle: 2 tablespoons (28 g) unsalted butter, melted
-- :bread: 4 teaspoons (13 g) Instant Clearjel or 2 tablespoons King Arthur Unbleached All-Purpose Flour
-- :candy: 1 /4 cup granulated sugar
-- :baby_bottle: 1 /2 cup ricotta cheese or farmer's cheese, well drained
-- :apple: some pinch of ground nutmeg
-- :apple: 2 medium Granny Smith apples
-- :candy: 1 /4 cup granulated sugar
-- :bread: 1.5 tablespoons Instant Clearjel or cornstarch
-- :bread: 1 /4 teaspoon ground cinnamon
-- :apple: 1 /4 cup pecans, chopped
-- :baby_bottle: 1 /2 teaspoon King Arthur Pure Vanilla Extract
+- :droplet: 1/4 cup (57 g) warm water
+- :tea: 2 1/4 tsp active dry yeast
+- :candy: 61 tsp granulated sugar
+- :glass_of_milk: 1 cup (226 g) milk
+- :butter: 9/16 cup (127 g) [unsalted butter](../ingredients/butter/butter.md)
+- :salt: 2 tsp table salt
+- :egg: 2 large egg yolk
+- :bread: 3 1/3 cups (400 g) bread flour
+- :cheese: 8 oz (227 g) [cream cheese](../ingredients/cream-cheese.md)
+- :flower_playing_cards: 1/2 tsp (2 g) [vanilla extract](../ingredients/extracts/vanilla-extract.md)
+- :bread: 1/4 cup (30 g) all-purpose flour
+- :chestnut: 1/8 tsp ground cinnamon
 
 ## :cooking: Cookware
 
-- 1 mixing
-- 1 bowl
-- 1 whisk
-- 1 food processor
-- 1 oven
-- 1 baking sheet
-- 1 oven
-- 1 oven
-- 1 oven
+- :bowl_with_spoon: 1 small bowl
+- :bowl_with_spoon: 1 large bowl
+- :gear: 1 stand mixer
+- :bowl_with_spoon: 1 bowl
+- :bowl_with_spoon: 1 mixer
+- :bowl_with_spoon: 1 medium bowl
+- :shallow_pan_of_food: 1 9x13-inch baking pan
+- :cup_with_straw: 1 measuring cup
 
 ## :pencil: Instructions
 
 ### Step 1
 
-(283g) milk, lukewarm, divided
+Activate the yeast: Combine warm water (100–110°F), active dry yeast (1 packet), and granulated sugar in a small
+bowl. Stir and let sit for 10 minutes, until foamy and active.
 
 ### Step 2
 
-instant yeast or active dry yeast
+Mix the dough: In a large bowl, mix together granulated sugar, milk, melted
+[unsalted butter](../ingredients/butter/butter.md) (or shortening), table salt, and egg yolk. Stir in the yeast mixture.
+Add sifted bread flour 1 cup at a time, stirring until a sticky dough forms.
 
 ### Step 3
 
-(14g) granulated sugar
+Knead the dough: Sprinkle the remaining bread flour onto a hard work surface. Turn the dough out and knead for 10 to 12
+minutes, until smooth, elastic, and slightly sticky. (Alternatively, mix the initial 3 cups of flour in a stand mixer
+with a paddle attachment on low, stream in the melted butter for 1 minute, switch to the dough hook, gradually add the
+remaining 1/3 cup bread flour, and knead on low for 6 to 8 minutes.)
 
 ### Step 4
 
-(390g) King Arthur Unbleached All-Purpose Flour
+Let rise: Transfer the dough to a lightly greased bowl and cover. Let rise for 1 hour, until puffy and nearly doubled in
+size.
 
 ### Step 5
 
-(85g) unsalted butter, softened
+Make the cream cheese filling: While the dough rises, beat [cream cheese](../ingredients/cream-cheese.md), granulated
+sugar, egg yolk, and [vanilla extract](../ingredients/extracts/vanilla-extract.md) in a mixer on high speed for 1 to 2
+minutes, until smooth and creamy.
 
 ### Step 6
 
-egg
+Make the posypka (streusel topping): In a medium bowl, combine all-purpose flour, granulated sugar, table salt, and
+ground cinnamon. Cut in [unsalted butter](../ingredients/butter/butter.md) until coarse crumbles form.
 
 ### Step 7
 
-lemon zest or 1/8 teaspoon lemon oil
+Shape the dough: Punch the risen dough down, roll into a log, and cut into 12 equal pieces (about 2.5 oz each). Shape
+into balls, place in a lightly greased 9x13-inch baking pan, and brush with half of the melted
+[unsalted butter](../ingredients/butter/butter.md). Cover and let rise for 30 minutes.
 
 ### Step 8
 
-/4 teaspoon table salt
+Fill and top: Press a lightly floured 1/4-cup measuring cup into the center of each dough ball to form deep wells. Fill
+each well with 1 tablespoon of the cream cheese filling. Brush the sides with the remaining melted butter and sprinkle 1
+to 2 teaspoons of the posypka over each kolache. Cover and let rise until the sides look puffy.
 
 ### Step 9
 
-/3 cup (67g) granulated sugar
-
-### Step 10
-
-/4 cup (30g) King Arthur Unbleached All-Purpose Flour
-
-### Step 11
-
-(28g) unsalted butter, melted
-
-### Step 12
-
-(14g) Instant Clearjel or 2 tablespoons (14g) King Arthur Unbleached All-Purpose Flour
-
-### Step 13
-
-/4 cup (50g) granulated sugar
-
-### Step 14
-
-/2 cup (113g) ricotta cheese or farmer's cheese, well drained
-
-### Step 15
-
-pinch of ground nutmeg
-
-### Step 16
-
-Granny Smith apples
-
-### Step 17
-
-/4 cup (50g) granulated sugar
-
-### Step 18
-
-(14g) Instant Clearjel or cornstarch
-
-### Step 19
-
-/4 teaspoon ground cinnamon
-
-### Step 20
-
-/4 cup (28g) pecans, chopped
-
-### Step 21
-
-/2 teaspoon King Arthur Pure Vanilla Extract
-
-### Step 22
-
-To make the dough: Weigh your flour; or measure it by gently spooning it into a cup, then sweeping off any excess. In a
-large mixing bowl{}, combine 1/4 cup of the milk, the yeast, sugar, and 1/4 cup of the flour. Mix thoroughly and lest
-rest for 15 minutes, until the mixture becomes bubbly.
-
-### Step 23
-
-Add the remaining dough ingredients and mix and knead until you have a smooth, somewhat sticky dough. Cover and let rise
-for 1 1/2 to 2 hours, until doubled. While the dough is rising, make the topping and filling(s).
-
-### Step 24
-
-To make the topping: Combine all the ingredients until crumbs form; set aside.
-
-### Step 25
-
-To make the cheese filling: whisk together the ClearJel or flour and sugar, then mix in the cheese and nutmeg until
-smooth.
-
-### Step 26
-
-For the apple filling: Peel, core, and finely chop the apples; a food processor works well here. Combine the sugar and
-ClearJel or cornstarch, and mix into the apples. Cook the mixture over medium heat until the apples are tender and the
-filling is thick. Remove from the heat and stir in the cinnamon, nuts, and vanilla. Cool to room temperature before
-using.
-
-### Step 27
-
-Preheat the oven to 375°F.
-
-### Step 28
-
-To assemble: Transfer the risen dough to a lightly greased work surface, and gently deflate it. Cut walnut-sized pieces
-of dough (1 scant ounce, 28g) and shape into slightly flattened balls.
-
-### Step 29
-
-Place the pieces of dough on a parchment-lined baking sheet, and let rise until puffy, about 30 to 45 minutes. Using
-your fingers, press a deep indentation in the center of each ball (too shallow, and the fillings will tumble out as the
-kolaches rise in the oven).
-
-### Step 30
-
-Add a mounded tablespoon of Apple Filling, or 2 teaspoons of Cheese Filling, and crumble a teaspoon of the topping
-mixture over each.
-
-### Step 31
-
-Bake the kolaches for 20 to 25 minutes, or until golden brown. Remove them from the oven and cool before serving.
-
-### Step 32
-
-Store in an airtight container, refrigerated, for up to 1 week. If desired, reheat kolaches for 5 minutes in a preheated
-350°F oven.
+Bake at 350 °F for 28 to 33 minutes, or until golden brown. Remove from the oven and cool for about 1 hour before
+slicing and serving.
 
 ## :link: Source
 
-- <https://www.kingarthurbaking.com/recipes/czech-kolaches-recipe>
+- <https://mytxkitchen.com/cream-cheese-kolaches/>
 
 [1]: <../assets/images/czech-kolaches.webp>
