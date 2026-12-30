@@ -1,49 +1,68 @@
 ---
 comments: true
+cook time: 10 minutes
+hero: assets/images/egg-salad-sandwich.webp
+prep time: 15 minutes
+servings: 4
+source: https://www.spendwithpennies.com/best-egg-salad-recipe/
 tags:
   - lunch
-hero: assets/images/egg-salad-sandwich.webp
+  - sandwich
+total time: 25 minutes
 ---
 
 # :sandwich: Egg Salad Sandwich
 
-![Egg Salad Sandwich](../assets/images/egg-salad-sandwich.webp){ loading=lazy }
+![Egg Salad Sandwich][1]{ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
 |:----------------------------------:|:-----------------------: |
-| 4 | 5 minutes |
+| 4 | 25 minutes |
 
 ## :salt: Ingredients
 
-- :leafy_green: 2 hearts celery
-- :tea: 0.25 cup (24 g) onion or shallot
-- :wine_glass: 1 Tbsp champagne vinegar
-- :egg: 8 hard-boiled egg
-- :glass_of_milk: 2 Tbsp (28 g) Greek yogurt
-- :seedling: 1 Tbsp (10 g) yellow mustard
-- :baby_bottle: 1 Tbsp (14 g) mayonnaise
-- :apple: 1 tsp dill
-- 1 tsp (1 g) chives
-- :salt: 0.25 tsp salt
-- :salt: 0.25 tsp pepper
+- :egg: 8 large hard-boiled eggs
+- :baby_bottle: 1/2 cup (113 g) [mayonnaise](../sauces-and-dressings/dips-and-spreads/mayonnaise.md)
+- :seedling: 1.5 tsp yellow mustard
+- :salt: salt
+- :salt: black pepper
+- :beans: 1 green onion
+- :leafy_green: 1 rib celery
+- :apple: 2 tsp fresh dill
 
 ## :cooking: Cookware
 
 - :bowl_with_spoon: 1 medium bowl
+- :knife: 1 fork
 
 ## :pencil: Instructions
 
 ### Step 1
 
-Stir celery, onion or shallot and champagne vinegar together in a medium bowl; let stand at room temperature until the
-onion is bright red, about 5 minutes.
+Cut hard-boiled eggs (cooled and peeled) in half. Remove the yolks and place them in a medium bowl or shallow dish.
+Finely chop the egg whites.
 
 ### Step 2
 
-Add hard-boiled egg halves to the bowl; mash with a fork until finely crumbled. Add Greek yogurt, yellow mustard,
-mayonnaise, dill, chives, salt, and pepper; stir until well combined. Garnish with additional dill and chives, if
-desired.
+Using a fork, mash the egg yolks with [mayonnaise](../sauces-and-dressings/dips-and-spreads/mayonnaise.md), yellow
+mustard (or Dijon mustard), and a pinch of salt and black pepper until smooth and creamy.
+
+### Step 3
+
+Add the chopped egg whites, thinly sliced green onion, finely diced celery, and chopped fresh dill (or 1/2 tsp dried
+dill). Stir well. Taste and season with additional salt and black pepper if desired.
+
+### Step 4
+
+Serve on bread or over lettuce.
+
+!!! tip
+
+    For **Watercress Egg Salad Tea Sandwiches**, lightly butter slices of soft white bread, spread with egg salad, top
+    with `1/2 cup` fresh watercress (or baby arugula), trim crusts, and slice twice diagonally into quarters.
 
 ## :link: Source
 
-- <https://www.eatingwell.com/recipe/8032579/best-egg-salad-recipe/>
+- <https://www.spendwithpennies.com/best-egg-salad-recipe/>
+
+[1]: <../assets/images/egg-salad-sandwich.webp>
