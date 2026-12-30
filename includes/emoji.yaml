@@ -53,6 +53,7 @@ emoji:
         - large heavy-bottomed soup pot
         - small container
         - larger container
+        - shallow container
         - serving bowl
         - refrigerator
         - jam jar
@@ -343,8 +344,6 @@ emoji:
         - blackberries
         - raspberries
         - blueberries
-        - banana
-        - bananas
         - dried fruits
         - prunes
         - apricots
@@ -450,6 +449,8 @@ emoji:
         - baguettes
     - banana:
         - best-ever banana bread
+        - banana
+        - bananas
     - beans:
         - fresh green beans
         - cannellini beans
@@ -498,6 +499,7 @@ emoji:
         - whole wheat flour
         - King Arthur Unbleached All-Purpose Flour
         - pastry flour
+        - self-rising flour
         - corn kernels
         - ears of corn
         - Farfalle (bow tie) pasta
@@ -922,6 +924,7 @@ emoji:
     - flower_playing_cards:
         - clear vanilla extract
         - vanilla bean paste
+        - vanilla bean
         - vanilla extract
         - pure vanilla extract
         - vanilla

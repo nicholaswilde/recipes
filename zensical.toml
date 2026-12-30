@@ -565,6 +565,7 @@ Desserts = [
   { "Vanilla Cake" = "desserts/cake/vanilla-cake.md" },
   { "Vanilla Cupcakes" = "desserts/cupcakes/vanilla-cupcakes.md" },
   { "Vanilla Pudding" = "desserts/vanilla-pudding.md" },
+  { "Vasilopita" = "desserts/cake/vasilopita.md" },
   { "Vegan Banana Ice Cream" = "desserts/vegan-banana-ice-cream.md" },
   { "Vegan Chocolate Pudding with Cinnamon & Chile" = "desserts/vegan-chocolate-pudding-with-cinnamon-and-chile.md" },
   { "Vegan espresso martini chocolate mousse" = "desserts/vegan-espresso-martini-chocolate-mousse.md" },
