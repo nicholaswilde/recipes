@@ -416,7 +416,6 @@ Desserts = [
   { "Chocolate-Peanut Clusters" = "desserts/chocolate-peanut-clusters.md" },
   { "Cinnamon Chocolate Cake" = "desserts/cake/cinnamon-chocolate-cake.md" },
   { "Cinnamon-Crisp Coffee Cake" = "desserts/cake/cinnamon-crisp-coffee-cake.md" },
-  { "Classic Birthday Cake" = "desserts/cake/classic-birthday-cake.md" },
   { "Classic Fudge" = "desserts/classic-fudge.md" },
   { "Classic Pineapple Upside Down Cake" = "desserts/cake/classic-pineapple-upside-down-cake.md" },
   { "Classic Walnut Pie" = "desserts/classic-walnut-pie.md" },
@@ -574,6 +573,7 @@ Desserts = [
   { "Victoria Sandwich Cake" = "desserts/cake/victoria-sandwich-cake.md" },
   { "White Chocolate Strawberry Cupcakes" = "desserts/cupcakes/white-chocolate-strawberry-cupcakes.md" },
   { "Whole Orange Almond Cake" = "desserts/cake/whole-orange-almond-cake.md" },
+  { "Yellow Cake" = "desserts/cake/yellow-cake.md" },
   { "Yogurt Cake" = "desserts/cake/yogurt-cake.md" },
   { "Yule Log (Classic Bûche de Noël)" = "desserts/cake/yule-log-(classic-bûche-de-noël).md" },
 ]
