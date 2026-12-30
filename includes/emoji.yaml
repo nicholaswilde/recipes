@@ -2,6 +2,7 @@
 emoji:
   cookware:
     - bowl_with_spoon:
+        - sauté pan
         - heatproof bowl
         - soup pot
         - saute pan
@@ -453,6 +454,7 @@ emoji:
         - banana
         - bananas
     - beans:
+        - red lentils
         - fresh green beans
         - cannellini beans
         - Yukon gold potatoes
@@ -1233,6 +1235,7 @@ emoji:
     - monkey_face:
         - gilligan monkey bread
     - mushroom:
+        - baby bella mushrooms
         - finely diced mushrooms
         - cremini mushrooms (trimmed and quartered)
         - dried sliced shiitake mushrooms
@@ -1412,6 +1415,7 @@ emoji:
     - shell:
         - conchas (mexican pan dulce)
     - spaghetti:
+        - long, wide pasta
         - elbow macaroni
         - dried broad egg noodles
         - pasta
@@ -1610,6 +1614,7 @@ emoji:
         - watermelon agua fresca
         - watermelon
     - wine_glass:
+        - dry red wine
         - red wine
         - wine
         - red wine vinegar
