@@ -1,91 +1,112 @@
 ---
+comments: true
 tags:
   - dessert
-comments: true
 hero: assets/images/sticky-toffee-pudding.webp
+total time: 45 minutes
+servings: 12
+prep time: 20 minutes
+source: https://tastesbetterfromscratch.com/sticky-toffee-pudding/
+cook time: 25 minutes
 ---
 
-# :grapes: Sticky Toffee Pudding
+# :custard: Sticky Toffee Pudding
 
-![Sticky Toffee Pudding](../assets/images/sticky-toffee-pudding.webp){ loading=lazy }
+![Sticky Toffee Pudding][1]{ loading=lazy }
 
-| :timer_clock: Total Time |
-|:-----------------------: |
-| 38 minutes |
+| :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
+|:----------------------------------:|:-----------------------: |
+| 12 | 45 minutes |
 
 ## :salt: Ingredients
 
 === "Pudding"
 
-    - :grapes: 5 oz (142 g) dates
-    - :chestnut: 0.5 tsp baking soda
-    - :droplet: 0.25 cup (57 g) boiling water
-    - :butter: 42 g unsalted butter
-    - :candy: 84 g light brown sugar
-    - :egg: 1 egg
-    - :bread: 78 g all-purpose flour
-    - :chestnut: 0.5 tsp baking powder
+    - :grapes: 8 oz (227 g) Medjool dates
+    - :droplet: 1 cup boiling water
+    - :butter: 1/3 cup (75 g) [butter](../ingredients/butter/butter.md)
+    - :candy: 2/3 cup (145 g) light brown sugar
+    - :egg: 2 large eggs
+    - :candy: 2 tbsp (43 g) molasses
+    - :flower_playing_cards: 2 tsp [vanilla extract](../ingredients/extracts/vanilla-extract.md)
+    - :bread: 1 2/3 cups (200 g) all-purpose flour
+    - :chestnut: 1.5 tsp (6 g) [baking powder](../ingredients/baking-powder.md)
+    - :salt: 1/4 tsp salt
+    - :chestnut: 1 tsp (6 g) baking soda
 
 === "Toffee Sauce"
 
-    - :butter: 0.5 cup (113 g) unsalted butter
-    - :maple_leaf: 225 g brown sugar
-    - :glass_of_milk: 2 Tbsp (28 g) milk
-    - :glass_of_milk: 2 Tbsp (28 g) heavy cream
-    - :candy: 2 Tbsp (39 g) corn syrup
+    - :glass_of_milk: 1/2 cup (114 g) heavy whipping cream
+    - :butter: 1/2 cup (113 g) [butter](../ingredients/butter/butter.md)
+    - :candy: 3/4 cup (160 g) light brown sugar
     - :salt: 1 pinch salt
-    - 2 Tbsp bourbon
+    - :flower_playing_cards: 2 tsp [vanilla extract](../ingredients/extracts/vanilla-extract.md)
+    - :chestnut: chopped walnuts (optional)
 
 ## :cooking: Cookware
 
-- :bowl_with_spoon: 1 heat-proof bowl or measuring cup
-- :gear: 1 stand mixer
-- :gear: 1 blender or immersion blender
-- :cookie: 1 6 cup muffin tin
-- :shallow_pan_of_food: 1 small saucepan
+- :cookie: 1 muffin tin
+- :bowl_with_spoon: 1 ramekins
+- :gear: 1 food processor
+- :gear: 1 blender
+- :bowl_with_spoon: 1 mixing bowl
+- :knife: 1 toothpick
+- :cookie: 1 baking pan
+- :shallow_pan_of_food: 1 saucepan
 
 ## :pencil: Instructions
 
-### Step 1
+=== "Pudding"
 
-Make the Pudding: Place the dates and baking soda in a heat-proof bowl or measuring cup. Pour boiling water over and
-press the dates down with a spoon so they’re submerged. Let sit for 10 minutes.
+    ### Step 1
 
-### Step 2
+    Preheat the oven to 350°F (175°C). Lightly grease a 12-cup muffin tin or ramekins.
 
-In the bowl of a stand mixer fitted with the paddle attachment (alternatively, a large bowl and a hand mixer), cream
-butter and light brown sugar on high until light and fluffy, about 1 minute. Reduce speed to medium, add the egg and
-continue to mix until combined, scraping down the sides of the bowl as needed. With the mixer on low, add all-purpose
-flour and baking powder and mix until just combined.
+    ### Step 2
 
-### Step 3
+    Add Medjool dates to the bowl of a food processor or blender and pour boiling water on top. Set aside for 5 minutes.
 
-Preheat the oven to 350°F (175°C).
+    ### Step 3
 
-### Step 4
+    Meanwhile, prepare the batter: in a mixing bowl, cream together [butter](../ingredients/butter/butter.md) and light
+    brown sugar. Add eggs, one at a time, beating after each addition. Add molasses and
+    [vanilla extract](../ingredients/extracts/vanilla-extract.md) and mix.
 
-Puree the dates using a blender or immersion blender. Pour the mixture directly into the bowl of the stand mixer mix on
-low until well combined.
+    ### Step 4
 
-### Step 5
+    Sift together all-purpose flour, [baking powder](../ingredients/baking-powder.md), and salt, then stir into the
+    batter.
 
-Grease and flour a 6 cup muffin tin. Divide the batter evenly between the prepared cavities and place in the oven. Bake
-for 17 to 19 minutes, until a toothpick inserted in the center comes out mostly clean. Allow the cakes to cool for about
-5 minutes before turning out onto a plate or tray.
+    ### Step 5
 
-### Step 6
+    Pulse the date mixture in the food processor, then stir in baking soda. Pour the date mixture into the batter (no
+    need to strain) and fold in gently to combine (don't over-mix).
 
-While the cakes are baking, make the Toffee Sauce: combine unsalted butter, brown sugar, milk, heavy cream, corn syrup,
-and salt (except bourbon) in a small saucepan. Bring to a boil, stirring occasionally to dissolve the sugar, and boil
-for 3 minutes until thickened. Remove from heat, stir in bourbon, and allow to cool slightly before spooning over the
-puddings. Serve immediately.
+    ### Step 6
 
-!!! note
+    Pour batter into the prepared pan. Bake for 18 to 20 minutes, or until a toothpick inserted in the center comes out
+    clean or with a few crumbs. Don't overbake or the cake will be dry. (For a square baking pan, bake for 22 to 25
+    minutes.)
 
-    A standard 12-cup muffin tin can of course be used, simply grease and flour only 6 of the cavities. The
-    recipe also easily doubles to make 12 puddings.
+=== "Toffee Sauce"
+
+    ### Step 7
+
+    Add heavy whipping cream, [butter](../ingredients/butter/butter.md), light brown sugar, and salt to a saucepan. Cook
+    over low heat, stirring, until sugar dissolves and sauce is smooth and slightly thickened, about 7 to 10 minutes.
+    Remove from heat and stir in [vanilla extract](../ingredients/extracts/vanilla-extract.md).
+
+    ### Step 8
+
+    Serve muffin cakes flat-side up, spoon warm toffee sauce over the cakes, and garnish with chopped walnuts, if
+    desired.
+
+    ### Step 9
+
+    Store the cakes and sauce separately in airtight containers in the refrigerator for up to 5 days.
 
 ## :link: Source
 
-- <https://www.gordonramsay.com/gr/recipes/stickytoffee-pudding/>
-- <https://www.youtube.com/watch?v=lZpGUWygrlg>
+- <https://tastesbetterfromscratch.com/sticky-toffee-pudding/>
+
+[1]: <../assets/images/sticky-toffee-pudding.webp>
