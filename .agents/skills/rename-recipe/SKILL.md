@@ -60,7 +60,7 @@ This skill safely and completely renames a recipe along with all of its associat
      - Update the title (`# :emoji: New Recipe Name`), image alt text (`![New Recipe Name][1]`), and bottom reference path (`[1]: <../../assets/images/{new-slug}.{jpg|png|webp}>`).
      - Add the new entry in alphabetical order in `zensical.toml`.
    - **Audit & Remove Old `zensical.toml` Entry:**
-     - Run `task doctor:nav` (`cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate`) to audit broken/duplicate/missing nav entries.
+     - Run `task doctor:nav` (`cook-docs nav audit --strict`) to audit broken/duplicate/missing nav entries.
      - Preview stale-entry cleanup with `cook-docs nav prune --dry-run` before confirming with the user and removing the old `<old_name>` entry from `zensical.toml`.
 
 5. **Update Cross-References:**

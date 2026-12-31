@@ -21,6 +21,10 @@ tasks:
     desc: Check recipes for missing H1 header emoji shortcodes.
     cmds:
       - 'uv run scripts/check_header_emojis.py {{ .CLI_ARGS }}'
+  check-admonitions:
+    desc: Audit cook-backed recipes for manual Markdown admonitions missing from .cook files.
+    cmds:
+      - 'uv run scripts/sync_admonitions.py {{ .CLI_ARGS }}'
   build:
     desc: Build the static site
     cmds:
@@ -251,7 +255,7 @@ tasks:
     desc: Validate a CookLang file with cook-docs doctor
     cmds:
       - >-
-        cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax
+        cook-docs doctor --only syntax,ignored,references --ignore-rule deprecated_metadata_syntax
         --strict-only ignored {{shellQuote .FILE}}
     requires:
       vars: [FILE]
@@ -262,9 +266,9 @@ tasks:
       - cook-docs doctor --check-recipes --ignore-rule deprecated_metadata_syntax {{ .CLI_ARGS }}
 
   doctor:nav:
-    desc: Audit zensical.toml navigation for broken and duplicate entries
+    desc: Audit zensical.toml navigation for broken, duplicate, and missing entries
     cmds:
-      - cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate {{ .CLI_ARGS }}
+      - cook-docs nav audit --strict {{ .CLI_ARGS }}
 
   watch:
     desc: Watch .cook recipes and templates and re-render into docs/

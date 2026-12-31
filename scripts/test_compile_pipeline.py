@@ -417,8 +417,9 @@ Brush with @honey{2%Tbsp}.
         self.assertIn("### Glaze", out)
         self.assertIn("softened", out)
         self.assertIn("3-5 minutes", out)
-        self.assertIn("## :memo: Notes", out)
+        self.assertIn("!!! note", out)
         self.assertIn("Make ahead and chill overnight.", out)
+        self.assertNotIn("## :memo: Notes", out)
 
     def test_doctor_emojis_json_structured_details(self):
         main_dir = self.cook_root / "main"
@@ -974,7 +975,7 @@ Stir @mystery spice (optional){1%tsp} in a #magic vessel{}.
             "- <https://example.com>\n",
             encoding="utf-8",
         )
-        self._run_cook_docs(str(recipe))
+        self._run_cook_docs("--note-style", "section", str(recipe))
         out = md_path.read_text(encoding="utf-8")
         self.assertEqual(out.count("Notes\n"), 1)
         self.assertIn("Manual kitchen note.", out)
@@ -1061,6 +1062,219 @@ Stir @mystery spice (optional){1%tsp} in a #magic vessel{}.
                 env=env,
             )
             self.assertEqual(strict_res.returncode, 0, strict_res.stdout + strict_res.stderr)
+
+    def test_inline_admonition_callout_prefixes_and_merge_preservation(self):
+        main_dir = self.cook_root / "main"
+        out_dir = self.docs_root / "main"
+        main_dir.mkdir()
+        out_dir.mkdir(parents=True)
+        recipe = main_dir / "Callout Merge.cook"
+        md_path = out_dir / "callout-merge.md"
+        recipe.write_text(
+            "---\nserves: 2\nsource: https://example.com\n---\n\n"
+            "> [!tip] Make ahead\n"
+            "> Keeps 3 days refrigerated.\n\n"
+            "Mix @salt{1%tsp}.\n\n"
+            "> Serve warm.\n\n"
+            "Bake ~{10%minutes}.\n",
+            encoding="utf-8",
+        )
+        md_path.write_text(
+            "---\ncomments: true\ntags:\n  - main\n---\n\n"
+            "# :shallow_pan_of_food: Callout Merge\n\n"
+            "## :pencil: Instructions\n\n"
+            "### Step 1\n\n"
+            "Mix salt.\n\n"
+            "!!! tip\n\n"
+            "    Manual kitchen tip.\n\n"
+            "### Step 2\n\n"
+            "Bake 10 minutes.\n",
+            encoding="utf-8",
+        )
+        self._run_cook_docs(str(recipe))
+        out = md_path.read_text(encoding="utf-8")
+        self.assertIn('!!! tip "Make ahead"', out)
+        self.assertIn("Keeps 3 days refrigerated.", out)
+        self.assertIn("!!! note", out)
+        self.assertIn("Serve warm.", out)
+        self.assertIn("Manual kitchen tip.", out)
+        self.assertNotIn("## :memo: Notes", out)
+
+    def test_v0103_v0104_cooklang_syntax_and_recipe_references(self):
+        sauces_dir = self.cook_root / "sauces-and-dressings"
+        sauces_dir.mkdir()
+        (sauces_dir / "Tofu Mayonnaise.cook").write_text(
+            "---\nserves: 4\nsource: https://example.com/tofu-mayo\n---\n\n"
+            "Blend @tofu{1%block}.\n",
+            encoding="utf-8",
+        )
+        recipe = sauces_dir / "Ref Demo.cook"
+        recipe.write_text(
+            "---\nserves: 4 portions\nsource: https://example.com/ref-demo\n---\n\n"
+            "> See [Tofu Mayo](<./Tofu Mayonnaise.cook>) for the base.\n\n"
+            "> Unsafe: [Click](javascript:alert(1)).\n\n"
+            "Stir @./Tofu Mayonnaise{1%cup}, @?chives{1%tbsp}, and @salt{=1%tsp} "
+            "in #bowl|mixing bowl{}(chilled) for ~{2—3%minutes}.\n",
+            encoding="utf-8",
+        )
+        self._run_cook_docs(str(recipe))
+        out = (self.docs_root / "sauces-and-dressings" / "ref-demo.md").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("[Tofu Mayonnaise](tofu-mayonnaise.md)", out)
+        self.assertIn("(optional)", out)
+        self.assertIn("chilled", out)
+        self.assertIn("mixing bowl", out)
+        self.assertIn("2-3 minutes", out)
+        self.assertIn("[Tofu Mayo](tofu-mayonnaise.md)", out)
+        self.assertNotIn("javascript:", out)
+        self.assertIn("Unsafe: Click.", out)
+
+        bad_ref = sauces_dir / "Bad Ref.cook"
+        bad_ref.write_text(
+            "---\nserves: 1\nsource: https://example.com/bad\n---\n\n"
+            "Add @./DoesNotExist{1%cup} and @../../../etc/passwd{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--no-convert-images",
+                "--no-optimize-png",
+                "doctor",
+                "--only",
+                "references",
+                "--json",
+                str(bad_ref),
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertNotEqual(res.returncode, 0)
+        ref_checks = [
+            c
+            for c in json.loads(res.stdout)["checks"]
+            if c.get("category") == "recipe_references" and c.get("severity") == "error"
+        ]
+        self.assertEqual(len(ref_checks), 2)
+
+    def test_nav_audit_skips_uncompiled_and_prune_include_index(self):
+        main_dir = self.cook_root / "main"
+        out_dir = self.docs_root / "main"
+        main_dir.mkdir()
+        out_dir.mkdir(parents=True)
+        (main_dir / "Compiled.cook").write_text(
+            "---\nserves: 2\nsource: https://example.com\n---\n\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        (main_dir / "Uncompiled.cook").write_text(
+            "---\nserves: 2\nsource: https://example.com\n---\n\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        (out_dir / "compiled.md").write_text("# Compiled\n", encoding="utf-8")
+        index_md = self.docs_root / "index.md"
+        index_md.write_text("# Home\n", encoding="utf-8")
+        nav_path = Path(self.tmp_dir) / "zensical.toml"
+        nav_path.write_text(
+            "[project]\n"
+            'docs_dir = "docs"\n'
+            "[[project.nav]]\n"
+            'Home = "index.md"\n'
+            "[[project.nav]]\n"
+            "Main = [\n"
+            '  { "Compiled" = "main/compiled.md" },\n'
+            "]\n",
+            encoding="utf-8",
+        )
+
+        # nav audit --strict passes with an uncompiled .cook file present
+        audit_res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "audit",
+                "--docs-dir",
+                str(self.docs_root),
+                "--strict",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(audit_res.returncode, 0, audit_res.stdout + audit_res.stderr)
+        audit_data = json.loads(audit_res.stdout)
+        self.assertTrue(audit_data["healthy"])
+        self.assertEqual(audit_data["missing_entries"], [])
+
+        # nav prune preserves broken index.md by default and removes it with --include-index
+        index_md.unlink()
+        prune_default = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "prune",
+                "--docs-dir",
+                str(self.docs_root),
+                "--dry-run",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        default_data = json.loads(prune_default.stdout)
+        self.assertFalse(default_data["modified"])
+        self.assertEqual(
+            [e["rel_path"] for e in default_data["preserved_broken"]],
+            ["index.md"],
+        )
+
+        prune_idx = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "prune",
+                "--docs-dir",
+                str(self.docs_root),
+                "--include-index",
+                "--dry-run",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        idx_data = json.loads(prune_idx.stdout)
+        self.assertTrue(idx_data["modified"])
+        self.assertEqual(idx_data["preserved_broken"], [])
+        self.assertEqual(
+            [c["rel_path"] for c in idx_data["changes"]],
+            ["index.md"],
+        )
 
 
 if __name__ == "__main__":

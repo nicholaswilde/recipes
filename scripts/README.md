@@ -8,14 +8,14 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 
 | Script / Command | Taskfile Shortcut | Purpose |
 | :--- | :--- | :--- |
-| `scripts/move.sh` | `task move FILES="<path>"` | Compiles a single `.cook` recipe directly into `docs/` via `cook-docs` (`.cookdocs.toml` + `cook/recipe.md.gotmpl` for frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis, gram weights, ingredient & step cross-links + `[ingredient_aliases]` / `canonical_alias_text`, JPEG-to-WebP conversion with native truncated JPEG recovery, PNG optimization via `optimize_png` / `optimize_png_level = 4`, non-destructive merge, and `zensical.toml` nav sync), formats with `rumdl` and `mdfm fmt`, validates frontmatter via `mdfm check`, and checks spelling/links. |
+| `scripts/move.sh` | `task move FILES="<path>"` | Compiles a single `.cook` recipe directly into `docs/` via `cook-docs` (`.cookdocs.toml` + `cook/recipe.md.gotmpl` for frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis, gram weights, ingredient & step cross-links + `[ingredient_aliases]` / `canonical_alias_text` + recipe references, `note_style = "inline-admonition"`, JPEG-to-WebP conversion with native truncated JPEG recovery, PNG optimization via `optimize_png` / `optimize_png_level = 4`, non-destructive merge, and `zensical.toml` nav sync), formats with `rumdl` and `mdfm fmt`, validates frontmatter via `mdfm check`, and checks spelling/links. |
 | `scripts/commit.sh` | `task commit FILES="<path>"` | Automates staging files, prompts for issue number, and commits with standard conventional message. |
 | `scripts/spellcheck.sh` | `task spellcheck` | Re-generates `_typos.toml` and spellchecks the repository. |
 | `scripts/linkcheck.sh` | `task linkcheck` | Runs the `lychee` link checker. |
 | `cook-docs --jsonify --json-array \| jq` | `task list-ingredients` | Lists all unique ingredients across all `.cook` recipes. |
-| `cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate` | `task doctor:nav` | Audits `zensical.toml` navigation for broken and duplicate recipe entries (ignoring legacy missing entries by default). |
+| `cook-docs nav audit --strict` | `task doctor:nav` | Audits `zensical.toml` navigation for broken, duplicate, and missing recipe entries (uncompiled `.cook` files skipped natively). |
 | `cook-docs nav dedupe` | `task dedupe-zensical` | Removes duplicate path and title entries within sections of `zensical.toml` while preserving formatting and comments. |
-| `scripts/lint_changed.py` | `task lint-changed` | Lints only modified/changed files with `rumdl`, `mdfm check`, `mdfm fmt --check` (`docs/` and `cook/`), `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored` (`cook/`), `cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate` (`zensical.toml`), and `yamllint-rs` (saves tokens). |
+| `scripts/lint_changed.py` | `task lint-changed` | Lints only modified/changed files with `rumdl`, `mdfm check`, `mdfm fmt --check` (`docs/` and `cook/`), `cook-docs doctor --only syntax,ignored,references --ignore-rule deprecated_metadata_syntax --strict-only ignored` (`cook/`), `cook-docs nav audit --strict` (`zensical.toml`), and `yamllint-rs` (saves tokens). |
 | `scripts/git_summary.py` | `task git-summary` | Displays a token-efficient summary of the git workspace status and changes. |
 | `scripts/hyperlink_ingredient.py` | `task hyperlink-ingredient TARGET="<path>" INGREDIENT="<name>"` | Hyperlinks occurrences of an ingredient to its recipe/file. |
 | `scripts/hyperlink_ingredient_global.py` | `task hyperlink-ingredient-global INGREDIENT="<name>"` | Globally hyperlinks occurrences of an ingredient across all recipes. |
@@ -26,6 +26,7 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 | `scripts/whitelist_typos.py` | - | Whitelists words in the typos dictionary, sorts the file, and rebuilds typos config. |
 | `scripts/find_missing_sources.py` | `task check-missing-sources` | Scans markdown recipes to find files that do not have a Source/Sources section. |
 | `scripts/check_missing_images.py` | `task check-missing-images` | Scans recipe files (querying `hero` via `mdfm`) to find missing hero images or embeds. |
+| `scripts/sync_admonitions.py` | `task check-admonitions` | Audits cook-backed Markdown recipes for manual admonitions missing from paired `.cook` files (audit-only). |
 | `scripts/add_recipe_size.py` | - | Scales ingredients of a recipe by a factor and appends it as a new tab block. |
 | `scripts/optimize_images.sh` | - | Converts recipe JPEGs to WebP and optimizes PNG files to reduce image asset file sizes. |
 | `scripts/sync_weights_yaml.py` | `task sync-weights` | Regenerates `includes/weights.yaml` from `docs/reference/measuring.md` for `cook-docs` `toGrams` enrichment. |
@@ -39,12 +40,12 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 #### [move.sh](move.sh)
 
 * **Usage**: `./scripts/move.sh [-f|--force] <recipe.cook>`
-* **Description**: Validates `.cook` syntax and ignored ingredients with
-  `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
+* **Description**: Validates `.cook` syntax, ignored ingredients, and recipe references with
+  `cook-docs doctor --only syntax,ignored,references --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
   compiles the single recipe directly into `docs/` via `cook-docs` using `.cookdocs.toml` and `cook/recipe.md.gotmpl`
   (handling frontmatter, `[category_tags]`, H1 `titleEmoji`, ingredient/cookware emojis from `includes/emoji.yaml`,
   gram weights from `includes/weights.yaml`, ingredient & step cross-links with `[ingredient_aliases]` /
-  `canonical_alias_text`, JPEG-to-WebP
+  `canonical_alias_text` and recipe references, `note_style = "inline-admonition"`, JPEG-to-WebP
   conversion with native truncated JPEG recovery, PNG optimization via `optimize_png` / `optimize_png_level = 4`,
   non-destructive merging unless `-f`/`--force` is passed, and `zensical.toml` navigation sync), formats with `rumdl`
   and `mdfm fmt`, validates frontmatter via `mdfm check`, and runs spell/link checks.
@@ -194,6 +195,15 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 * **Description**: Queries recipe `hero` frontmatter via `mdfm` and scans recipe markdown files under `docs/` to report
   missing hero frontmatter fields, missing image embeds (`![...]`), nonexistent hero files, and corrupted links.
 
+#### [sync_admonitions.py](sync_admonitions.py)
+
+* **Usage**: `uv run scripts/sync_admonitions.py [paths...] [--json] [--show-skipped] [--fail-on-missing]` or `task check-admonitions`
+* **Description**: Audit-only checker that pairs `docs/**/*.md` recipes with `cook/**/*.cook` files, detects manual
+  `!!!` / `???` admonitions missing from paired `.cook` `>` notes (normalizing inline/reference links and callout
+  headers), classifies each as `present`, `migratable`, or `skipped` (relative `.md` links, reference-style links,
+  outside/multipart instructions, indented tabs/lists, unsupported types, multi-paragraph bodies, collapsible markers),
+  and optionally exits non-zero with `--fail-on-missing`.
+
 ---
 
 ### 4. Helper Libraries
@@ -214,8 +224,8 @@ Where possible, run these via `Taskfile.yaml` using the `task` runner.
 * **Description**: A specialized linter wrapper that detects modified, staged, or untracked Markdown,
   Cooklang, and YAML files in the git workspace, running `rumdl`, `mdfm check`, `mdfm fmt --check`
   (on `docs/**/*.md` and `cook/**/*.cook`),
-  `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`
-  (on `cook/**/*.cook`), `cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate`
+  `cook-docs doctor --only syntax,ignored,references --ignore-rule deprecated_metadata_syntax --strict-only ignored`
+  (on `cook/**/*.cook`), `cook-docs nav audit --strict`
   (when `zensical.toml` changes), and `yamllint-rs` only on those files to save context tokens.
 
 #### [git_summary.py](git_summary.py)

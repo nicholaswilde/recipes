@@ -619,7 +619,7 @@ def validate_cook_file(cook_path):
             "cook-docs",
             "doctor",
             "--only",
-            "syntax,ignored",
+            "syntax,ignored,references",
             "--ignore-rule",
             "deprecated_metadata_syntax",
             "--strict-only",

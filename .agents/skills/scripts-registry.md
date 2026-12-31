@@ -32,11 +32,12 @@ When a new `.cook` recipe file is compiled, relocate it to its final destination
   ```
 
 * **Under the Hood**: Invokes [scripts/move.sh](file:///home/nicholas/git/nicholaswilde/recipes/scripts/move.sh),
-  which validates syntax and ignored ingredients via
-  `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
+  which validates syntax, ignored ingredients, and recipe references via
+  `cook-docs doctor --only syntax,ignored,references --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
   compiles directly into `docs/` via `cook-docs` (configured in `.cookdocs.toml` + `cook/recipe.md.gotmpl` for
   frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis from `includes/emoji.yaml`, gram weights from
-  `includes/weights.yaml`, ingredient & step cross-links with `[ingredient_aliases]` / `canonical_alias_text`, JPEG-to-WebP image
+  `includes/weights.yaml`, ingredient & step cross-links with `[ingredient_aliases]` / `canonical_alias_text`
+  and recipe references, `note_style = "inline-admonition"`, JPEG-to-WebP image
   conversion with native truncated JPEG recovery, PNG optimization via `optimize_png` / `optimize_png_level = 4`,
   non-destructive `--merge` unless `-f`/`--force`, and `zensical.toml` navigation sync), formats with `rumdl`,
   and runs spell/link validation.
@@ -376,3 +377,20 @@ To scan the repository's recipes, parse their rating metadata, and flag low-scor
   ```bash
   uv run scripts/find_low_ranked_recipes.py [--threshold 4.4] [--min-votes 10] [--prior-rating 3.5]
   ```
+
+#### Audit Manual Recipe Admonitions
+
+To audit cook-backed Markdown recipes for manual `!!!` / `???` admonitions missing from paired `.cook` files (audit-only):
+
+* **Protocol**:
+
+  ```bash
+  task check-admonitions
+  # or directly:
+  uv run scripts/sync_admonitions.py [paths...] [--json] [--show-skipped] [--fail-on-missing]
+  ```
+
+* **Under the Hood**: Invokes [scripts/sync_admonitions.py](file:///home/nicholas/git/nicholaswilde/recipes/scripts/sync_admonitions.py),
+  normalizing existing Cooklang `>` notes and Markdown links to classify each admonition as `present`, `migratable`, or
+  `skipped` (including relative `.md` links, reference-style links, outside/multipart instructions, indented tabs/lists,
+  unsupported types, multi-paragraph bodies, and collapsible markers).

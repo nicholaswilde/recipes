@@ -95,7 +95,8 @@ function move_files(){
   cd "${ROOT_DIR}"
 
   # Single-pass compile: frontmatter, category tags, H1 titleEmoji, emojis, gram weights,
-  # ingredient & step cross-links ([ingredient_aliases], canonical_alias_text), WebP conversion with native truncated
+  # ingredient & step cross-links ([ingredient_aliases], canonical_alias_text, recipe references),
+  # inline-admonition notes (note_style = "inline-admonition"), WebP conversion with native truncated
   # JPEG recovery, PNG optimization (optimize_png / optimize_png_level), merge, and zensical.toml nav sync
   cook-docs "${cook_docs_args[@]}" "${recipe_path}"
   test -f "${new_markdown_path}" || { printf "File does not exist, %s\n" "${new_markdown_path}"; exit 1; }

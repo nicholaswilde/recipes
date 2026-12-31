@@ -101,18 +101,18 @@ rtk gh run view <run-id> --log --job=<job-id> | cat
 
 #### E. CookLang Recipe & Config Validation Errors (`cook-docs` workflow)
 
-* **Symptom**: `cook-docs --no-convert-images --no-optimize-png doctor --strict` or `cook-docs --no-convert-images --no-optimize-png doctor --only syntax,ignored,nav --ignore-rule deprecated_metadata_syntax,nav_missing --strict-only ignored,nav_duplicate` fails in CI or during recipe processing.
+* **Symptom**: `cook-docs --no-convert-images --no-optimize-png doctor --strict` or `cook-docs --no-convert-images --no-optimize-png doctor --only syntax,ignored,references,nav --ignore-rule deprecated_metadata_syntax --strict-only ignored,nav_duplicate,nav_missing` fails in CI or during recipe processing.
 * **Fix protocol**:
   1. Reproduce config/template/nav checks or single-file checks locally:
 
      ```bash
      cook-docs --no-convert-images --no-optimize-png doctor --strict
-     cook-docs --no-convert-images --no-optimize-png doctor --only syntax,ignored,nav --ignore-rule deprecated_metadata_syntax,nav_missing --strict-only ignored,nav_duplicate
+     cook-docs --no-convert-images --no-optimize-png doctor --only syntax,ignored,references,nav --ignore-rule deprecated_metadata_syntax --strict-only ignored,nav_duplicate,nav_missing
      task doctor:nav
      task validate-cook FILE="<path/to/file.cook>"
      ```
 
-  2. Ensure standard CookLang formatting: inline ingredients (`@ingredient{quantity%unit}`), proper timer syntax (`~{duration%unit}`; `~{7-8%minutes}` ranges are supported in v0.10.2 with upper-bound `sumTimers` and `X hours Y minutes` hour formatting), no `@`-tagged items from `cook/config/ignored_ingredients.yaml`, and valid metadata.
+  2. Ensure standard CookLang formatting: inline ingredients (`@ingredient{quantity%unit}`), optional items (`@?`, `#?`), fixed quantities (`=`), cookware notes/aliases (`#bowl|mixing bowl{}(chilled)`), valid file-based recipe references (`@./`, `@../`), proper timer syntax (`~{duration%unit}`; `~{7-8%minutes}` / `~{7—8%minutes}` ranges are supported in v0.10.4 with upper-bound `sumTimers` and `X hours Y minutes` hour formatting), no `@`-tagged items from `cook/config/ignored_ingredients.yaml`, and valid metadata.
   3. For broken or duplicate `zensical.toml` nav entries, compile the missing recipe if `.cook` exists, or preview cleanup with `cook-docs nav prune --dry-run` / `cook-docs nav dedupe --dry-run` and confirm with the user before updating `zensical.toml`.
 
 #### F. Markdown / YAML Linting

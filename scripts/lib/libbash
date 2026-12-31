@@ -159,7 +159,7 @@ function do_checks(){
   printf "\033[0;32mINFO: Validating cook file syntax\033[0m\n"
   local abs_recipe
   abs_recipe=$(get_recipe_path "${1}")
-  if ! (cd "${ROOT_DIR}" && cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored "${abs_recipe}"); then
+  if ! (cd "${ROOT_DIR}" && cook-docs doctor --only syntax,ignored,references --ignore-rule deprecated_metadata_syntax --strict-only ignored "${abs_recipe}"); then
     printf "Cook validation failed for %s\n" "${1}"
     exit 1
   fi

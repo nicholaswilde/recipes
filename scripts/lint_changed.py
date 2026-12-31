@@ -131,7 +131,7 @@ def main():
                     "cook-docs",
                     "doctor",
                     "--only",
-                    "syntax,ignored",
+                    "syntax,ignored,references",
                     "--ignore-rule",
                     "deprecated_metadata_syntax",
                     "--strict-only",
@@ -155,10 +155,7 @@ def main():
                     "cook-docs",
                     "nav",
                     "audit",
-                    "--ignore-rule",
-                    "nav_missing",
-                    "--strict-only",
-                    "nav_duplicate",
+                    "--strict",
                 ]
             )
             if result.returncode != 0:

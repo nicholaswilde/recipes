@@ -15,6 +15,7 @@ link_in_steps = true
 canonical_alias_text = true
 ignored_ingredients_file = "cook/config/ignored_ingredients.yaml"
 nav_file = "zensical.toml"
+note_style = "inline-admonition"
 merge = true
 template_files = ["recipe.md.gotmpl"]
 word_wrap = 120

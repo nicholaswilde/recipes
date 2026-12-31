@@ -18,11 +18,11 @@ task dedupe-zensical
 
 This task runs `cook-docs nav dedupe`, which removes duplicate path and title entries within each section of `zensical.toml` while preserving comments and formatting. Pass `-- --dry-run` to preview changes (`task dedupe-zensical -- --dry-run`).
 
-To audit `zensical.toml` for broken and duplicate entries (ignoring legacy missing entries by default), run:
+To audit `zensical.toml` for broken, duplicate, and missing entries, run:
 
 ```bash
 task doctor:nav
-# equivalent: cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate
+# equivalent: cook-docs nav audit --strict
 ```
 
 For a standalone summary (including missing entries or unbacked docs), run:

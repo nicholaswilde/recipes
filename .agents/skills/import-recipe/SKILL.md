@@ -84,9 +84,9 @@ Import recipe from URL or GitHub issue.
       `move.sh` (`cook-docs`, `rumdl`, `mdfm`, `typos`, `lychee`), and spellcheck.
       Only run below on errors or manual edits outside orchestrator:
     - Spellcheck: `task spellcheck-file FILE="docs/{category}/{recipe-name}.md"`
-    - Cooklang syntax/ignored: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"` (`--ignore-rule deprecated_metadata_syntax --strict-only ignored`)
+    - Cooklang syntax/ignored/references: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"` (`--only syntax,ignored,references --ignore-rule deprecated_metadata_syntax --strict-only ignored`)
     - Companion image & emoji check: `cook-docs doctor --only images,emojis "cook/{category}/{Recipe Name}.cook"`
-    - Navigation audit: `task doctor:nav` (`cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate`)
+    - Navigation audit: `task doctor:nav` (`cook-docs nav audit --strict`)
     - Auto-map missing emojis: `rtk uv run scripts/check_recipe_emojis.py --fix "cook/{category}/{Recipe Name}.cook"`
       then re-run `cook-docs "cook/{category}/{Recipe Name}.cook"`.
 
