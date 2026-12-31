@@ -10,8 +10,8 @@ hero: assets/images/garlic-rice.webp
 ![Garlic Rice](../../assets/images/garlic-rice.webp){ loading=lazy }
 
 | :fork_and_knife_with_plate: Serves | :timer_clock: Total Time |
-|:----------------------------------:|:-----------------------: |
-| 4 | 1 minutes |
+|:----------------------------------:|:-----------------------:|
+| 4 | 30 minutes |
 
 ## :salt: Ingredients
 
@@ -42,7 +42,7 @@ Add the jasmine rice and stir to coat in the garlic butter.
 ### Step 4
 
 Pour in the water and season with salt. Bring to a boil, cover, reduce heat to low and simmer until tender, about 15 to
-20 minutes)
+20 minutes.
 
 ## :link: Source
 

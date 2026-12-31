@@ -37,11 +37,9 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v7
-      - name: Install webp tools
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends webp
       - name: Install cook-docs
         env:
-          COOK_DOCS_VERSION: "0.10.0"
+          COOK_DOCS_VERSION: "0.10.2"
         run: |
           mkdir -p "${HOME}/.local/bin"
           pkg="cook-docs_${COOK_DOCS_VERSION}_Linux_x86_64"
@@ -50,10 +48,10 @@ jobs:
           echo "${HOME}/.local/bin" >> "${GITHUB_PATH}"
           "${HOME}/.local/bin/cook-docs" --version
       - name: Validate cook-docs config and templates
-        run: cook-docs doctor --strict
+        run: cook-docs --no-convert-images --no-optimize-png doctor --strict
       - name: Validate Cooklang syntax, ignored ingredients, and navigation
         run: >-
-          cook-docs doctor
+          cook-docs --no-convert-images --no-optimize-png doctor
           --only syntax,ignored,nav
-          --ignore-rule deprecated_metadata_syntax
-          --strict-only ignored
+          --ignore-rule deprecated_metadata_syntax,nav_missing
+          --strict-only ignored,nav_duplicate

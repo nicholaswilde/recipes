@@ -596,6 +596,472 @@ Stir @mystery spice (optional){1%tsp} in a #magic vessel{}.
         self.assertEqual(len(data), 1)
         self.assertEqual(data[0]["Ingredients"][0]["Name"], "salt")
 
+    def test_truncated_jpeg_native_recovery(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Truncated Hero.cook"
+        jpg = main_dir / "Truncated Hero.jpg"
+        recipe.write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        Image.effect_noise((128, 128), 64).convert("RGB").save(jpg, "JPEG")
+        raw = jpg.read_bytes()
+        jpg.write_bytes(raw[: len(raw) * 2 // 3])
+
+        self._run_cook_docs(str(recipe))
+        self.assertTrue((self.assets_dir / "truncated-hero.webp").is_file())
+        self.assertFalse((self.assets_dir / "truncated-hero.jpg").exists())
+        out = (self.docs_root / "main" / "truncated-hero.md").read_text(encoding="utf-8")
+        self.assertIn("hero: assets/images/truncated-hero.webp", out)
+
+    def test_ingredient_aliases_cross_linking(self):
+        ing_dir = self.cook_root / "ingredients"
+        sauc_dir = self.cook_root / "sauces-and-dressings"
+        gravy_dir = sauc_dir / "gravy-and-savory-sauces"
+        dips_dir = sauc_dir / "dips-and-spreads"
+        main_dir = self.cook_root / "main"
+        for d in (ing_dir, gravy_dir, dips_dir, main_dir):
+            d.mkdir(parents=True)
+
+        (ing_dir / "Vegetarian Terasi.cook").write_text(
+            "---\nsource: https://example.com\n---\nMix @miso{1%tbsp}.\n",
+            encoding="utf-8",
+        )
+        (gravy_dir / "Sambal Oelek.cook").write_text(
+            "---\nsource: https://example.com\n---\nBlend @red chiles{4}.\n",
+            encoding="utf-8",
+        )
+        (dips_dir / "Cashew Crema.cook").write_text(
+            "---\nsource: https://example.com\n---\nBlend @cashews{1%cup}.\n",
+            encoding="utf-8",
+        )
+        recipe = main_dir / "Alias Curry.cook"
+        recipe.write_text(
+            "---\nsource: https://example.com\n---\n"
+            "Stir @shrimp paste{1%tsp}, @sambal ulek{1%Tbsp}, and @cashew cream{2%Tbsp}.\n",
+            encoding="utf-8",
+        )
+
+        self._run_cook_docs(str(recipe))
+        out = (self.docs_root / "main" / "alias-curry.md").read_text(encoding="utf-8")
+        self.assertIn("[Vegetarian Terasi](../ingredients/vegetarian-terasi.md)", out)
+        self.assertIn(
+            "[Sambal Oelek](../sauces-and-dressings/gravy-and-savory-sauces/sambal-oelek.md)",
+            out,
+        )
+        self.assertIn(
+            "[Cashew Crema](../sauces-and-dressings/dips-and-spreads/cashew-crema.md)",
+            out,
+        )
+
+        # Verify alias inherits canonical recipe's emoji when alias has no own entry
+        emoji_path = self.docs_root.parent / "emoji.yaml"
+        emoji_path.write_text(
+            "emoji:\n  ingredients:\n    - herb:\n        - vegetarian terasi\n  cookware: []\n",
+            encoding="utf-8",
+        )
+        inherit_recipe = main_dir / "Emoji Inherit.cook"
+        inherit_recipe.write_text(
+            "---\nsource: https://example.com\n---\nStir @shrimp paste{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--emoji-file",
+                str(emoji_path),
+                "--no-nav-sync",
+                str(inherit_recipe),
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        inherit_out = (self.docs_root / "main" / "emoji-inherit.md").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn(
+            "- :herb: 1 tsp [Vegetarian Terasi](../ingredients/vegetarian-terasi.md)",
+            inherit_out,
+        )
+
+    def test_nav_subcommand_dedupe_prune_and_audit(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        (main_dir / "Good Dish.cook").write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        (main_dir / "Unlisted Dish.cook").write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        (self.docs_root / "main").mkdir(parents=True)
+        (self.docs_root / "main" / "good-dish.md").write_text("# Good Dish\n", encoding="utf-8")
+
+        nav_path = self.docs_root.parent / "zensical.toml"
+        nav_path.write_text(
+            '[project]\ndocs_dir = "docs"\n\n'
+            "[[project.nav]]\nMain = [\n"
+            '  { "Good Dish" = "main/good-dish.md" },\n'
+            '  { "Good Dish" = "main/good-dish.md" },\n'
+            '  { "Ghost Dish" = "main/ghost-dish.md" },\n'
+            "]\n",
+            encoding="utf-8",
+        )
+
+        # doctor --only nav ignores nav_missing but fails on nav_broken / nav_duplicate
+        strict_res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "doctor",
+                "--only",
+                "nav",
+                "--ignore-rule",
+                "nav_missing",
+                "--strict-only",
+                "nav_duplicate",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertNotEqual(strict_res.returncode, 0)
+
+        # nav audit --ignore-rule / --strict-only fails on duplicate directly
+        audit_dup_res = subprocess.run(
+            [
+                "cook-docs",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "audit",
+                "--ignore-rule",
+                "nav_missing",
+                "--strict-only",
+                "nav_duplicate",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertNotEqual(audit_dup_res.returncode, 0)
+
+        # Standalone nav dedupe removes duplicate while keeping valid & ghost
+        subprocess.run(
+            ["cook-docs", "--nav-file", str(nav_path), "nav", "dedupe"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        self.assertEqual(nav_path.read_text(encoding="utf-8").count("main/good-dish.md"), 1)
+
+        # Standalone nav prune removes broken ghost entry
+        subprocess.run(
+            ["cook-docs", "--nav-file", str(nav_path), "nav", "prune"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        self.assertNotIn("main/ghost-dish.md", nav_path.read_text(encoding="utf-8"))
+
+        # Standalone nav audit reports 0 broken, 0 duplicate, 1 missing
+        audit_res = subprocess.run(
+            [
+                "cook-docs",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "audit",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        audit = json.loads(audit_res.stdout)
+        self.assertTrue(audit["healthy"])
+        self.assertEqual(len(audit["broken_entries"]), 0)
+        self.assertEqual(len(audit["duplicate_entries"]), 0)
+        self.assertEqual(len(audit["missing_entries"]), 1)
+
+        # nav audit --ignore-unbacked ignores matching unbacked docs
+        notes_dir = self.docs_root / "notes"
+        notes_dir.mkdir(parents=True)
+        (notes_dir / "scratch.md").write_text("# Scratch\n", encoding="utf-8")
+        unbacked_res = subprocess.run(
+            [
+                "cook-docs",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "audit",
+                "--ignore-rule",
+                "nav_missing",
+                "--include-unbacked-docs",
+                "--ignore-unbacked",
+                "notes/**",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        self.assertEqual(json.loads(unbacked_res.stdout)["unbacked_docs"], [])
+
+        # doctor --only nav now exits 0 and emits [OK] summary when nav_missing is ignored
+        ok_res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "doctor",
+                "--only",
+                "nav",
+                "--ignore-rule",
+                "nav_missing",
+                "--strict-only",
+                "nav_duplicate",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(ok_res.returncode, 0, ok_res.stdout + ok_res.stderr)
+        self.assertIn("[OK]", ok_res.stdout)
+        self.assertIn("Nav integrity valid:", ok_res.stdout)
+
+    def test_nav_sync_skips_uncompiled_and_preserves_curated_titles(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        (main_dir / "Existing Dish.cook").write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        (main_dir / "Uncompiled Dish.cook").write_text(
+            "---\nsource: https://example.com\n---\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        docs_main = self.docs_root / "main"
+        docs_main.mkdir(parents=True)
+        (docs_main / "existing.md").write_text("# Existing Dish\n", encoding="utf-8")
+
+        nav_path = self.docs_root.parent / "zensical.toml"
+        nav_path.write_text(
+            '[project]\ndocs_dir = "docs"\n\n'
+            "[[project.nav]]\nMain = [\n"
+            '  { "My Curated Title" = "main/existing.md" },\n'
+            "]\n",
+            encoding="utf-8",
+        )
+        subprocess.run(
+            [
+                "cook-docs",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "--nav-file",
+                str(nav_path),
+                "nav",
+                "sync",
+                "--prune",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        nav_text = nav_path.read_text(encoding="utf-8")
+        self.assertIn('"My Curated Title" = "main/existing.md"', nav_text)
+        self.assertNotIn("main/existing-dish.md", nav_text)
+        self.assertNotIn("main/uncompiled-dish.md", nav_text)
+
+    def test_sum_timers_hour_minute_formatting(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        hm_recipe = main_dir / "Hour Minute.cook"
+        hm_recipe.write_text(
+            "---\nsource: https://example.com\nserves: 2\n---\n"
+            "Simmer ~{1%hour} and rest ~{30%minutes}.\n",
+            encoding="utf-8",
+        )
+        hh_recipe = main_dir / "Two Hours.cook"
+        hh_recipe.write_text(
+            "---\nsource: https://example.com\nserves: 2\n---\n"
+            "Simmer ~{1%hour} and braise ~{1%hour}.\n",
+            encoding="utf-8",
+        )
+        self._run_cook_docs(str(hm_recipe))
+        self._run_cook_docs(str(hh_recipe))
+        hm_out = (self.docs_root / "main" / "hour-minute.md").read_text(encoding="utf-8")
+        hh_out = (self.docs_root / "main" / "two-hours.md").read_text(encoding="utf-8")
+        self.assertIn("| 2 | 1 hour 30 minutes |", hm_out)
+        self.assertIn("| 2 | 2 hours |", hh_out)
+
+    def test_timer_range_upper_bound_and_quantity_range_grams(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Range And Table.cook"
+        recipe.write_text(
+            "---\nsource: https://example.com\nserves: 4\n---\n"
+            "Stir @all-purpose flour{1-2%cups} and bake ~{5-10%minutes}.\n",
+            encoding="utf-8",
+        )
+        self._run_cook_docs(str(recipe))
+        md_path = self.docs_root / "main" / "range-and-table.md"
+        out = md_path.read_text(encoding="utf-8")
+        self.assertIn("| 4 | 10 minutes |", out)
+        self.assertIn("- :bread: 1-2 cups (120-240 g) all-purpose flour", out)
+        for line in out.splitlines():
+            if "|" in line:
+                self.assertFalse(line.endswith(" "), f"Trailing space in table line: {line!r}")
+        if shutil.which("rumdl"):
+            rumdl_res = subprocess.run(
+                ["rumdl", "check", str(md_path)],
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(rumdl_res.returncode, 0, rumdl_res.stdout + rumdl_res.stderr)
+
+    def test_notes_section_merge_no_duplicate_heading(self):
+        main_dir = self.cook_root / "main"
+        out_dir = self.docs_root / "main"
+        main_dir.mkdir()
+        out_dir.mkdir(parents=True)
+        recipe = main_dir / "Notes Merge.cook"
+        md_path = out_dir / "notes-merge.md"
+        recipe.write_text(
+            "---\nsource: https://example.com\n---\n"
+            "> Cook note from source.\n\nMix @salt{1%tsp}.\n",
+            encoding="utf-8",
+        )
+        md_path.write_text(
+            "---\ncomments: true\ntags:\n  - main\n---\n\n"
+            "# :shallow_pan_of_food: Notes Merge\n\n"
+            "## Notes\n\n"
+            "Manual kitchen note.\n\n"
+            "## :link: Source\n\n"
+            "- <https://example.com>\n",
+            encoding="utf-8",
+        )
+        self._run_cook_docs(str(recipe))
+        out = md_path.read_text(encoding="utf-8")
+        self.assertEqual(out.count("Notes\n"), 1)
+        self.assertIn("Manual kitchen note.", out)
+        self.assertIn("Cook note from source.", out)
+
+    def test_doctor_distinct_syntax_rules_and_no_optimize_png(self):
+        main_dir = self.cook_root / "main"
+        main_dir.mkdir()
+        recipe = main_dir / "Syntax Rules.cook"
+        recipe.write_text(
+            "---\nsource: https://example.com\nservings: 2 loaves\n---\n"
+            "Mix @sugar{1.75%} and cook ~~{3%minutes}.\n",
+            encoding="utf-8",
+        )
+        res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "doctor",
+                "--only",
+                "syntax",
+                "--json",
+                str(recipe),
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        rules = {
+            (c.get("details") or {}).get("rule")
+            for c in json.loads(res.stdout)["checks"]
+            if c.get("category") == "recipe_syntax"
+        }
+        self.assertIn("unsupported_metadata_value", rules)
+        self.assertIn("empty_quantity_unit", rules)
+        self.assertIn("invalid_single_word_name", rules)
+
+        # Verify doctor warns with unresolved_ingredient_alias when tmp cook_root lacks canonical recipes
+        alias_doc_res = subprocess.run(
+            [
+                "cook-docs",
+                "-C",
+                ".cookdocs.toml",
+                "-c",
+                str(self.cook_root),
+                "-o",
+                str(self.docs_root),
+                "doctor",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        alias_rules = {
+            (c.get("details") or {}).get("rule")
+            for c in json.loads(alias_doc_res.stdout)["checks"]
+            if c.get("category") == "ingredient_aliases"
+        }
+        self.assertIn("unresolved_ingredient_alias", alias_rules)
+
+        # Verify --no-convert-images --no-optimize-png passes --strict with neither cwebp nor oxipng on PATH
+        cook_docs_bin = shutil.which("cook-docs")
+        self.assertIsNotNone(cook_docs_bin)
+        with tempfile.TemporaryDirectory() as bin_dir:
+            (Path(bin_dir) / "cook-docs").symlink_to(cook_docs_bin)
+            env = {"PATH": bin_dir}
+            strict_res = subprocess.run(
+                [
+                    "cook-docs",
+                    "-C",
+                    ".cookdocs.toml",
+                    "-o",
+                    str(self.docs_root),
+                    "--no-convert-images",
+                    "--no-optimize-png",
+                    "doctor",
+                    "--strict",
+                ],
+                capture_output=True,
+                text=True,
+                env=env,
+            )
+            self.assertEqual(strict_res.returncode, 0, strict_res.stdout + strict_res.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -7,16 +7,26 @@ assets_dir = "docs/assets/images"
 convert_images = "webp"
 image_quality = 80
 optimize_png = true
+optimize_png_level = 4
 emoji_file = "includes/emoji.yaml"
 weights_file = "includes/weights.yaml"
 link_dirs = ["ingredients", "sauces-and-dressings", "breads"]
 link_in_steps = true
+canonical_alias_text = true
 ignored_ingredients_file = "cook/config/ignored_ingredients.yaml"
 nav_file = "zensical.toml"
 merge = true
 template_files = ["recipe.md.gotmpl"]
 word_wrap = 120
 log_level = "warning"
+
+[ingredient_aliases]
+"vegetarian terasi" = ["terasi", "shrimp paste", "belacan", "trassi"]
+"sambal oelek" = ["sambal ulek"]
+"cashew crema" = ["cashew cream"]
+
+[metadata_aliases]
+serves = ["makes"]
 
 [category_tags]
 beverages = ["beverage"]

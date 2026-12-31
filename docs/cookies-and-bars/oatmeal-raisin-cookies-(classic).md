@@ -23,7 +23,7 @@ hero: assets/images/oatmeal-raisin-cookies-(classic).webp
 - :salt: 1 tsp salt
 - :chestnut: 1 tsp baking soda
 - :butter: 34 Tbsp (391 g) vegetable shortening
-- :candy: 1.75 brown sugar
+- :candy: 1.75 cups (373 g) brown sugar
 - :candy: 1.5 cups (297 g) granulated sugar
 - :egg: 3 eggs
 - :flower_playing_cards: 1 tsp vanilla

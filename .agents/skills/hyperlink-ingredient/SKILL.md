@@ -17,9 +17,12 @@ in a target recipe with markdown links.
 
 > **Note (`cook-docs`):** Recipes compiled via `cook-docs` automatically cross-link ingredients
 > from `ingredients/`, `sauces-and-dressings/`, and `breads/` in both ingredient lists and step
-> directions (`link_dirs` + `link_in_steps = true` in `.cookdocs.toml`). For `.cook`-backed
-> non-tabbed recipes, you can simply run `cook-docs "<cook/path/to/Recipe.cook>"`. Use this task
-> to backfill Markdown-only or tabbed recipes without recompiling.
+> directions (`link_dirs` + `link_in_steps = true` in `.cookdocs.toml`), plus `[ingredient_aliases]`
+> (`terasi`/`shrimp paste`/`belacan`/`trassi`, `sambal ulek`, and `cashew cream` on `@ingredient{}` spans),
+> with `canonical_alias_text = true` rendering canonical recipe titles (`[Vegetarian Terasi]`,
+> `[Sambal Oelek]`, `[Cashew Crema]`) and inheriting canonical recipe emojis.
+> For `.cook`-backed non-tabbed recipes, you can simply run `cook-docs "<cook/path/to/Recipe.cook>"`.
+> Use this task to backfill Markdown-only or tabbed recipes without recompiling.
 
 ## Protocol
 

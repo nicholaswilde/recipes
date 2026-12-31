@@ -54,5 +54,5 @@ uv run scripts/import_recipe_workflow.py <NewURL> <category>
 Once the new recipe is imported:
 
 1. Delete the old `.cook` recipe file and its generated `.md` docs/assets.
-2. Confirm with the user and remove the old file reference from [zensical.toml](file:///home/nicholas/git/nicholaswilde/recipes/zensical.toml) (`cook-docs` `nav_file` inserts and alphabetically sorts the new recipe on import; use `task doctor:nav` to audit and `cook-docs --prune-nav --dry-run` to preview stale-entry cleanup).
+2. Confirm with the user and remove the old file reference from [zensical.toml](file:///home/nicholas/git/nicholaswilde/recipes/zensical.toml) (`cook-docs` `nav_file` inserts and alphabetically sorts the new recipe on import; use `task doctor:nav` / `cook-docs nav audit` to audit and `cook-docs nav prune --dry-run` to preview stale-entry cleanup).
 3. Run `task validate`, `task lint-changed`, and `task validate-cook FILE="<cook_file>"` to verify structural and lint correctness.

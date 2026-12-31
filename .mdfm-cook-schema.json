@@ -24,6 +24,9 @@
     "servings": {
       "type": ["integer", "number", "string"]
     },
+    "makes": {
+      "type": ["integer", "number", "string"]
+    },
     "prep time": {
       "type": "string",
       "minLength": 1

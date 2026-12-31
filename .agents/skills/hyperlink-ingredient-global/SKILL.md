@@ -16,8 +16,12 @@ ingredient, and updating them with relative hyperlinks pointing to the ingredien
 
 > **Note (`cook-docs`):** New or re-compiled `.cook` recipes automatically cross-link ingredients
 > from `ingredients/`, `sauces-and-dressings/`, and `breads/` in both ingredient lists and steps
-> (`link_dirs` + `link_in_steps = true` in `.cookdocs.toml`). Use this task to backfill existing
-> `docs/**/*.md` files (including Markdown-only and tabbed recipes) without a full repo re-render.
+> (`link_dirs` + `link_in_steps = true` in `.cookdocs.toml`), plus `[ingredient_aliases]`
+> (`terasi`/`shrimp paste`/`belacan`/`trassi`, `sambal ulek`, and `cashew cream` on `@ingredient{}` spans),
+> with `canonical_alias_text = true` rendering canonical recipe titles (`[Vegetarian Terasi]`,
+> `[Sambal Oelek]`, `[Cashew Crema]`) and inheriting canonical recipe emojis.
+> Use this task to backfill existing `docs/**/*.md` files (including Markdown-only and tabbed recipes)
+> without a full repo re-render.
 
 ## Protocol
 

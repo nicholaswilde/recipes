@@ -35,7 +35,7 @@ This skill automates the creation of a hero image for a recipe using the `genera
    cook-docs "cook/<category>/<Recipe Name>.cook"
    ```
 
-   *(Use `bash scripts/move.sh "cook/<category>/<Recipe Name>.cook"` instead only if you need Pillow fallback for a truncated JPEG or full spell/link checks.)*
+   *(Use `bash scripts/move.sh "cook/<category>/<Recipe Name>.cook"` instead only if you also want full spell/link checks; `cook-docs` v0.10.1+ recovers truncated JPEGs natively.)*
 
 5. **Commit the Changes:**
    Add and commit the new `.jpg` source image, the compiled `.md` markdown file, and the `.webp` image to version control.

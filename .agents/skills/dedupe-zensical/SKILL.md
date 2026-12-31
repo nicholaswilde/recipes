@@ -16,17 +16,25 @@ When a user requests to deduplicate or remove duplicates from `zensical.toml`, y
 task dedupe-zensical
 ```
 
-This task executes the `scripts/dedupe_zensical.py` Python script, which parses `zensical.toml`, finds exact string duplicates within any array blocks (lines between `[` and `]`), removes them, and overwrites the file in place. It prints the number of duplicates removed.
+This task runs `cook-docs nav dedupe`, which removes duplicate path and title entries within each section of `zensical.toml` while preserving comments and formatting. Pass `-- --dry-run` to preview changes (`task dedupe-zensical -- --dry-run`).
 
-To also audit `zensical.toml` for broken, duplicate, and missing entries, run:
+To audit `zensical.toml` for broken and duplicate entries (ignoring legacy missing entries by default), run:
 
 ```bash
 task doctor:nav
-# equivalent: cook-docs doctor --only nav
+# equivalent: cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate
 ```
 
-To preview removing broken local Markdown entries before confirming changes, run:
+For a standalone summary (including missing entries or unbacked docs), run:
 
 ```bash
-cook-docs --prune-nav --dry-run
+cook-docs nav audit
+cook-docs nav audit --include-unbacked-docs
+```
+
+To preview syncing rendered recipes into `zensical.toml` or removing broken local Markdown entries before confirming changes, run:
+
+```bash
+cook-docs nav sync --dry-run
+cook-docs nav prune --dry-run
 ```

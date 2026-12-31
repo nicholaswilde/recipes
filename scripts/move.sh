@@ -8,7 +8,7 @@
 #
 # @author nιcнolaѕ wιlde, 0x08b7d7a3
 # @date 02 Sep 2022
-# @version 0.5.0
+# @version 0.5.1
 #
 ################################################################################
 
@@ -75,36 +75,6 @@ function links_check() {
   fi
 }
 
-function postprocess_image() {
-  local recipe_path="${1}"
-  local md_path="${2}"
-  local image_path
-  image_path=$(get_image_path "${recipe_path}")
-  [ -n "${image_path}" ] && [ -f "${image_path}" ] || return 0
-
-  local slug
-  slug=$(to_lower "$(get_recipe_name "${recipe_path}")")
-  local src_ext="${image_path##*.}"
-  src_ext="${src_ext,,}"
-
-  if [[ "${src_ext}" == "jpg" || "${src_ext}" == "jpeg" ]]; then
-    # cook-docs converts jpg/jpeg to webp via cwebp before rendering; on fallback it copies
-    # the raw file and renders referencing the original extension.
-    local webp_path="${IMAGES_PATH}/${slug}.webp"
-    local raw_path="${IMAGES_PATH}/${slug}.${src_ext}"
-    if [ ! -f "${webp_path}" ] && [ -f "${raw_path}" ]; then
-      if uv run python3 -c "import sys; from PIL import Image, ImageFile; ImageFile.LOAD_TRUNCATED_IMAGES = True; Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2], 'WEBP', quality=80)" "${raw_path}" "${webp_path}" &>/dev/null; then
-        lb_infoln "Converted image to WebP (Pillow fallback)"
-        rm -f "${raw_path}"
-        local escaped_webp="${slug//&/\\&}.webp"
-        sed -i "s|assets/images/${slug}\.${src_ext}|assets/images/${escaped_webp}|g" "${md_path}"
-      else
-        lb_infoln "Warning: Failed to convert image to WebP; keeping ${slug}.${src_ext}"
-      fi
-    fi
-  fi
-}
-
 function move_files(){
   recipe_path="${1}"
   test -f "${recipe_path}" || { printf "File does not exist, %s\n" "${recipe_path}"; exit 1; }
@@ -125,12 +95,10 @@ function move_files(){
   cd "${ROOT_DIR}"
 
   # Single-pass compile: frontmatter, category tags, H1 titleEmoji, emojis, gram weights,
-  # ingredient & step cross-links, WebP conversion, PNG optimization (optimize_png), merge,
-  # and zensical.toml nav sync
+  # ingredient & step cross-links ([ingredient_aliases], canonical_alias_text), WebP conversion with native truncated
+  # JPEG recovery, PNG optimization (optimize_png / optimize_png_level), merge, and zensical.toml nav sync
   cook-docs "${cook_docs_args[@]}" "${recipe_path}"
   test -f "${new_markdown_path}" || { printf "File does not exist, %s\n" "${new_markdown_path}"; exit 1; }
-
-  postprocess_image "${recipe_path}" "${new_markdown_path}"
 
   if command_exists rumdl; then
     rumdl fmt "${new_markdown_path}" &>/dev/null || true

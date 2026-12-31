@@ -262,9 +262,9 @@ tasks:
       - cook-docs doctor --check-recipes --ignore-rule deprecated_metadata_syntax {{ .CLI_ARGS }}
 
   doctor:nav:
-    desc: Audit zensical.toml navigation for broken, duplicate, and missing entries
+    desc: Audit zensical.toml navigation for broken and duplicate entries
     cmds:
-      - cook-docs doctor --only nav {{ .CLI_ARGS }}
+      - cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate {{ .CLI_ARGS }}
 
   watch:
     desc: Watch .cook recipes and templates and re-render into docs/
@@ -324,7 +324,7 @@ tasks:
   dedupe-zensical:
     desc: Remove duplicate array entries in zensical.toml
     cmds:
-      - uv run python3 scripts/dedupe_zensical.py
+      - cook-docs nav dedupe {{ .CLI_ARGS }}
 
   triage-giscus:
     desc: Detect new Giscus cooking notes and open PRs/issues

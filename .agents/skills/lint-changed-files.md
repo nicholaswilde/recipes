@@ -10,7 +10,7 @@ Run fast linting checks only on modified, staged, or untracked Markdown, Cooklan
 
 ## Description
 
-This skill runs `task lint-changed` to automatically run `rumdl` on modified Markdown files, `mdfm check` and `mdfm fmt --check` on modified `docs/**/*.md` and `cook/**/*.cook` frontmatter (using per-glob `[[schemas]]` and `errors_only = true` in `.mdfm.toml`), `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored` on modified `cook/**/*.cook` files, `cook-docs doctor --only nav` when `zensical.toml` changes, and `yamllint-rs` on modified YAML files, avoiding the overhead and token consumption of checking the entire repository.
+This skill runs `task lint-changed` to automatically run `rumdl` on modified Markdown files, `mdfm check` and `mdfm fmt --check` on modified `docs/**/*.md` and `cook/**/*.cook` frontmatter (using per-glob `[[schemas]]` and `errors_only = true` in `.mdfm.toml`), `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored` on modified `cook/**/*.cook` files, `cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate` when `zensical.toml` changes, and `yamllint-rs` on modified YAML files, avoiding the overhead and token consumption of checking the entire repository.
 
 ## Protocol
 

@@ -53,6 +53,7 @@ Import manual, image, PDF, or unscrapable-site recipes (e.g. Serious Eats) via s
     - Copies `.cook` + image to `cook/<category>/`.
     - Runs `check_recipe_emojis.py --fix` -> updates `includes/emoji.yaml`.
     - Runs `move.sh` (`cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
-      single-file `cook-docs` compile, WebP conversion, PNG optimization via `optimize_png`, `zensical.toml` nav sync,
-      Pillow fallback, `rumdl fmt`, `mdfm fmt/check`, `typos --format brief`, `lychee --no-progress`).
+      single-file `cook-docs` compile with `[ingredient_aliases]` / `canonical_alias_text`, WebP conversion with native truncated JPEG recovery,
+      PNG optimization via `optimize_png` / `optimize_png_level`, `zensical.toml` nav sync, `rumdl fmt`, `mdfm fmt/check`,
+      `typos --format brief`, `lychee --no-progress`).
     - Runs `generate_typos_config.py` + `typos` spellcheck and commits via `gh` CLI when `--commit` passed.

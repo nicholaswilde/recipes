@@ -36,7 +36,7 @@ hero: assets/images/spicy-garlic-edamame.webp
 ### Step 1
 
 Cook the edamame according to package instructions — microwaving (covered), steaming, or boiling all work equally
-well. We boiled our edamame in 3 quarts of salted water for 8 minutes} drained, and set aside.
+well. We boiled our edamame in 3 quarts of salted water for 8 minutes, drained, and set aside.
 
 ### Step 2
 

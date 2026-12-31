@@ -36,9 +36,10 @@ When a new `.cook` recipe file is compiled, relocate it to its final destination
   `cook-docs doctor --only syntax,ignored --ignore-rule deprecated_metadata_syntax --strict-only ignored`,
   compiles directly into `docs/` via `cook-docs` (configured in `.cookdocs.toml` + `cook/recipe.md.gotmpl` for
   frontmatter, `[category_tags]`, H1 `titleEmoji`, emojis from `includes/emoji.yaml`, gram weights from
-  `includes/weights.yaml`, ingredient & step cross-links, JPEG-to-WebP image conversion, PNG optimization via
-  `optimize_png`, non-destructive `--merge` unless `-f`/`--force`, and `zensical.toml` navigation sync), runs
-  Pillow fallback on truncated JPEGs, formats with `rumdl`, and runs spell/link validation.
+  `includes/weights.yaml`, ingredient & step cross-links with `[ingredient_aliases]` / `canonical_alias_text`, JPEG-to-WebP image
+  conversion with native truncated JPEG recovery, PNG optimization via `optimize_png` / `optimize_png_level = 4`,
+  non-destructive `--merge` unless `-f`/`--force`, and `zensical.toml` navigation sync), formats with `rumdl`,
+  and runs spell/link validation.
 
 #### Commit Recipe Changes
 
@@ -150,9 +151,12 @@ When `docs/reference/measuring.md` is updated, regenerate `includes/weights.yaml
   # Validate config, templates, syntax, images, and emojis
   task doctor
 
-  # Audit zensical.toml navigation (broken, duplicate, missing) and preview pruning
+  # Audit zensical.toml navigation (broken, duplicate, missing) and preview cleanup
   task doctor:nav
-  cook-docs --prune-nav --dry-run
+  cook-docs nav audit
+  cook-docs nav sync --dry-run
+  cook-docs nav prune --dry-run
+  cook-docs nav dedupe --dry-run
   ```
 
 #### Auto-Fix Broken Relative Links

@@ -21,7 +21,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from import_pdf_workflow import auto_crop_recipe_image  # noqa: E402
 
-# Same one-liner used as the cwebp fallback in move.sh and optimize_images.sh.
+# Same one-liner used as the cwebp fallback in optimize_images.sh.
 WEBP_ONELINER = (
     "from PIL import Image, ImageFile; "
     "ImageFile.LOAD_TRUNCATED_IMAGES = True; "

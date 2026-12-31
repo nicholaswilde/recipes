@@ -31,7 +31,7 @@ This skill safely and completely removes a recipe and all of its associated sour
 
 4. **Removal Process:**
    - **Git Remove:** Delete all collected files via git staging (`git rm`).
-   - **Update zensical.toml:** Confirm with the user before removing the specific entry line from `zensical.toml` (you can audit with `task doctor:nav` / `cook-docs doctor --only nav` and preview broken-entry removal with `cook-docs --prune-nav --dry-run`). Stage `zensical.toml` and any modified files with cross-reference updates.
+   - **Update zensical.toml:** Confirm with the user before removing the specific entry line from `zensical.toml` (you can audit with `task doctor:nav` / `cook-docs nav audit` and preview broken-entry removal with `cook-docs nav prune --dry-run`). Stage `zensical.toml` and any modified files with cross-reference updates.
 
 5. **Validation & Verification:**
    - Run `task spellcheck-file` or `task lint` on any files modified during cross-reference cleanup to ensure no formatting or link validation issues arise.

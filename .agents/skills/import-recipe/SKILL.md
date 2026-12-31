@@ -86,7 +86,7 @@ Import recipe from URL or GitHub issue.
     - Spellcheck: `task spellcheck-file FILE="docs/{category}/{recipe-name}.md"`
     - Cooklang syntax/ignored: `task validate-cook FILE="cook/{category}/{Recipe Name}.cook"` (`--ignore-rule deprecated_metadata_syntax --strict-only ignored`)
     - Companion image & emoji check: `cook-docs doctor --only images,emojis "cook/{category}/{Recipe Name}.cook"`
-    - Navigation audit: `task doctor:nav` (`cook-docs doctor --only nav`)
+    - Navigation audit: `task doctor:nav` (`cook-docs nav audit --ignore-rule nav_missing --strict-only nav_duplicate`)
     - Auto-map missing emojis: `rtk uv run scripts/check_recipe_emojis.py --fix "cook/{category}/{Recipe Name}.cook"`
       then re-run `cook-docs "cook/{category}/{Recipe Name}.cook"`.
 

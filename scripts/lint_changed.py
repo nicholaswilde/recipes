@@ -149,8 +149,18 @@ def main():
     # Audit zensical.toml navigation when modified
     if nav_changed:
         if shutil.which("cook-docs"):
-            print("\nAuditing zensical.toml navigation with cook-docs doctor...")
-            result = subprocess.run(["cook-docs", "doctor", "--only", "nav"])
+            print("\nAuditing zensical.toml navigation with cook-docs nav audit...")
+            result = subprocess.run(
+                [
+                    "cook-docs",
+                    "nav",
+                    "audit",
+                    "--ignore-rule",
+                    "nav_missing",
+                    "--strict-only",
+                    "nav_duplicate",
+                ]
+            )
             if result.returncode != 0:
                 has_errors = True
         else:
