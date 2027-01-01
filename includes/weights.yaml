@@ -427,6 +427,7 @@ weights:
   nutritional yeast: 60
   oat bran: 106
   oat flour: 92
+  oat milk: 240
   oats (king arthur rolled):
     grams_per_cup: 113
     aliases:
@@ -533,6 +534,7 @@ weights:
     aliases:
     - rice flour
   rice krispies: 28
+  rolled oats: 99
   rye bread improver: 112
   rye chops: 120
   rye flakes: 124

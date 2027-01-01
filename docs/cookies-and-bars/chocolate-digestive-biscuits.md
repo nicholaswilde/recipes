@@ -24,12 +24,12 @@ total time: 25 minutes
 ## :salt: Ingredients
 
 - :bread: 1 cup (113 g) whole wheat flour
-- :ear_of_rice: 1 cup rolled oats
+- :ear_of_rice: 1 cup (99 g) rolled oats
 - :chestnut: 1.5 tsp (6 g) [baking powder](../ingredients/baking-powder.md)
 - :maple_leaf: 1/4 cup (53 g) [brown sugar](../ingredients/brown-sugar.md)
 - :salt: 1/4 tsp salt
 - :butter: 100 g [butter](../ingredients/butter/butter.md)
-- :glass_of_milk: 1/4 cup oat milk, plus more if the dough is dry
+- :glass_of_milk: 1/4 cup (60 g) oat milk, plus more if the dough is dry
 - :chestnut: 100 g dark chocolate
 
 ## :cooking: Cookware

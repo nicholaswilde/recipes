@@ -329,6 +329,7 @@ $$
 | Nutritional Yeast | 1/4 cup | 15 | 1/2 |
 | Oat bran | 1/2 cup | 53 | 1-7/8 |
 | Oat Flour | 1 cup | 92 | 3-1/4 |
+| Oat milk | 1 cup | 240 | 8-1/2 |
 | Oats (King Arthur Rolled) | 1 cup | 113 | 4 |
 | Oats (old-fashioned or quick-cooking) | 1 cup | 89 | 3-1/8 |
 | Oats (prepared) | 1 cup | 147 | 5-1/8 |
@@ -385,6 +386,7 @@ $$
 | Rice (long grain, dry) | 1/2 cup | 99 | 3-1/2 |
 | Rice flour (white) | 1 cup | 142 | 5 |
 | Rice Krispies | 1 cup | 28 | 1 |
+| Rolled oats | 1 cup | 99 | 3-1/2 |
 | Rye Bread Improver | 2 tablespoons | 14 | 1/2 |
 | Rye Chops | 1 cup | 120 | 4-1/4 |
 | Rye flakes | 1 cup | 124 | 4-3/8 |
